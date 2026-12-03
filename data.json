@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:07:50.878354+00:00",
+  "generated_at": "2026-12-03T22:11:28.688217+00:00",
   "source": "yfinance (unofficial, free, EOD)",
   "trades": [
     {
@@ -444,12 +444,6 @@
           "publisher": "Simply Wall St.",
           "link": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-nears-multibillion-190756776.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "Destination XL joins Meta\u2019s Muse as shoppers shift to AI",
-          "publisher": "Retail Dive",
-          "link": "https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/",
-          "sentiment": 0.0
         }
       ],
       "volRegime": "Cheap",
@@ -558,16 +552,9 @@
         "expiryOI": 7756
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.15,
-      "newsSentimentLabel": "Positive",
-      "newsHeadlines": [
-        {
-          "title": "Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/03/alphabet-stock-to-avoid-or-once-in-a-decade-buying-opportunity/",
-          "sentiment": 0.15
-        }
-      ],
+      "newsSentiment": 0.0,
+      "newsSentimentLabel": "Neutral",
+      "newsHeadlines": [],
       "volRegime": "Cheap",
       "ivRvRatio": 0.76,
       "realizedVol": 43.3,
@@ -1233,7 +1220,7 @@
             "oi": 5447
           }
         ],
-        "expiryOI": 809312
+        "expiryOI": 807101
       },
       "potIsProfitProb": false,
       "newsSentiment": -0.16,
@@ -1625,7 +1612,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -53.2,
+      "peVsSectorPct": -53.0,
       "sectorMedianPE": 35.5,
       "sectorPeerCount": 23,
       "sector": "Technology"
@@ -1697,7 +1684,7 @@
             "oi": 3279
           }
         ],
-        "expiryOI": 284558
+        "expiryOI": 284342
       },
       "potIsProfitProb": true,
       "newsSentiment": -0.17,
@@ -2507,7 +2494,7 @@
             "oi": 21388
           }
         ],
-        "expiryOI": 1997737
+        "expiryOI": 1997638
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.0,
@@ -3380,7 +3367,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 361.1,
+      "peVsSectorPct": 391.8,
       "sectorMedianPE": 28.0,
       "sectorPeerCount": 6,
       "sector": "Industrials"
@@ -4127,7 +4114,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 2054.3,
+      "peVsSectorPct": 1964.6,
       "sectorMedianPE": 28.0,
       "sectorPeerCount": 6,
       "sector": "Industrials"
@@ -4401,11 +4388,11 @@
       "backExpDate": null,
       "pot": 43,
       "ap": 2433.3,
-      "ivr": 98,
+      "ivr": 78,
       "ivRankLimited": false,
       "dailyReturn": null,
       "roc": 100.0,
-      "score": 7.2,
+      "score": 6.8,
       "buy": false,
       "momentum": "bear",
       "ret3m": -48.0,
@@ -4453,12 +4440,18 @@
             "oi": 1744
           }
         ],
-        "expiryOI": 1188687
+        "expiryOI": 1188520
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.44,
+      "newsSentiment": 0.25,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Sandisk's CEO Says Investors Are Reading Too Much Into Falling Flash Memory Spot Prices. Here's My Take on the Stock.",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/03/sandisk-s-ceo-says-investors-are-reading-too-much-into-falling-flash-memory-spot-prices-here-s-my-take-on-the-stock/",
+          "sentiment": -0.15
+        },
         {
           "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
           "publisher": "24/7 Wall St.",
@@ -4470,17 +4463,11 @@
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/03/billionaire-ray-dalios-bridgewater-grew-its-sandisk-stake-from-317-shares-to-66756/",
           "sentiment": 0.3
-        },
-        {
-          "title": "SanDisk\u2019s 2027 Setup: Why a $15.5B Buyback Could Send This $90 Stock Past $200",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/03/sandisks-2027-setup-why-a-15-5b-buyback-could-send-this-90-stock-past-200/",
-          "sentiment": 0.42
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.65,
-      "realizedVol": 161.7,
+      "ivRvRatio": 0.8,
+      "realizedVol": 132.4,
       "expDate": "2026-12-18",
       "legs": [
         {
@@ -4998,7 +4985,7 @@
       "breakevenMovePct": null,
       "maxLoss": 68.0,
       "pcOI": 1.06,
-      "pcVol": 0.25,
+      "pcVol": 0.22,
       "debitStrategy": true,
       "liquidity": {
         "minOI": 160,
@@ -5258,7 +5245,7 @@
       "breakevenMovePct": null,
       "maxLoss": 825.0,
       "pcOI": 0.75,
-      "pcVol": 0.82,
+      "pcVol": 1.17,
       "debitStrategy": false,
       "liquidity": {
         "minOI": 338,
@@ -5848,7 +5835,7 @@
       "breakevenHigh": 157.03,
       "breakevenMovePct": null,
       "maxLoss": 797.5,
-      "pcOI": 0.64,
+      "pcOI": 0.68,
       "pcVol": 1.72,
       "debitStrategy": false,
       "liquidity": {
@@ -6109,7 +6096,7 @@
       "breakevenMovePct": null,
       "maxLoss": 66.0,
       "pcOI": 0.73,
-      "pcVol": 4.59,
+      "pcVol": 4.55,
       "debitStrategy": false,
       "liquidity": {
         "minOI": 136,
@@ -6479,7 +6466,7 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 1867.5,
-      "pcOI": 1.92,
+      "pcOI": 1.94,
       "pcVol": 1.42,
       "debitStrategy": false,
       "liquidity": {
@@ -8383,7 +8370,7 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 460.0,
-      "pcOI": 0.6,
+      "pcOI": 0.58,
       "pcVol": 0.24,
       "debitStrategy": false,
       "liquidity": {
@@ -8722,7 +8709,7 @@
       "chg6m": 0.2,
       "chg1y": -4.8,
       "volRatio": 0.51,
-      "peRatio": 21.4,
+      "peRatio": 20.7,
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
       "pegRatio": 1.38,
@@ -8742,12 +8729,6 @@
           "title": "Meta Platforms (META) Nears Multibillion Dollar AI Chip Leasing Deals",
           "publisher": "Simply Wall St.",
           "link": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-nears-multibillion-190756776.html",
-          "sentiment": 0.0
-        },
-        {
-          "title": "Destination XL joins Meta\u2019s Muse as shoppers shift to AI",
-          "publisher": "Retail Dive",
-          "link": "https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/",
           "sentiment": 0.0
         }
       ],
@@ -8772,23 +8753,16 @@
       "chg6m": -22.0,
       "chg1y": -9.4,
       "volRatio": 0.53,
-      "peRatio": 14.9,
+      "peRatio": 15.0,
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
       "pegRatio": 0.51,
       "dividendYield": 0.31,
       "marketCap": 3537475207168,
       "score": 3.4,
-      "newsSentiment": 0.15,
-      "newsSentimentLabel": "Positive",
-      "newsHeadlines": [
-        {
-          "title": "Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/03/alphabet-stock-to-avoid-or-once-in-a-decade-buying-opportunity/",
-          "sentiment": 0.15
-        }
-      ],
+      "newsSentiment": 0.0,
+      "newsSentimentLabel": "Neutral",
+      "newsHeadlines": [],
       "valuationLabel": "Cheap",
       "peVsSectorPct": -8.0,
       "sectorMedianPE": 16.2,
@@ -9178,7 +9152,7 @@
       "chg6m": -2.7,
       "chg1y": -25.5,
       "volRatio": 3.1,
-      "peRatio": 16.6,
+      "peRatio": 16.7,
       "sector": "Technology",
       "industry": "Software - Application",
       "pegRatio": 0.39,
@@ -9208,7 +9182,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -53.2,
+      "peVsSectorPct": -53.0,
       "sectorMedianPE": 35.5,
       "sectorPeerCount": 23
     },
@@ -9278,7 +9252,7 @@
       "chg6m": 28.3,
       "chg1y": 2.2,
       "volRatio": 0.64,
-      "peRatio": 119.6,
+      "peRatio": 122.0,
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "pegRatio": 1.24,
@@ -9378,7 +9352,7 @@
       "chg6m": -10.6,
       "chg1y": 173.5,
       "volRatio": 0.79,
-      "peRatio": 14.9,
+      "peRatio": 21.9,
       "sector": "Technology",
       "industry": "Computer Hardware",
       "pegRatio": 0.56,
@@ -9472,7 +9446,7 @@
       "chg6m": -39.2,
       "chg1y": 41.1,
       "volRatio": 0.64,
-      "peRatio": 46.2,
+      "peRatio": 48.4,
       "sector": "Technology",
       "industry": "Electronic Components",
       "pegRatio": 2.39,
@@ -9639,7 +9613,7 @@
       "chg6m": 16.2,
       "chg1y": 26.4,
       "volRatio": 0.76,
-      "peRatio": 52.2,
+      "peRatio": 52.9,
       "sector": "Consumer Defensive",
       "industry": "Discount Stores",
       "pegRatio": 4.04,
@@ -9739,7 +9713,7 @@
       "chg6m": -49.0,
       "chg1y": 64.7,
       "volRatio": 1.1,
-      "peRatio": 50.1,
+      "peRatio": 53.1,
       "sector": "Technology",
       "industry": "Semiconductors",
       "pegRatio": 17.71,
@@ -9889,7 +9863,7 @@
       "chg6m": -22.0,
       "chg1y": 92.4,
       "volRatio": 0.67,
-      "peRatio": 129.1,
+      "peRatio": 137.7,
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
       "pegRatio": 0.07,
@@ -9919,7 +9893,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 361.1,
+      "peVsSectorPct": 391.8,
       "sectorMedianPE": 28.0,
       "sectorPeerCount": 6
     },
@@ -9939,7 +9913,7 @@
       "chg6m": -17.6,
       "chg1y": -9.0,
       "volRatio": 0.54,
-      "peRatio": 43.9,
+      "peRatio": 41.7,
       "sector": "Technology",
       "industry": "Semiconductors",
       "pegRatio": 1.03,
@@ -9989,7 +9963,7 @@
       "chg6m": 21.2,
       "chg1y": 56.5,
       "volRatio": 1.07,
-      "peRatio": 50.7,
+      "peRatio": 53.9,
       "sector": "Technology",
       "industry": "Computer Hardware",
       "pegRatio": 1.23,
@@ -10139,7 +10113,7 @@
       "chg6m": null,
       "chg1y": -13.8,
       "volRatio": 0.66,
-      "peRatio": 603.2,
+      "peRatio": 578.1,
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
       "pegRatio": null,
@@ -10169,7 +10143,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 2054.3,
+      "peVsSectorPct": 1964.6,
       "sectorMedianPE": 28.0,
       "sectorPeerCount": 6
     },
@@ -10239,7 +10213,7 @@
       "chg6m": -21.5,
       "chg1y": -7.9,
       "volRatio": 0.65,
-      "peRatio": 15.1,
+      "peRatio": 15.2,
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
       "pegRatio": 0.51,
@@ -10282,17 +10256,23 @@
       "chg3m": -48.0,
       "chg6m": -54.0,
       "chg1y": 279.2,
-      "volRatio": 1.34,
-      "peRatio": 6.5,
+      "volRatio": 1.57,
+      "peRatio": 6.4,
       "sector": "Technology",
       "industry": "Computer Hardware",
       "pegRatio": null,
       "dividendYield": 0.0,
       "marketCap": 115106406400,
       "score": 2.8,
-      "newsSentiment": 0.44,
+      "newsSentiment": 0.25,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Sandisk's CEO Says Investors Are Reading Too Much Into Falling Flash Memory Spot Prices. Here's My Take on the Stock.",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/03/sandisk-s-ceo-says-investors-are-reading-too-much-into-falling-flash-memory-spot-prices-here-s-my-take-on-the-stock/",
+          "sentiment": -0.15
+        },
         {
           "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
           "publisher": "24/7 Wall St.",
@@ -10304,12 +10284,6 @@
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/03/billionaire-ray-dalios-bridgewater-grew-its-sandisk-stake-from-317-shares-to-66756/",
           "sentiment": 0.3
-        },
-        {
-          "title": "SanDisk\u2019s 2027 Setup: Why a $15.5B Buyback Could Send This $90 Stock Past $200",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/03/sandisks-2027-setup-why-a-15-5b-buyback-could-send-this-90-stock-past-200/",
-          "sentiment": 0.42
         }
       ],
       "valuationLabel": "Cheap",
@@ -10813,7 +10787,7 @@
       "chg6m": 14.6,
       "chg1y": 35.9,
       "volRatio": 0.72,
-      "peRatio": 8.4,
+      "peRatio": 8.5,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
       "pegRatio": 0.15,
@@ -10963,7 +10937,7 @@
       "chg6m": 3.6,
       "chg1y": 32.2,
       "volRatio": 0.72,
-      "peRatio": 16.1,
+      "peRatio": 16.4,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
       "pegRatio": 0.92,
@@ -11209,7 +11183,7 @@
       "chg6m": 8.0,
       "chg1y": -16.2,
       "volRatio": 0.72,
-      "peRatio": 24.7,
+      "peRatio": 25.2,
       "sector": "Technology",
       "industry": "Software - Application",
       "pegRatio": 3.45,
@@ -11341,7 +11315,7 @@
       "chg6m": 3.9,
       "chg1y": 19.9,
       "volRatio": 0.95,
-      "peRatio": 29.4,
+      "peRatio": 29.8,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
       "pegRatio": 7.53,
@@ -11529,7 +11503,7 @@
       "chg6m": 41.7,
       "chg1y": 20.4,
       "volRatio": 1.29,
-      "peRatio": 20.9,
+      "peRatio": 20.4,
       "sector": "Financial Services",
       "industry": "Banks - Regional",
       "pegRatio": 0.97,
@@ -12053,7 +12027,7 @@
     "costPerContract": 635.0
   },
   "market": {
-    "asOf": "2026-12-03T22:07:50.878332+00:00",
+    "asOf": "2026-12-03T22:11:28.688204+00:00",
     "gauges": [
       {
         "key": "qqq",
