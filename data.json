@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:10:03.856678+00:00",
+  "generated_at": "2026-12-05T04:18:29.084020+00:00",
   "source": "yfinance (unofficial, free, EOD)",
   "trades": [
     {
@@ -12,14 +12,14 @@
       "strike": "$325/315",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 41,
-      "ap": 129.5,
+      "ap": 132.6,
       "ivr": 20,
       "ivRankLimited": false,
-      "dailyReturn": 3.55,
+      "dailyReturn": 3.63,
       "roc": 14.9,
       "score": 6.5,
       "buy": true,
@@ -28,10 +28,10 @@
       "sell": false,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 55,
+      "daysToEarnings": 54,
       "marginOfSafety": true,
       "delta": -0.21,
-      "iv": 25.6,
+      "iv": 25.9,
       "premium": 1.49,
       "breakeven": 323.51,
       "breakevenLow": null,
@@ -72,18 +72,18 @@
         "expiryOI": 1572311
       },
       "potIsProfitProb": false,
-      "newsSentiment": -0.2,
-      "newsSentimentLabel": "Negative",
+      "newsSentiment": 0.59,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
-          "title": "Apple's Biggest Cash Cow Faces Bold New Threat From Meta",
-          "publisher": "GuruFocus.com",
-          "link": "https://finance.yahoo.com/technology/articles/apples-biggest-cash-cow-faces-201619883.html",
-          "sentiment": -0.2
+          "title": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time.",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/04/warren-buffett-said-he-didn-t-understand-tech-here-s-how-apple-became-berkshire-hathaway-s-biggest-winner-of-all-time/",
+          "sentiment": 0.59
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 1.37,
+      "ivRvRatio": 1.39,
       "realizedVol": 18.7,
       "expDate": "2027-01-15",
       "legs": [
@@ -116,14 +116,14 @@
       "strike": "$478/482",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
       "pot": 42,
-      "ap": 482.3,
+      "ap": 519.4,
       "ivr": 41,
       "ivRankLimited": false,
-      "dailyReturn": 6.61,
+      "dailyReturn": 7.12,
       "roc": 18.5,
       "score": 6.2,
       "buy": false,
@@ -132,10 +132,10 @@
       "sell": true,
       "ema": false,
       "earningsSoon": false,
-      "daysToEarnings": 54,
+      "daysToEarnings": 53,
       "marginOfSafety": true,
       "delta": 0.21,
-      "iv": 35.0,
+      "iv": 36.2,
       "premium": 0.93,
       "breakeven": 478.43,
       "breakevenLow": null,
@@ -178,16 +178,9 @@
       "potIsProfitProb": false,
       "newsSentiment": 0.0,
       "newsSentimentLabel": "Neutral",
-      "newsHeadlines": [
-        {
-          "title": "Microsoft\u2019s (MSFT) Cloud Momentum Appears Priced In for 2027",
-          "publisher": "TipRanks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-cloud-momentum-appears-211600384.html",
-          "sentiment": 0.0
-        }
-      ],
+      "newsHeadlines": [],
       "volRegime": "Rich",
-      "ivRvRatio": 1.34,
+      "ivRvRatio": 1.38,
       "realizedVol": 26.2,
       "expDate": "2026-12-18",
       "legs": [
@@ -220,11 +213,11 @@
       "strike": "$138/136",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
       "pot": 43,
-      "ap": 3697.4,
+      "ap": 3981.9,
       "ivr": 97,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -236,10 +229,10 @@
       "sell": true,
       "ema": false,
       "earningsSoon": false,
-      "daysToEarnings": 82,
+      "daysToEarnings": 81,
       "marginOfSafety": false,
       "delta": -0.45,
-      "iv": 68.4,
+      "iv": 70.8,
       "premium": 0.83,
       "breakeven": 137.18,
       "breakevenLow": null,
@@ -277,33 +270,33 @@
             "oi": 6071
           }
         ],
-        "expiryOI": 3593568
+        "expiryOI": 3590182
       },
       "potIsProfitProb": true,
-      "newsSentiment": -0.59,
-      "newsSentimentLabel": "Negative",
+      "newsSentiment": 0.24,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
-          "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
+          "title": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
           "publisher": "Yahoo Finance",
-          "link": "https://finance.yahoo.com/markets/article/nvidia-is-2026s-worst-chip-stock-as-micron-races-ahead-172914824.html",
-          "sentiment": -0.62
+          "link": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html",
+          "sentiment": 0.39
         },
         {
-          "title": "Why Jensen Huang will always be a 'lingering threat' to Nvidia",
-          "publisher": "Yahoo Finance Video",
-          "link": "https://finance.yahoo.com/video/why-jensen-huang-will-always-be-a-lingering-threat-to-nvidia-184242463.html",
-          "sentiment": -0.53
+          "title": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?",
+          "publisher": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/technology/article/nvidia-delays-10-q-report-after-revealing-a-breakdown-in-internal-safeguards-what-else-dont-investors-know-232919684.html",
+          "sentiment": 0.34
         },
         {
-          "title": "Nvidia CEO Jensen Huang's rockstar swagger evaporated during brutal Senate hearing",
+          "title": "Nvidia delays quarterly filing, citing CEO Jensen Huang's affairs with employees",
           "publisher": "Yahoo Finance",
-          "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huangs-rockstar-swagger-evaporated-during-brutal-senate-hearing-182142881.html",
-          "sentiment": -0.62
+          "link": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html",
+          "sentiment": 0.0
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.54,
+      "ivRvRatio": 0.56,
       "realizedVol": 126.5,
       "expDate": "2026-12-18",
       "legs": [
@@ -321,7 +314,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -56.8,
+      "peVsSectorPct": -53.0,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23,
       "sector": "Technology"
@@ -336,26 +329,26 @@
       "strike": "$570/580/685/695",
       "hedge": null,
       "exp": "Dec 24",
-      "dte": 20,
+      "dte": 19,
       "backExp": null,
       "backExpDate": null,
-      "pot": 41,
-      "ap": 615.9,
+      "pot": 40,
+      "ap": 648.4,
       "ivr": 64,
       "ivRankLimited": false,
-      "dailyReturn": 16.87,
+      "dailyReturn": 17.76,
       "roc": 33.75,
-      "score": 7.2,
+      "score": 7.3,
       "buy": true,
       "momentum": "neutral",
       "ret3m": 1.5,
       "sell": false,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 54,
+      "daysToEarnings": 53,
       "marginOfSafety": true,
       "delta": -0.02,
-      "iv": 42.7,
+      "iv": 43.8,
       "premium": 3.37,
       "breakeven": 576.62,
       "breakevenLow": 576.62,
@@ -409,7 +402,7 @@
             "oi": 135
           }
         ],
-        "expiryOI": 14485
+        "expiryOI": 14487
       },
       "potIsProfitProb": false,
       "newsSentiment": -0.07,
@@ -435,7 +428,7 @@
         }
       ],
       "volRegime": "Fair",
-      "ivRvRatio": 0.9,
+      "ivRvRatio": 0.92,
       "realizedVol": 47.6,
       "expDate": "2026-12-24",
       "legs": [
@@ -464,9 +457,9 @@
           "qty": 1
         }
       ],
-      "valuationLabel": "Rich",
-      "peVsSectorPct": 34.8,
-      "sectorMedianPE": 15.8,
+      "valuationLabel": "Fair",
+      "peVsSectorPct": 28.0,
+      "sectorMedianPE": 16.1,
       "sectorPeerCount": 4,
       "sector": "Communication Services"
     },
@@ -480,11 +473,11 @@
       "strike": "$280/270",
       "hedge": null,
       "exp": "Dec 31",
-      "dte": 27,
+      "dte": 26,
       "backExp": null,
       "backExpDate": null,
       "pot": 39,
-      "ap": 2253.1,
+      "ap": 2339.8,
       "ivr": 84,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -496,10 +489,10 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 61,
+      "daysToEarnings": 60,
       "marginOfSafety": false,
       "delta": -0.44,
-      "iv": 37.9,
+      "iv": 38.6,
       "premium": 3.75,
       "breakeven": 276.25,
       "breakevenLow": null,
@@ -537,7 +530,7 @@
             "oi": 381
           }
         ],
-        "expiryOI": 16247
+        "expiryOI": 16257
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.23,
@@ -551,7 +544,7 @@
         }
       ],
       "volRegime": "Fair",
-      "ivRvRatio": 0.87,
+      "ivRvRatio": 0.89,
       "realizedVol": 43.4,
       "expDate": "2026-12-31",
       "legs": [
@@ -569,8 +562,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -7.6,
-      "sectorMedianPE": 15.8,
+      "peVsSectorPct": -8.7,
+      "sectorMedianPE": 16.1,
       "sectorPeerCount": 4,
       "sector": "Communication Services"
     },
@@ -584,14 +577,14 @@
       "strike": "$332/338",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
       "pot": 40,
-      "ap": 471.9,
+      "ap": 508.2,
       "ivr": 58,
       "ivRankLimited": false,
-      "dailyReturn": 6.46,
+      "dailyReturn": 6.96,
       "roc": 18.1,
       "score": 6.6,
       "buy": false,
@@ -600,10 +593,10 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "marginOfSafety": true,
       "delta": 0.2,
-      "iv": 25.7,
+      "iv": 26.6,
       "premium": 0.91,
       "breakeven": 333.4,
       "breakevenLow": null,
@@ -641,7 +634,7 @@
             "oi": 349
           }
         ],
-        "expiryOI": 124231
+        "expiryOI": 124290
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.1,
@@ -667,7 +660,7 @@
         }
       ],
       "volRegime": "Fair",
-      "ivRvRatio": 1.1,
+      "ivRvRatio": 1.14,
       "realizedVol": 23.4,
       "expDate": "2026-12-18",
       "legs": [
@@ -685,123 +678,123 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -17.6,
+      "peVsSectorPct": -16.4,
       "sectorMedianPE": 16.1,
       "sectorPeerCount": 10,
       "sector": "Financial Services"
     },
     {
       "sym": "ORCL",
-      "strat": "Bear Put Spread",
+      "strat": "Bear Call Spread",
       "side": "bear",
       "isETF": false,
       "spot": 97.52,
       "spotPriceStale": false,
-      "strike": "$98/90",
+      "strike": "$123/125",
       "hedge": null,
-      "exp": "Jan 15",
-      "dte": 42,
+      "exp": "Jan 8",
+      "dte": 34,
       "backExp": null,
       "backExpDate": null,
-      "pot": 39,
-      "ap": 1032.7,
+      "pot": 41,
+      "ap": 150.3,
       "ivr": 92,
       "ivRankLimited": false,
-      "dailyReturn": null,
-      "roc": 118.83,
-      "score": 7.2,
+      "dailyReturn": 0.82,
+      "roc": 14.0,
+      "score": 7.1,
       "buy": false,
       "momentum": "bear",
       "ret3m": -38.4,
       "sell": true,
       "ema": false,
       "earningsSoon": true,
-      "daysToEarnings": 10,
-      "marginOfSafety": false,
-      "delta": -0.44,
-      "iv": 78.0,
-      "premium": 3.43,
-      "breakeven": 94.08,
+      "daysToEarnings": 9,
+      "marginOfSafety": true,
+      "delta": 0.21,
+      "iv": 79.1,
+      "premium": 0.28,
+      "breakeven": 123.28,
       "breakevenLow": null,
       "breakevenHigh": null,
       "breakevenMovePct": null,
-      "maxLoss": 342.5,
-      "pcOI": 0.62,
-      "pcVol": 0.55,
-      "debitStrategy": true,
+      "maxLoss": 172.0,
+      "pcOI": 2.61,
+      "pcVol": 0.79,
+      "debitStrategy": false,
       "liquidity": {
-        "minOI": 466,
-        "worstSpreadPct": 2.9,
-        "midPremium": 3.43,
-        "fillPremium": 3.54,
+        "minOI": 102,
+        "worstSpreadPct": 13.4,
+        "midPremium": 0.28,
+        "fillPremium": 0.14,
         "weakLeg": {
-          "type": "put",
-          "strike": 97.5,
+          "type": "call",
+          "strike": 125.0,
           "action": "buy"
         },
         "legQuotes": [
           {
-            "type": "put",
-            "strike": 97.5,
-            "action": "buy",
-            "bid": 10.25,
-            "ask": 10.5,
-            "oi": 466
+            "type": "call",
+            "strike": 123.0,
+            "action": "sell",
+            "bid": 2.29,
+            "ask": 2.62,
+            "oi": 263
           },
           {
-            "type": "put",
-            "strike": 90.0,
-            "action": "sell",
-            "bid": 6.85,
-            "ask": 7.05,
-            "oi": 14695
+            "type": "call",
+            "strike": 125.0,
+            "action": "buy",
+            "bid": 2.05,
+            "ask": 2.3,
+            "oi": 102
           }
         ],
-        "expiryOI": 666942
+        "expiryOI": 21257
       },
-      "potIsProfitProb": true,
-      "newsSentiment": -0.22,
+      "potIsProfitProb": false,
+      "newsSentiment": -0.2,
       "newsSentimentLabel": "Negative",
       "newsHeadlines": [
         {
-          "title": "Oracle Is Down 43% This Year. Debt Is the Number to Watch on Dec. 14.",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/04/oracle-is-down-43-this-year-debt-is-the-number-to-watch-on-dec-14/",
-          "sentiment": -0.3
+          "title": "\u2018Priced for Trouble,\u2019 Says Investor About Oracle Stock",
+          "publisher": "TipRanks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/priced-trouble-says-investor-oracle-224020118.html",
+          "sentiment": 0.0
         },
         {
-          "title": "Oracle Stocks Slide 7.98% as OpenAI Revenue Stall Tests a $664 Billion Backlog",
-          "publisher": "GuruFocus.com",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-slide-7-98-192302860.html",
+          "title": "OpenAI Is Missing Its Growth Target. That Could Be Terrible News for Oracle Stock.",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/04/openai-is-missing-its-growth-target-that-could-be-terrible-news-for-oracle-stock/",
+          "sentiment": -0.4
+        },
+        {
+          "title": "Stock Market Today, Dec. 4: Oracle Falls After Report OpenAI Revenue Stalled Near $50 Billion",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-oracle-falls-after-report-openai-revenue-stalled-near-usd50-billion/",
           "sentiment": -0.2
-        },
-        {
-          "title": "Why Oracle Stock Is Falling Today",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/04/why-oracle-stock-is-falling-today/",
-          "sentiment": -0.15
         }
       ],
       "volRegime": "Fair",
-      "ivRvRatio": 0.96,
+      "ivRvRatio": 0.97,
       "realizedVol": 81.4,
-      "expDate": "2027-01-15",
+      "expDate": "2027-01-08",
       "legs": [
         {
-          "type": "put",
-          "strike": 97.5,
-          "action": "buy",
+          "type": "call",
+          "strike": 123.0,
+          "action": "sell",
           "qty": 1
         },
         {
-          "type": "put",
-          "strike": 90.0,
-          "action": "sell",
+          "type": "call",
+          "strike": 125.0,
+          "action": "buy",
           "qty": 1
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -55.7,
+      "peVsSectorPct": -51.0,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23,
       "sector": "Technology"
@@ -816,14 +809,14 @@
       "strike": "$235/240/270/275",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
       "pot": 45,
-      "ap": 870.8,
+      "ap": 937.8,
       "ivr": 82,
       "ivRankLimited": false,
-      "dailyReturn": 11.93,
+      "dailyReturn": 12.85,
       "roc": 33.4,
       "score": 7.4,
       "buy": true,
@@ -832,10 +825,10 @@
       "sell": false,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 62,
+      "daysToEarnings": 61,
       "marginOfSafety": true,
-      "delta": 0.01,
-      "iv": 37.2,
+      "delta": 0.0,
+      "iv": 38.5,
       "premium": 1.67,
       "breakeven": 238.33,
       "breakevenLow": 238.33,
@@ -889,27 +882,33 @@
             "oi": 29672
           }
         ],
-        "expiryOI": 823506
+        "expiryOI": 823550
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.5,
+      "newsSentiment": 0.23,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
-          "title": "Amazon bets on trust to get businesses using AI agents",
-          "publisher": "AFP",
-          "link": "https://finance.yahoo.com/technology/ai/articles/amazon-bets-trust-businesses-using-205437059.html",
-          "sentiment": 0.61
+          "title": "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks \u2014 But Loads Up On This Biotech Company Working On CRISPR Tech",
+          "publisher": "Stocktwits",
+          "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-sells-pltr-amzn-shop-net-buys-beam/cN5JpPIR9sY",
+          "sentiment": 0.0
         },
         {
-          "title": "$1,000 Invested in Amazon at Its IPO Is Worth This Much Today",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/04/1000-invested-in-amazon-at-its-ipo-is-worth-this-much-today/",
-          "sentiment": 0.38
+          "title": "Why Amazon fits this portfolio manager's defensive strategy",
+          "publisher": "TheStreet",
+          "link": "https://www.thestreet.com/investing/why-amazon-and-ferguson-fit-this-portfolio-managers-defensive-strategy",
+          "sentiment": 0.2
+        },
+        {
+          "title": "How to Play AMZN Stock as Amazon Rolls Out Project C2",
+          "publisher": "Barchart",
+          "link": "https://www.barchart.com/story/news/9148379/how-to-play-amzn-stock-as-amazon-rolls-out-project-c2",
+          "sentiment": 0.48
         }
       ],
       "volRegime": "Fair",
-      "ivRvRatio": 0.93,
+      "ivRvRatio": 0.96,
       "realizedVol": 40.0,
       "expDate": "2026-12-18",
       "legs": [
@@ -939,8 +938,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -9.3,
-      "sectorMedianPE": 22.7,
+      "peVsSectorPct": -9.1,
+      "sectorMedianPE": 22.6,
       "sectorPeerCount": 4,
       "sector": "Consumer Cyclical"
     },
@@ -954,11 +953,11 @@
       "strike": "$41/39",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 43,
-      "ap": 1112.4,
+      "ap": 1139.5,
       "ivr": 96,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -973,7 +972,7 @@
       "daysToEarnings": null,
       "marginOfSafety": false,
       "delta": -0.45,
-      "iv": 152.1,
+      "iv": 153.9,
       "premium": 0.88,
       "breakeven": 40.12,
       "breakevenLow": null,
@@ -1011,7 +1010,7 @@
             "oi": 765
           }
         ],
-        "expiryOI": 686115
+        "expiryOI": 686068
       },
       "potIsProfitProb": true,
       "newsSentiment": -0.4,
@@ -1037,7 +1036,7 @@
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.54,
+      "ivRvRatio": 0.55,
       "realizedVol": 279.2,
       "expDate": "2027-01-15",
       "legs": [
@@ -1065,16 +1064,16 @@
       "strike": "$49/48",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
-      "pot": 42,
-      "ap": 4130.8,
+      "pot": 43,
+      "ap": 4448.5,
       "ivr": 96,
       "ivRankLimited": false,
       "dailyReturn": null,
       "roc": 158.44,
-      "score": 7.8,
+      "score": 7.7,
       "buy": false,
       "momentum": "bear",
       "ret3m": -31.6,
@@ -1084,7 +1083,7 @@
       "daysToEarnings": null,
       "marginOfSafety": false,
       "delta": -0.44,
-      "iv": 81.8,
+      "iv": 84.7,
       "premium": 0.39,
       "breakeven": 48.62,
       "breakevenLow": null,
@@ -1136,7 +1135,7 @@
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.67,
+      "ivRvRatio": 0.7,
       "realizedVol": 121.7,
       "expDate": "2026-12-18",
       "legs": [
@@ -1164,14 +1163,14 @@
       "strike": "$65/67",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 41,
-      "ap": 115.1,
+      "ap": 118.0,
       "ivr": 34,
       "ivRankLimited": false,
-      "dailyReturn": 0.63,
+      "dailyReturn": 0.65,
       "roc": 13.25,
       "score": 6.7,
       "buy": false,
@@ -1180,10 +1179,10 @@
       "sell": true,
       "ema": false,
       "earningsSoon": false,
-      "daysToEarnings": 46,
+      "daysToEarnings": 45,
       "marginOfSafety": true,
       "delta": 0.21,
-      "iv": 36.6,
+      "iv": 37.0,
       "premium": 0.27,
       "breakeven": 65.27,
       "breakevenLow": null,
@@ -1221,33 +1220,33 @@
             "oi": 4938
           }
         ],
-        "expiryOI": 1863776
+        "expiryOI": 1862619
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.24,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": -0.19,
+      "newsSentimentLabel": "Negative",
       "newsHeadlines": [
+        {
+          "title": "No, Netflix Is Not a Value Stock: Its \u201cP/E of 18\u201d Includes the $2.8 Billion Break-Up Fee",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/no-netflix-is-not-a-value-stock-its-p-e-of-18-includes-the-2-8-billion-break-up-fee?ref=yahoofinance&tlnk=yf-261204-xw5pg5hf",
+          "sentiment": -0.26
+        },
+        {
+          "title": "Netflix (NFLX) Suffers a Larger Drop Than the General Market: Key Insights",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-suffers-larger-drop-214504319.html",
+          "sentiment": -0.64
+        },
         {
           "title": "Netflix Stock Is Down 45%. Is It Time to Press Play?",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/04/netflix-stock-is-down-45-is-it-time-to-press-play/",
           "sentiment": 0.34
-        },
-        {
-          "title": "Netflix (NFLX) Stock May Be 32% Undervalued On New Film Label Hires",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-stock-may-32-141816526.html",
-          "sentiment": 0.0
-        },
-        {
-          "title": "Can Netflix Stock Bounce Here As Growth Slows?",
-          "publisher": "Trefis",
-          "link": "https://www.trefis.com/stock/nflx/articles/631287/can-netflix-stock-bounce-here-as-growth-slows/2026-12-04",
-          "sentiment": 0.38
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 1.2,
+      "ivRvRatio": 1.22,
       "realizedVol": 30.4,
       "expDate": "2027-01-15",
       "legs": [
@@ -1265,8 +1264,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 6.3,
-      "sectorMedianPE": 15.8,
+      "peVsSectorPct": 7.5,
+      "sectorMedianPE": 16.1,
       "sectorPeerCount": 4,
       "sector": "Communication Services"
     },
@@ -1280,14 +1279,14 @@
       "strike": "$96/98",
       "hedge": null,
       "exp": "Dec 31",
-      "dte": 27,
+      "dte": 26,
       "backExp": null,
       "backExpDate": null,
       "pot": 42,
-      "ap": 240.0,
+      "ap": 249.2,
       "ivr": 13,
       "ivRankLimited": false,
-      "dailyReturn": 1.31,
+      "dailyReturn": 1.37,
       "roc": 17.75,
       "score": 6.9,
       "buy": false,
@@ -1296,18 +1295,18 @@
       "sell": true,
       "ema": false,
       "earningsSoon": false,
-      "daysToEarnings": 54,
+      "daysToEarnings": 53,
       "marginOfSafety": true,
       "delta": 0.21,
-      "iv": 52.0,
+      "iv": 52.9,
       "premium": 0.35,
       "breakeven": 96.36,
       "breakevenLow": null,
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 164.5,
-      "pcOI": 0.45,
-      "pcVol": 0.16,
+      "pcOI": 0.44,
+      "pcVol": 0.17,
       "debitStrategy": false,
       "liquidity": {
         "minOI": 250,
@@ -1337,7 +1336,7 @@
             "oi": 250
           }
         ],
-        "expiryOI": 21925
+        "expiryOI": 22533
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.2,
@@ -1363,7 +1362,7 @@
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 1.29,
+      "ivRvRatio": 1.31,
       "realizedVol": 40.3,
       "expDate": "2026-12-31",
       "legs": [
@@ -1396,14 +1395,14 @@
       "strike": "$260/270",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 37,
-      "ap": 103.9,
+      "ap": 106.4,
       "ivr": 19,
       "ivRankLimited": false,
-      "dailyReturn": 2.85,
+      "dailyReturn": 2.91,
       "roc": 11.95,
       "score": 6.0,
       "buy": false,
@@ -1412,10 +1411,10 @@
       "sell": true,
       "ema": false,
       "earningsSoon": true,
-      "daysToEarnings": 5,
+      "daysToEarnings": 4,
       "marginOfSafety": true,
       "delta": 0.18,
-      "iv": 50.5,
+      "iv": 51.1,
       "premium": 1.19,
       "breakeven": 261.19,
       "breakevenLow": null,
@@ -1453,12 +1452,18 @@
             "oi": 1858
           }
         ],
-        "expiryOI": 148786
+        "expiryOI": 148822
       },
       "potIsProfitProb": false,
       "newsSentiment": -0.13,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Is Adobe (ADBE) Becoming A Bigger Force In AI Retail Analytics?",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/technology/ai/articles/adobe-adbe-becoming-bigger-force-231655129.html",
+          "sentiment": 0.0
+        },
         {
           "title": "Michael Burry Adds BBW Stock After Earnings Crash: Compares Toy Retailer To Adobe, Lululemon",
           "publisher": "Stocktwits",
@@ -1470,16 +1475,10 @@
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/stocks/articles/gear-adobe-adbe-q4-earnings-131503277.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "How Far Could Adobe Stock Move By December 2027?",
-          "publisher": "Trefis",
-          "link": "https://www.trefis.com/stock/adbe/articles/630941/how-far-could-adobe-stock-move-by-december-2027/2026-12-03",
-          "sentiment": 0.0
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 1.44,
+      "ivRvRatio": 1.46,
       "realizedVol": 35.0,
       "expDate": "2027-01-15",
       "legs": [
@@ -1509,72 +1508,78 @@
       "isETF": false,
       "spot": 180.23,
       "spotPriceStale": false,
-      "strike": "$190/195",
+      "strike": "$195/200",
       "hedge": null,
-      "exp": "Dec 11",
-      "dte": 7,
+      "exp": "Dec 18",
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
-      "pot": 44,
-      "ap": 813.4,
+      "pot": 39,
+      "ap": 367.8,
       "ivr": 69,
       "ivRankLimited": false,
-      "dailyReturn": 11.14,
-      "roc": 15.6,
-      "score": 6.6,
+      "dailyReturn": 5.04,
+      "roc": 13.1,
+      "score": 6.8,
       "buy": false,
       "momentum": "bear",
       "ret3m": -30.4,
       "sell": true,
       "ema": false,
       "earningsSoon": false,
-      "daysToEarnings": 82,
-      "marginOfSafety": false,
-      "delta": 0.22,
-      "iv": 46.2,
-      "premium": 0.78,
-      "breakeven": 190.78,
+      "daysToEarnings": 81,
+      "marginOfSafety": true,
+      "delta": 0.19,
+      "iv": 44.9,
+      "premium": 0.66,
+      "breakeven": 195.66,
       "breakevenLow": null,
       "breakevenHigh": null,
       "breakevenMovePct": null,
-      "maxLoss": 422.0,
-      "pcOI": 0.75,
-      "pcVol": 1.0,
+      "maxLoss": 434.5,
+      "pcOI": 0.7,
+      "pcVol": 0.61,
       "debitStrategy": false,
       "liquidity": {
-        "minOI": 479,
-        "worstSpreadPct": 18.2,
-        "midPremium": 0.78,
-        "fillPremium": 0.7,
+        "minOI": 1531,
+        "worstSpreadPct": 10.8,
+        "midPremium": 0.66,
+        "fillPremium": 0.59,
         "weakLeg": {
           "type": "call",
           "strike": 195.0,
-          "action": "buy"
+          "action": "sell"
         },
         "legQuotes": [
           {
             "type": "call",
-            "strike": 190.0,
+            "strike": 195.0,
             "action": "sell",
-            "bid": 1.39,
-            "ask": 1.6,
-            "oi": 529
+            "bid": 1.5,
+            "ask": 1.67,
+            "oi": 1531
           },
           {
             "type": "call",
-            "strike": 195.0,
+            "strike": 200.0,
             "action": "buy",
-            "bid": 0.65,
-            "ask": 0.78,
-            "oi": 479
+            "bid": 0.88,
+            "ask": 0.98,
+            "oi": 6463
           }
         ],
-        "expiryOI": 23670
+        "expiryOI": 139342
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.0,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Salesforce\u2019s Revenue Grew 13%, but Its Stock Is Down 30% This Year. One CNBC Trader Is Buying",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/04/salesforces-revenue-grew-13-but-its-stock-is-down-30-this-year-one-cnbc-trader-is-buying/",
+          "sentiment": 0.0
+        },
         {
           "title": "3 Trending Stocks Analysts Are Watching Today (Dec. 4): Salesforce, Snowflake, and Okta",
           "publisher": "TipRanks",
@@ -1586,34 +1591,28 @@
           "publisher": "TheStreet",
           "link": "https://www.thestreet.com/investing/salesforce-customers-run-out-ai-upgrade-bank-of-america",
           "sentiment": 0.0
-        },
-        {
-          "title": "HubSpot CEO: Software Becomes \u201cthe Arms and the Legs\u201d for Claude. That\u2019s a Test for Salesforce",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/hubspot-ceo-software-becomes-the-arms-and-the-legs-for-claude-thats-a-test-for-salesforce?ref=yahoofinance&tlnk=yf-261204-3g3qwxx5",
-          "sentiment": 0.0
         }
       ],
       "volRegime": "Fair",
-      "ivRvRatio": 0.94,
+      "ivRvRatio": 0.91,
       "realizedVol": 49.4,
-      "expDate": "2026-12-11",
+      "expDate": "2026-12-18",
       "legs": [
         {
           "type": "call",
-          "strike": 190.0,
+          "strike": 195.0,
           "action": "sell",
           "qty": 1
         },
         {
           "type": "call",
-          "strike": 195.0,
+          "strike": 200.0,
           "action": "buy",
           "qty": 1
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -52.5,
+      "peVsSectorPct": -52.2,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23,
       "sector": "Technology"
@@ -1628,11 +1627,11 @@
       "strike": "$280/290",
       "hedge": null,
       "exp": "Dec 31",
-      "dte": 27,
+      "dte": 26,
       "backExp": null,
       "backExpDate": null,
       "pot": 41,
-      "ap": 3042.2,
+      "ap": 3159.2,
       "ivr": 90,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -1644,10 +1643,10 @@
       "sell": false,
       "ema": false,
       "earningsSoon": false,
-      "daysToEarnings": 88,
+      "daysToEarnings": 87,
       "marginOfSafety": false,
       "delta": 0.44,
-      "iv": 65.3,
+      "iv": 66.5,
       "premium": 3.08,
       "breakeven": 283.07,
       "breakevenLow": null,
@@ -1655,7 +1654,7 @@
       "breakevenMovePct": null,
       "maxLoss": 307.5,
       "pcOI": 0.89,
-      "pcVol": 2.29,
+      "pcVol": 2.25,
       "debitStrategy": true,
       "liquidity": {
         "minOI": 170,
@@ -1685,7 +1684,7 @@
             "oi": 170
           }
         ],
-        "expiryOI": 12959
+        "expiryOI": 12974
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.49,
@@ -1704,8 +1703,8 @@
           "sentiment": 0.53
         }
       ],
-      "volRegime": "Cheap",
-      "ivRvRatio": 0.84,
+      "volRegime": "Fair",
+      "ivRvRatio": 0.86,
       "realizedVol": 77.7,
       "expDate": "2026-12-31",
       "legs": [
@@ -1738,11 +1737,11 @@
       "strike": "$185/195",
       "hedge": null,
       "exp": "Dec 31",
-      "dte": 27,
+      "dte": 26,
       "backExp": null,
       "backExpDate": null,
       "pot": 37,
-      "ap": 2773.9,
+      "ap": 2880.6,
       "ivr": 78,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -1754,10 +1753,10 @@
       "sell": false,
       "ema": false,
       "earningsSoon": false,
-      "daysToEarnings": 59,
+      "daysToEarnings": 58,
       "marginOfSafety": false,
       "delta": 0.42,
-      "iv": 50.4,
+      "iv": 51.3,
       "premium": 3.28,
       "breakeven": 188.28,
       "breakevenLow": null,
@@ -1795,12 +1794,18 @@
             "oi": 1005
           }
         ],
-        "expiryOI": 21449
+        "expiryOI": 21454
       },
       "potIsProfitProb": true,
       "newsSentiment": -0.04,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks \u2014 But Loads Up On This Biotech Company Working On CRISPR Tech",
+          "publisher": "Stocktwits",
+          "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-sells-pltr-amzn-shop-net-buys-beam/cN5JpPIR9sY",
+          "sentiment": 0.0
+        },
         {
           "title": "Insider Alert: Palantir CTO Dumps $20 Million in Stock",
           "publisher": "GuruFocus.com",
@@ -1812,16 +1817,10 @@
           "publisher": "Investor's Business Daily",
           "link": "https://www.investors.com/research/ibd-stock-analysis/palantir-stock-pltr-monitors-multiple-buy-points-wall-street-watches/?src=A00220&yptr=yahoo",
           "sentiment": 0.0
-        },
-        {
-          "title": "A $100 Billion Reason to Buy Palantir Stock Now",
-          "publisher": "Barchart",
-          "link": "https://www.barchart.com/story/news/9141821/a-100-billion-reason-to-buy-palantir-stock-now",
-          "sentiment": 0.0
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.77,
+      "ivRvRatio": 0.79,
       "realizedVol": 65.2,
       "expDate": "2026-12-31",
       "legs": [
@@ -1839,7 +1838,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 239.4,
+      "peVsSectorPct": 246.1,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23,
       "sector": "Technology"
@@ -1854,11 +1853,11 @@
       "strike": "$355/345",
       "hedge": null,
       "exp": "Dec 24",
-      "dte": 20,
+      "dte": 19,
       "backExp": null,
       "backExpDate": null,
       "pot": 40,
-      "ap": 3041.7,
+      "ap": 3201.8,
       "ivr": 96,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -1870,17 +1869,17 @@
       "sell": true,
       "ema": false,
       "earningsSoon": false,
-      "daysToEarnings": 41,
+      "daysToEarnings": 40,
       "marginOfSafety": false,
       "delta": -0.44,
-      "iv": 50.1,
+      "iv": 51.4,
       "premium": 3.75,
       "breakeven": 351.25,
       "breakevenLow": null,
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 375.0,
-      "pcOI": 1.32,
+      "pcOI": 1.27,
       "pcVol": 0.58,
       "debitStrategy": true,
       "liquidity": {
@@ -1911,27 +1910,21 @@
             "oi": 1130
           }
         ],
-        "expiryOI": 17922
+        "expiryOI": 18178
       },
       "potIsProfitProb": true,
-      "newsSentiment": -0.76,
-      "newsSentimentLabel": "Negative",
+      "newsSentiment": 0.44,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
-          "title": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Level; Nvidia, Taiwan Semi Tumble (Live Coverage)",
-          "publisher": "Investor's Business Daily",
-          "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-openai-anthropic-nvidia-jobs-report/?src=A00220&yptr=yahoo",
-          "sentiment": -0.82
-        },
-        {
-          "title": "Trump accused Taiwan of 'stealing' US chip business \u2014 now he's breaking ground on Taiwanese giant TSMC's $265B bet",
-          "publisher": "Moneywise",
-          "link": "https://finance.yahoo.com/technology/articles/trump-accused-taiwan-stealing-us-180500225.html",
-          "sentiment": -0.71
+          "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here\u2019s the Better Buy.",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/04/micron-vs-taiwan-semiconductor-the-capex-supercycle-is-big-enough-for-both-here-s-the-better-buy/",
+          "sentiment": 0.44
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.62,
+      "ivRvRatio": 0.63,
       "realizedVol": 81.4,
       "expDate": "2026-12-24",
       "legs": [
@@ -1949,7 +1942,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -32.8,
+      "peVsSectorPct": -29.3,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23,
       "sector": "Technology"
@@ -1964,11 +1957,11 @@
       "strike": "$355/345",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
       "pot": 43,
-      "ap": 3751.7,
+      "ap": 4040.3,
       "ivr": 88,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -1980,18 +1973,18 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 83,
+      "daysToEarnings": 82,
       "marginOfSafety": false,
       "delta": -0.46,
-      "iv": 77.2,
+      "iv": 79.9,
       "premium": 4.1,
       "breakeven": 350.9,
       "breakevenLow": null,
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 410.0,
-      "pcOI": 1.25,
-      "pcVol": 1.58,
+      "pcOI": 1.27,
+      "pcVol": 1.59,
       "debitStrategy": true,
       "liquidity": {
         "minOI": 234,
@@ -2021,7 +2014,7 @@
             "oi": 1072
           }
         ],
-        "expiryOI": 172009
+        "expiryOI": 173223
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.25,
@@ -2047,7 +2040,7 @@
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.64,
+      "ivRvRatio": 0.66,
       "realizedVol": 120.7,
       "expDate": "2026-12-18",
       "legs": [
@@ -2065,7 +2058,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -59.4,
+      "peVsSectorPct": -40.3,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23,
       "sector": "Technology"
@@ -2080,11 +2073,11 @@
       "strike": "$480/500",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
       "pot": 40,
-      "ap": 5325.4,
+      "ap": 5735.0,
       "ivr": 95,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -2096,18 +2089,18 @@
       "sell": false,
       "ema": false,
       "earningsSoon": false,
-      "daysToEarnings": 74,
+      "daysToEarnings": 73,
       "marginOfSafety": false,
       "delta": 0.44,
-      "iv": 65.8,
+      "iv": 68.1,
       "premium": 6.57,
       "breakeven": 486.57,
       "breakevenLow": null,
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 657.5,
-      "pcOI": 0.98,
-      "pcVol": 1.42,
+      "pcOI": 0.99,
+      "pcVol": 1.23,
       "debitStrategy": true,
       "liquidity": {
         "minOI": 766,
@@ -2137,12 +2130,18 @@
             "oi": 3024
           }
         ],
-        "expiryOI": 144703
+        "expiryOI": 144938
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.24,
+      "newsSentiment": 0.19,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Top Research Reports for Micron, Palo Alto Networks & Danaher",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-micron-palo-205600861.html",
+          "sentiment": 0.2
+        },
         {
           "title": "CrowdStrike, Palo Alto Networks to benefit from cybersecurity capacity crunch, says Wedbush",
           "publisher": "Proactive",
@@ -2154,16 +2153,10 @@
           "publisher": "GuruFocus.com",
           "link": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-stocks-rise-185809934.html",
           "sentiment": -0.1
-        },
-        {
-          "title": "90% of AI Apps Remain Unsecured\u2014Why Palo Alto Looks Ready for $510 in 2027",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/04/90-of-ai-apps-remain-unsecured-why-palo-alto-looks-ready-for-510-in-2027/",
-          "sentiment": 0.36
         }
       ],
       "volRegime": "Fair",
-      "ivRvRatio": 0.87,
+      "ivRvRatio": 0.9,
       "realizedVol": 75.4,
       "expDate": "2026-12-18",
       "legs": [
@@ -2181,7 +2174,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 2272.8,
+      "peVsSectorPct": 2231.9,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23,
       "sector": "Technology"
@@ -2196,11 +2189,11 @@
       "strike": "$111/109",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
       "pot": 40,
-      "ap": 3527.2,
+      "ap": 3798.5,
       "ivr": 86,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -2212,18 +2205,18 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 53,
+      "daysToEarnings": 52,
       "marginOfSafety": false,
       "delta": -0.42,
-      "iv": 70.1,
+      "iv": 72.6,
       "premium": 0.85,
       "breakeven": 110.15,
       "breakevenLow": null,
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 85.0,
-      "pcOI": 1.12,
-      "pcVol": 1.1,
+      "pcOI": 1.11,
+      "pcVol": 1.07,
       "debitStrategy": true,
       "liquidity": {
         "minOI": 105,
@@ -2253,7 +2246,7 @@
             "oi": 502
           }
         ],
-        "expiryOI": 111033
+        "expiryOI": 111662
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.08,
@@ -2279,7 +2272,7 @@
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.71,
+      "ivRvRatio": 0.73,
       "realizedVol": 99.1,
       "expDate": "2026-12-18",
       "legs": [
@@ -2297,7 +2290,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 26.4,
+      "peVsSectorPct": 32.5,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23,
       "sector": "Technology"
@@ -2312,11 +2305,11 @@
       "strike": "$727/725",
       "hedge": null,
       "exp": "Dec 31",
-      "dte": 27,
+      "dte": 26,
       "backExp": null,
       "backExpDate": null,
       "pot": 44,
-      "ap": 2744.7,
+      "ap": 2850.2,
       "ivr": 96,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -2331,14 +2324,14 @@
       "daysToEarnings": null,
       "marginOfSafety": false,
       "delta": -0.45,
-      "iv": 17.5,
+      "iv": 17.8,
       "premium": 0.66,
       "breakeven": 726.34,
       "breakevenLow": null,
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 66.0,
-      "pcOI": 0.98,
+      "pcOI": 0.97,
       "pcVol": 1.08,
       "debitStrategy": true,
       "liquidity": {
@@ -2369,14 +2362,21 @@
             "oi": 7461
           }
         ],
-        "expiryOI": 1316141
+        "expiryOI": 1317078
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.0,
-      "newsSentimentLabel": "Neutral",
-      "newsHeadlines": [],
+      "newsSentiment": 0.57,
+      "newsSentimentLabel": "Positive",
+      "newsHeadlines": [
+        {
+          "title": "Buying SPY At Once Won 38 Of 47 Dips",
+          "publisher": "Trefis",
+          "link": "https://www.trefis.com/stock/spy/articles/631316/buying-spy-at-once-won-38-of-47-dips/2026-12-04",
+          "sentiment": 0.57
+        }
+      ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.63,
+      "ivRvRatio": 0.64,
       "realizedVol": 27.7,
       "expDate": "2026-12-31",
       "legs": [
@@ -2404,11 +2404,11 @@
       "strike": "$652/650",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
       "pot": 44,
-      "ap": 4566.9,
+      "ap": 4918.2,
       "ivr": 96,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -2423,7 +2423,7 @@
       "daysToEarnings": null,
       "marginOfSafety": false,
       "delta": -0.45,
-      "iv": 28.2,
+      "iv": 29.2,
       "premium": 0.73,
       "breakeven": 651.27,
       "breakevenLow": null,
@@ -2461,14 +2461,14 @@
             "oi": 68880
           }
         ],
-        "expiryOI": 4010262
+        "expiryOI": 4010327
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.0,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.66,
+      "ivRvRatio": 0.68,
       "realizedVol": 42.8,
       "expDate": "2026-12-18",
       "legs": [
@@ -2496,14 +2496,14 @@
       "strike": "$342/338",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
       "pot": 41,
-      "ap": 479.7,
+      "ap": 516.6,
       "ivr": 18,
       "ivRankLimited": false,
-      "dailyReturn": 6.57,
+      "dailyReturn": 7.08,
       "roc": 18.4,
       "score": 6.5,
       "buy": true,
@@ -2512,10 +2512,10 @@
       "sell": false,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 81,
+      "daysToEarnings": 80,
       "marginOfSafety": true,
       "delta": -0.21,
-      "iv": 27.3,
+      "iv": 28.3,
       "premium": 0.92,
       "breakeven": 341.58,
       "breakevenLow": null,
@@ -2579,7 +2579,7 @@
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 1.23,
+      "ivRvRatio": 1.27,
       "realizedVol": 22.2,
       "expDate": "2026-12-18",
       "legs": [
@@ -2597,8 +2597,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 9.3,
-      "sectorMedianPE": 22.7,
+      "peVsSectorPct": 9.1,
+      "sectorMedianPE": 22.6,
       "sectorPeerCount": 4,
       "sector": "Consumer Cyclical"
     },
@@ -2612,14 +2612,14 @@
       "strike": "$1060/1050",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
       "pot": 42,
-      "ap": 430.2,
+      "ap": 463.3,
       "ivr": 11,
       "ivRankLimited": false,
-      "dailyReturn": 11.79,
+      "dailyReturn": 12.69,
       "roc": 16.5,
       "score": 5.7,
       "buy": true,
@@ -2628,18 +2628,18 @@
       "sell": false,
       "ema": true,
       "earningsSoon": true,
-      "daysToEarnings": 6,
+      "daysToEarnings": 5,
       "marginOfSafety": true,
       "delta": -0.21,
-      "iv": 28.2,
+      "iv": 29.2,
       "premium": 1.65,
       "breakeven": 1058.35,
       "breakevenLow": null,
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 835.0,
-      "pcOI": 1.74,
-      "pcVol": 3.41,
+      "pcOI": 1.78,
+      "pcVol": 3.38,
       "debitStrategy": false,
       "liquidity": {
         "minOI": 144,
@@ -2669,27 +2669,27 @@
             "oi": 872
           }
         ],
-        "expiryOI": 86988
+        "expiryOI": 86609
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.42,
+      "newsSentiment": 0.57,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Costco's holiday momentum just left analysts impressed",
+          "publisher": "TheStreet",
+          "link": "https://www.thestreet.com/investing/stocks/costco-holiday-momentum-members-spent-more-november-analysts-impressed",
+          "sentiment": 0.7
+        },
         {
           "title": "COST Stock In Focus Ahead Of Earnings Next Week: RBC Expects Strong Comparable-Sales Growth, But Flags Costco\u2019s Valuation",
           "publisher": "Stocktwits",
           "link": "https://stocktwits.com/news-articles/markets/equity/cost-stock-in-focus-ahead-of-earnings-next-week-rbc-expects-strong-comparable-sales-growth-but-flags-costco-s-valuation/cN5I2ksR9sW",
           "sentiment": 0.45
-        },
-        {
-          "title": "Costco\u2019s Secret Growth Engine Could Make Investors a Lot of Money",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/04/costcos-secret-growth-engine-could-make-investors-a-lot-of-money/",
-          "sentiment": 0.38
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 1.7,
+      "ivRvRatio": 1.76,
       "realizedVol": 16.6,
       "expDate": "2026-12-18",
       "legs": [
@@ -2707,7 +2707,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 235.7,
+      "peVsSectorPct": 240.1,
       "sectorMedianPE": 15.7,
       "sectorPeerCount": 4,
       "sector": "Consumer Defensive"
@@ -2722,11 +2722,11 @@
       "strike": "$120/130",
       "hedge": null,
       "exp": "Apr 16",
-      "dte": 133,
+      "dte": 132,
       "backExp": null,
       "backExpDate": null,
       "pot": 40,
-      "ap": 635.3,
+      "ap": 640.2,
       "ivr": 89,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -2738,10 +2738,10 @@
       "sell": false,
       "ema": false,
       "earningsSoon": true,
-      "daysToEarnings": 68,
+      "daysToEarnings": 67,
       "marginOfSafety": true,
       "delta": 0.44,
-      "iv": 44.3,
+      "iv": 44.5,
       "premium": 3.02,
       "breakeven": 123.02,
       "breakevenLow": null,
@@ -2779,7 +2779,7 @@
             "oi": 543
           }
         ],
-        "expiryOI": 28763
+        "expiryOI": 28764
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.62,
@@ -2805,7 +2805,7 @@
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.8,
+      "ivRvRatio": 0.81,
       "realizedVol": 55.2,
       "expDate": "2027-04-16",
       "legs": [
@@ -2838,11 +2838,11 @@
       "strike": "$150/140",
       "hedge": null,
       "exp": "Dec 24",
-      "dte": 20,
+      "dte": 19,
       "backExp": null,
       "backExpDate": null,
       "pot": 38,
-      "ap": 3212.0,
+      "ap": 3381.1,
       "ivr": 81,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -2854,10 +2854,10 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 90,
+      "daysToEarnings": 89,
       "marginOfSafety": false,
       "delta": -0.43,
-      "iv": 74.2,
+      "iv": 76.0,
       "premium": 3.62,
       "breakeven": 146.38,
       "breakevenLow": null,
@@ -2921,7 +2921,7 @@
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.65,
+      "ivRvRatio": 0.66,
       "realizedVol": 114.6,
       "expDate": "2026-12-24",
       "legs": [
@@ -2939,7 +2939,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 36.8,
+      "peVsSectorPct": 175.1,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23,
       "sector": "Technology"
@@ -2954,11 +2954,11 @@
       "strike": "$780/770",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
       "pot": 43,
-      "ap": 4841.7,
+      "ap": 5214.2,
       "ivr": 88,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -2970,10 +2970,10 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 54,
+      "daysToEarnings": 53,
       "marginOfSafety": false,
       "delta": -0.45,
-      "iv": 57.0,
+      "iv": 59.0,
       "premium": 3.5,
       "breakeven": 776.5,
       "breakevenLow": null,
@@ -3011,7 +3011,7 @@
             "oi": 437
           }
         ],
-        "expiryOI": 60169
+        "expiryOI": 60317
       },
       "potIsProfitProb": true,
       "newsSentiment": -0.52,
@@ -3037,7 +3037,7 @@
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.82,
+      "ivRvRatio": 0.85,
       "realizedVol": 69.2,
       "expDate": "2026-12-18",
       "legs": [
@@ -3055,8 +3055,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -37.0,
-      "sectorMedianPE": 32.7,
+      "peVsSectorPct": -37.6,
+      "sectorMedianPE": 33.0,
       "sectorPeerCount": 5,
       "sector": "Industrials"
     },
@@ -3070,14 +3070,14 @@
       "strike": "$71/73",
       "hedge": null,
       "exp": "Dec 24",
-      "dte": 20,
+      "dte": 19,
       "backExp": null,
       "backExpDate": null,
       "pot": 38,
-      "ap": 282.9,
+      "ap": 297.8,
       "ivr": 30,
       "ivRankLimited": false,
-      "dailyReturn": 1.55,
+      "dailyReturn": 1.63,
       "roc": 15.5,
       "score": 6.7,
       "buy": false,
@@ -3086,10 +3086,10 @@
       "sell": true,
       "ema": false,
       "earningsSoon": false,
-      "daysToEarnings": 61,
+      "daysToEarnings": 60,
       "marginOfSafety": true,
       "delta": 0.19,
-      "iv": 42.7,
+      "iv": 43.8,
       "premium": 0.31,
       "breakeven": 71.31,
       "breakevenLow": null,
@@ -3127,7 +3127,7 @@
             "oi": 129
           }
         ],
-        "expiryOI": 13670
+        "expiryOI": 13682
       },
       "potIsProfitProb": false,
       "newsSentiment": -0.22,
@@ -3153,7 +3153,7 @@
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 1.4,
+      "ivRvRatio": 1.44,
       "realizedVol": 30.4,
       "expDate": "2026-12-24",
       "legs": [
@@ -3183,18 +3183,18 @@
       "isETF": false,
       "spot": 215.51,
       "spotPriceStale": false,
-      "strike": "$165/175/290/310",
+      "strike": "$175/185/255/265",
       "hedge": null,
-      "exp": "Jan 15",
-      "dte": 42,
+      "exp": "Dec 18",
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
-      "pot": 41,
-      "ap": 195.5,
+      "pot": 42,
+      "ap": 922.3,
       "ivr": 96,
       "ivRankLimited": false,
-      "dailyReturn": 10.71,
-      "roc": 22.5,
+      "dailyReturn": 25.27,
+      "roc": 32.85,
       "score": 7.8,
       "buy": true,
       "momentum": "neutral",
@@ -3202,69 +3202,75 @@
       "sell": false,
       "ema": false,
       "earningsSoon": false,
-      "daysToEarnings": 62,
+      "daysToEarnings": 61,
       "marginOfSafety": true,
-      "delta": -0.0,
-      "iv": 87.9,
-      "premium": 4.5,
-      "breakeven": 170.5,
-      "breakevenLow": 170.5,
-      "breakevenHigh": 294.5,
+      "delta": 0.01,
+      "iv": 98.8,
+      "premium": 3.28,
+      "breakeven": 181.72,
+      "breakevenLow": 181.72,
+      "breakevenHigh": 258.29,
       "breakevenMovePct": null,
-      "maxLoss": 1550.0,
-      "pcOI": 1.11,
-      "pcVol": 0.72,
+      "maxLoss": 671.5,
+      "pcOI": 1.18,
+      "pcVol": 1.02,
       "debitStrategy": false,
       "liquidity": {
-        "minOI": 2056,
-        "worstSpreadPct": 10.1,
-        "midPremium": 4.5,
-        "fillPremium": 4.07,
+        "minOI": 121,
+        "worstSpreadPct": 4.6,
+        "midPremium": 3.28,
+        "fillPremium": 3.15,
         "weakLeg": {
-          "type": "put",
-          "strike": 165.0,
+          "type": "call",
+          "strike": 265.0,
           "action": "buy"
         },
         "legQuotes": [
           {
             "type": "put",
-            "strike": 175.0,
+            "strike": 185.0,
             "action": "sell",
-            "bid": 8.7,
-            "ask": 9.05,
-            "oi": 4409
+            "bid": 5.1,
+            "ask": 5.25,
+            "oi": 1747
           },
           {
             "type": "put",
-            "strike": 165.0,
+            "strike": 175.0,
             "action": "buy",
-            "bid": 6.15,
-            "ask": 6.7,
-            "oi": 2056
+            "bid": 3.2,
+            "ask": 3.35,
+            "oi": 8622
           },
           {
             "type": "call",
-            "strike": 290.0,
+            "strike": 255.0,
             "action": "sell",
-            "bid": 5.8,
-            "ask": 6.2,
-            "oi": 2975
+            "bid": 4.25,
+            "ask": 4.4,
+            "oi": 167
           },
           {
             "type": "call",
-            "strike": 310.0,
+            "strike": 265.0,
             "action": "buy",
-            "bid": 3.75,
-            "ask": 4.15,
-            "oi": 9210
+            "bid": 2.89,
+            "ask": 2.99,
+            "oi": 121
           }
         ],
-        "expiryOI": 339806
+        "expiryOI": 164800
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.47,
+      "newsSentiment": 0.16,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Gas Turbines Are Sold Out. That\u2019s Bloom Energy\u2019s Opening, and Its Biggest Risk.",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/04/gas-turbines-are-sold-out-thats-bloom-energys-opening-and-its-biggest-risk/",
+          "sentiment": -0.27
+        },
         {
           "title": "Bloom Energy Has the Demand. Can It Build Fast Enough to Take Advantage?",
           "publisher": "Motley Fool",
@@ -3276,162 +3282,156 @@
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/stocks/articles/buy-growth-accelerates-despite-premium-160800769.html",
           "sentiment": 0.38
-        },
-        {
-          "title": "BE Gains 14.5% in a Week as Power Demand Grows: Can the Rally Last?",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/gains-14-5-week-power-152500519.html",
-          "sentiment": 0.66
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.6,
+      "ivRvRatio": 0.67,
       "realizedVol": 146.5,
-      "expDate": "2027-01-15",
+      "expDate": "2026-12-18",
       "legs": [
         {
           "type": "put",
-          "strike": 175.0,
+          "strike": 185.0,
           "action": "sell",
           "qty": 1
         },
         {
           "type": "put",
-          "strike": 165.0,
+          "strike": 175.0,
           "action": "buy",
           "qty": 1
         },
         {
           "type": "call",
-          "strike": 290.0,
+          "strike": 255.0,
           "action": "sell",
           "qty": 1
         },
         {
           "type": "call",
-          "strike": 310.0,
+          "strike": 265.0,
           "action": "buy",
           "qty": 1
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 274.3,
-      "sectorMedianPE": 32.7,
+      "peVsSectorPct": 295.8,
+      "sectorMedianPE": 33.0,
       "sectorPeerCount": 5,
       "sector": "Industrials"
     },
     {
       "sym": "AVGO",
-      "strat": "Bear Call Spread",
+      "strat": "Bear Put Spread",
       "side": "bear",
       "isETF": false,
       "spot": 317.18,
       "spotPriceStale": false,
-      "strike": "$355/360",
+      "strike": "$315/305",
       "hedge": null,
-      "exp": "Dec 11",
-      "dte": 7,
+      "exp": "Dec 31",
+      "dte": 26,
       "backExp": null,
       "backExpDate": null,
-      "pot": 38,
-      "ap": 860.4,
+      "pot": 41,
+      "ap": 1750.9,
       "ivr": 96,
       "ivRankLimited": false,
-      "dailyReturn": 11.79,
-      "roc": 16.5,
-      "score": 7.9,
+      "dailyReturn": null,
+      "roc": 124.72,
+      "score": 7.8,
       "buy": false,
       "momentum": "bear",
       "ret3m": -11.2,
       "sell": true,
       "ema": false,
       "earningsSoon": true,
-      "daysToEarnings": 5,
-      "marginOfSafety": true,
-      "delta": 0.19,
-      "iv": 86.7,
-      "premium": 0.83,
-      "breakeven": 355.82,
+      "daysToEarnings": 4,
+      "marginOfSafety": false,
+      "delta": -0.44,
+      "iv": 63.6,
+      "premium": 4.45,
+      "breakeven": 310.55,
       "breakevenLow": null,
       "breakevenHigh": null,
       "breakevenMovePct": null,
-      "maxLoss": 417.5,
-      "pcOI": 0.62,
-      "pcVol": 0.67,
-      "debitStrategy": false,
+      "maxLoss": 445.0,
+      "pcOI": 0.74,
+      "pcVol": 0.69,
+      "debitStrategy": true,
       "liquidity": {
-        "minOI": 1364,
-        "worstSpreadPct": 6.8,
-        "midPremium": 0.83,
-        "fillPremium": 0.69,
+        "minOI": 165,
+        "worstSpreadPct": 9.5,
+        "midPremium": 4.45,
+        "fillPremium": 5.3,
         "weakLeg": {
-          "type": "call",
-          "strike": 355.0,
-          "action": "sell"
+          "type": "put",
+          "strike": 315.0,
+          "action": "buy"
         },
         "legQuotes": [
           {
-            "type": "call",
-            "strike": 355.0,
-            "action": "sell",
-            "bid": 4.35,
-            "ask": 4.65,
-            "oi": 1364
+            "type": "put",
+            "strike": 315.0,
+            "action": "buy",
+            "bid": 19.8,
+            "ask": 21.65,
+            "oi": 165
           },
           {
-            "type": "call",
-            "strike": 360.0,
-            "action": "buy",
-            "bid": 3.55,
-            "ask": 3.8,
-            "oi": 4806
+            "type": "put",
+            "strike": 305.0,
+            "action": "sell",
+            "bid": 15.5,
+            "ask": 17.05,
+            "oi": 168
           }
         ],
-        "expiryOI": 78959
+        "expiryOI": 23534
       },
-      "potIsProfitProb": false,
-      "newsSentiment": -0.37,
-      "newsSentimentLabel": "Negative",
+      "potIsProfitProb": true,
+      "newsSentiment": 0.07,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
-          "title": "Wall Street Braces for Wild Swing in Broadcom Stock",
-          "publisher": "GuruFocus.com",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-braces-wild-swing-201444235.html",
+          "title": "Is Broadcom Stock a Buy After OpenAI Reportedly Fell Short of Its Sales Target?",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/04/is-broadcom-stock-a-buy-after-openai-reportedly-fell-short-of-its-sales-target/",
           "sentiment": 0.0
         },
         {
-          "title": "Broadcom Stocks Drop 6.31% Five Days Before Earnings as OpenAI Doubts Spread",
-          "publisher": "GuruFocus.com",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-drop-6-31-182442095.html",
-          "sentiment": -0.51
+          "title": "Here's Why Broadcom Inc. (AVGO) Fell More Than Broader Market",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-broadcom-inc-avgo-214503218.html",
+          "sentiment": 0.0
         },
         {
-          "title": "Broadcom's Earnings Risk Lies In The Weeks After",
-          "publisher": "Trefis",
-          "link": "https://www.trefis.com/stock/avgo/articles/631305/broadcom-s-earnings-risk-lies-in-the-weeks-after/2026-12-04",
-          "sentiment": -0.6
+          "title": "Why Broadcom Is Morgan Stanley\u2019s New Top AI Chip Stock",
+          "publisher": "Barchart",
+          "link": "https://www.barchart.com/story/news/9147173/why-broadcom-is-morgan-stanleys-new-top-ai-chip-stock",
+          "sentiment": 0.2
         }
       ],
-      "volRegime": "Fair",
-      "ivRvRatio": 1.06,
+      "volRegime": "Cheap",
+      "ivRvRatio": 0.77,
       "realizedVol": 82.1,
-      "expDate": "2026-12-11",
+      "expDate": "2026-12-31",
       "legs": [
         {
-          "type": "call",
-          "strike": 355.0,
-          "action": "sell",
+          "type": "put",
+          "strike": 315.0,
+          "action": "buy",
           "qty": 1
         },
         {
-          "type": "call",
-          "strike": 360.0,
-          "action": "buy",
+          "type": "put",
+          "strike": 305.0,
+          "action": "sell",
           "qty": 1
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 17.4,
+      "peVsSectorPct": 11.3,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23,
       "sector": "Technology"
@@ -3446,11 +3446,11 @@
       "strike": "$200/210",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
       "pot": 40,
-      "ap": 4635.0,
+      "ap": 4991.5,
       "ivr": 94,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -3462,10 +3462,10 @@
       "sell": false,
       "ema": false,
       "earningsSoon": false,
-      "daysToEarnings": 67,
+      "daysToEarnings": 66,
       "marginOfSafety": false,
       "delta": 0.46,
-      "iv": 60.3,
+      "iv": 62.4,
       "premium": 3.6,
       "breakeven": 203.6,
       "breakevenLow": null,
@@ -3503,7 +3503,7 @@
             "oi": 2324
           }
         ],
-        "expiryOI": 52408
+        "expiryOI": 52475
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.0,
@@ -3529,7 +3529,7 @@
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.69,
+      "ivRvRatio": 0.71,
       "realizedVol": 88.0,
       "expDate": "2026-12-18",
       "legs": [
@@ -3562,14 +3562,14 @@
       "strike": "$95/105/165/175",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 42,
-      "ap": 269.4,
+      "ap": 276.0,
       "ivr": 50,
       "ivRankLimited": true,
-      "dailyReturn": 7.38,
+      "dailyReturn": 7.56,
       "roc": 31.0,
       "score": 7.0,
       "buy": true,
@@ -3581,15 +3581,15 @@
       "daysToEarnings": null,
       "marginOfSafety": false,
       "delta": -0.01,
-      "iv": 81.9,
+      "iv": 82.9,
       "premium": 3.1,
       "breakeven": 101.9,
       "breakevenLow": 101.9,
       "breakevenHigh": 168.1,
       "breakevenMovePct": null,
       "maxLoss": 690.0,
-      "pcOI": 1.67,
-      "pcVol": 1.0,
+      "pcOI": 1.65,
+      "pcVol": 0.96,
       "debitStrategy": false,
       "liquidity": {
         "minOI": 1547,
@@ -3635,10 +3635,10 @@
             "oi": 1547
           }
         ],
-        "expiryOI": 397187
+        "expiryOI": 399577
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.15,
+      "newsSentiment": 0.01,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
@@ -3648,10 +3648,16 @@
           "sentiment": 0.3
         },
         {
-          "title": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX",
-          "publisher": "Stocktwits",
-          "link": "https://stocktwits.com/news-articles/markets/equity/anthropic-overtakes-tesla-hitting-1-7-trillion-market-cap-but-still-trails-space-x/cN5IBqER9sm",
-          "sentiment": 0.0
+          "title": "Could $25,000 Invested in Anthropic Help You Retire Early?",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/04/could-25-000-invested-in-anthropic-help-you-retire-early/",
+          "sentiment": 0.4
+        },
+        {
+          "title": "Anthropic (ANT) Joins NSA Quantum Encryption Warning After Research Exposes Future Risks",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-ant-joins-nsa-quantum-231702343.html",
+          "sentiment": -0.66
         }
       ],
       "volRegime": "Unknown",
@@ -3695,11 +3701,11 @@
       "strike": "$725/715",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
       "pot": 44,
-      "ap": 3527.2,
+      "ap": 3798.5,
       "ivr": 92,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -3711,10 +3717,10 @@
       "sell": true,
       "ema": true,
       "earningsSoon": true,
-      "daysToEarnings": 13,
+      "daysToEarnings": 12,
       "marginOfSafety": false,
-      "delta": -0.45,
-      "iv": 89.1,
+      "delta": -0.46,
+      "iv": 92.3,
       "premium": 4.25,
       "breakeven": 720.75,
       "breakevenLow": null,
@@ -3722,7 +3728,7 @@
       "breakevenMovePct": null,
       "maxLoss": 425.0,
       "pcOI": 1.0,
-      "pcVol": 0.79,
+      "pcVol": 0.81,
       "debitStrategy": true,
       "liquidity": {
         "minOI": 133,
@@ -3752,11 +3758,11 @@
             "oi": 133
           }
         ],
-        "expiryOI": 696599
+        "expiryOI": 697499
       },
       "potIsProfitProb": true,
-      "newsSentiment": -0.09,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": -0.2,
+      "newsSentimentLabel": "Negative",
       "newsHeadlines": [
         {
           "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
@@ -3765,20 +3771,20 @@
           "sentiment": -0.62
         },
         {
-          "title": "Goldman Sachs Just Called Micron Stock a Buy. Here's Why I'm Not Buying Yet.",
+          "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here\u2019s the Better Buy.",
           "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/04/goldman-sachs-just-called-micron-stock-a-buy-here-s-why-i-m-not-buying-yet/",
-          "sentiment": 0.0
+          "link": "https://www.fool.com/investing/2026/12/04/micron-vs-taiwan-semiconductor-the-capex-supercycle-is-big-enough-for-both-here-s-the-better-buy/",
+          "sentiment": 0.44
         },
         {
-          "title": "Micron Stocks Drop 5.61% as AI Chip Rout Erases Thursday's Rally",
-          "publisher": "GuruFocus.com",
-          "link": "https://finance.yahoo.com/technology/ai/articles/micron-stocks-drop-5-61-190431476.html",
-          "sentiment": 0.34
+          "title": "A NAND Warning Hit Micron. Its President Said He Doesn\u2019t \u201cSee a Time\u201d Memory Comes Into Balance",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/a-nand-warning-hit-micron-its-president-said-he-doesnt-see-a-time-memory-comes-into-balance?ref=yahoofinance&tlnk=yf-261204-mvhvq59g",
+          "sentiment": -0.42
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.73,
+      "ivRvRatio": 0.75,
       "realizedVol": 122.5,
       "expDate": "2026-12-18",
       "legs": [
@@ -3796,7 +3802,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -71.6,
+      "peVsSectorPct": -70.4,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23,
       "sector": "Technology"
@@ -3811,11 +3817,11 @@
       "strike": "$420/430",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
       "pot": 39,
-      "ap": 4205.6,
+      "ap": 4529.1,
       "ivr": 86,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -3827,10 +3833,10 @@
       "sell": false,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 54,
+      "daysToEarnings": 53,
       "marginOfSafety": false,
       "delta": 0.43,
-      "iv": 48.4,
+      "iv": 50.1,
       "premium": 3.83,
       "breakeven": 423.82,
       "breakevenLow": null,
@@ -3868,7 +3874,7 @@
             "oi": 10580
           }
         ],
-        "expiryOI": 895572
+        "expiryOI": 897360
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.12,
@@ -3894,7 +3900,7 @@
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.77,
+      "ivRvRatio": 0.8,
       "realizedVol": 62.8,
       "expDate": "2026-12-18",
       "legs": [
@@ -3912,8 +3918,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 1888.1,
-      "sectorMedianPE": 22.7,
+      "peVsSectorPct": 1892.5,
+      "sectorMedianPE": 22.6,
       "sectorPeerCount": 4,
       "sector": "Consumer Cyclical"
     },
@@ -3927,11 +3933,11 @@
       "strike": "$450/440",
       "hedge": null,
       "exp": "Dec 24",
-      "dte": 20,
+      "dte": 19,
       "backExp": null,
       "backExpDate": null,
       "pot": 43,
-      "ap": 2601.5,
+      "ap": 2738.5,
       "ivr": 93,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -3943,10 +3949,10 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 60,
+      "daysToEarnings": 59,
       "marginOfSafety": false,
-      "delta": -0.45,
-      "iv": 71.6,
+      "delta": -0.46,
+      "iv": 73.3,
       "premium": 4.12,
       "breakeven": 445.88,
       "breakevenLow": null,
@@ -3954,7 +3960,7 @@
       "breakevenMovePct": null,
       "maxLoss": 412.5,
       "pcOI": 1.1,
-      "pcVol": 1.41,
+      "pcVol": 1.39,
       "debitStrategy": true,
       "liquidity": {
         "minOI": 216,
@@ -3984,33 +3990,27 @@
             "oi": 216
           }
         ],
-        "expiryOI": 23536
+        "expiryOI": 23537
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.08,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": -0.31,
+      "newsSentimentLabel": "Negative",
       "newsHeadlines": [
+        {
+          "title": "Jensen Huang Got a Brutal Bipartisan Grilling This Week. AMD CEO Lisa Su Joined President Trump at Taiwan Semiconductor's Groundbreaking.",
+          "publisher": "Barchart",
+          "link": "https://www.barchart.com/story/news/9147319/jensen-huang-got-a-brutal-bipartisan-grilling-this-week-amd-ceo-lisa-su-joined-president-trump-at-taiwan-semiconductor-s-groundbreaking",
+          "sentiment": -0.62
+        },
         {
           "title": "AMD Stock Is Down Around 30% From Its All-Time High. Is It Time to Buy This Beaten-Down AI Giant?",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/04/amd-stock-is-down-around-30-from-its-all-time-high-is-it-time-to-buy-this-beaten-down-ai-giant/",
           "sentiment": 0.0
-        },
-        {
-          "title": "Why Advanced Micro Devices Stock Is Down Today",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/04/why-advanced-micro-devices-stock-is-down-today/",
-          "sentiment": 0.25
-        },
-        {
-          "title": "Is AMD Stock a Buy Right Now?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/04/is-amd-stock-a-buy-right-now/",
-          "sentiment": 0.0
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.6,
+      "ivRvRatio": 0.61,
       "realizedVol": 120.3,
       "expDate": "2026-12-24",
       "legs": [
@@ -4035,74 +4035,74 @@
     },
     {
       "sym": "SPCX",
-      "strat": "Bear Put Spread",
+      "strat": "Bear Call Spread",
       "side": "bear",
       "isETF": false,
       "spot": 132.01,
       "spotPriceStale": false,
-      "strike": "$130/120",
+      "strike": "$145/152",
       "hedge": null,
-      "exp": "Dec 24",
-      "dte": 20,
+      "exp": "Dec 18",
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
-      "pot": 35,
-      "ap": 3825.2,
+      "pot": 43,
+      "ap": 398.7,
       "ivr": 45,
       "ivRankLimited": true,
-      "dailyReturn": null,
-      "roc": 209.6,
-      "score": 7.7,
+      "dailyReturn": 8.19,
+      "roc": 14.2,
+      "score": 7.5,
       "buy": false,
       "momentum": "bear",
       "ret3m": -10.8,
       "sell": true,
       "ema": false,
       "earningsSoon": false,
-      "daysToEarnings": 67,
-      "marginOfSafety": false,
-      "delta": -0.42,
-      "iv": 56.2,
-      "premium": 3.23,
-      "breakeven": 126.77,
+      "daysToEarnings": 66,
+      "marginOfSafety": true,
+      "delta": 0.22,
+      "iv": 58.3,
+      "premium": 1.07,
+      "breakeven": 146.06,
       "breakevenLow": null,
       "breakevenHigh": null,
       "breakevenMovePct": null,
-      "maxLoss": 323.0,
-      "pcOI": 0.61,
-      "pcVol": 0.72,
-      "debitStrategy": true,
+      "maxLoss": 643.5,
+      "pcOI": 0.88,
+      "pcVol": 1.5,
+      "debitStrategy": false,
       "liquidity": {
-        "minOI": 1464,
-        "worstSpreadPct": 6.7,
-        "midPremium": 3.23,
-        "fillPremium": 3.36,
+        "minOI": 1308,
+        "worstSpreadPct": 5.3,
+        "midPremium": 1.07,
+        "fillPremium": 1.04,
         "weakLeg": {
-          "type": "put",
-          "strike": 120.0,
-          "action": "sell"
+          "type": "call",
+          "strike": 152.5,
+          "action": "buy"
         },
         "legQuotes": [
           {
-            "type": "put",
-            "strike": 130.0,
-            "action": "buy",
-            "bid": 5.9,
-            "ask": 6.25,
-            "oi": 2062
+            "type": "call",
+            "strike": 145.0,
+            "action": "sell",
+            "bid": 1.8,
+            "ask": 1.85,
+            "oi": 24884
           },
           {
-            "type": "put",
-            "strike": 120.0,
-            "action": "sell",
-            "bid": 2.75,
-            "ask": 2.94,
-            "oi": 1464
+            "type": "call",
+            "strike": 152.5,
+            "action": "buy",
+            "bid": 0.74,
+            "ask": 0.78,
+            "oi": 1308
           }
         ],
-        "expiryOI": 52611
+        "expiryOI": 921689
       },
-      "potIsProfitProb": true,
+      "potIsProfitProb": false,
       "newsSentiment": 0.12,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
@@ -4126,26 +4126,26 @@
         }
       ],
       "volRegime": "Fair",
-      "ivRvRatio": 0.88,
+      "ivRvRatio": 0.91,
       "realizedVol": 64.0,
-      "expDate": "2026-12-24",
+      "expDate": "2026-12-18",
       "legs": [
         {
-          "type": "put",
-          "strike": 130.0,
-          "action": "buy",
+          "type": "call",
+          "strike": 145.0,
+          "action": "sell",
           "qty": 1
         },
         {
-          "type": "put",
-          "strike": 120.0,
-          "action": "sell",
+          "type": "call",
+          "strike": 152.5,
+          "action": "buy",
           "qty": 1
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 1655.4,
-      "sectorMedianPE": 32.7,
+      "peVsSectorPct": 1566.7,
+      "sectorMedianPE": 33.0,
       "sectorPeerCount": 5,
       "sector": "Industrials"
     },
@@ -4159,11 +4159,11 @@
       "strike": "$285/275",
       "hedge": null,
       "exp": "Dec 24",
-      "dte": 20,
+      "dte": 19,
       "backExp": null,
       "backExpDate": null,
       "pot": 41,
-      "ap": 3011.8,
+      "ap": 3170.3,
       "ivr": 84,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -4175,10 +4175,10 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 61,
+      "daysToEarnings": 60,
       "marginOfSafety": false,
       "delta": -0.47,
-      "iv": 37.4,
+      "iv": 38.3,
       "premium": 3.77,
       "breakeven": 281.23,
       "breakevenLow": null,
@@ -4230,7 +4230,7 @@
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.81,
+      "ivRvRatio": 0.83,
       "realizedVol": 46.0,
       "expDate": "2026-12-24",
       "legs": [
@@ -4248,8 +4248,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -6.3,
-      "sectorMedianPE": 15.8,
+      "peVsSectorPct": -7.5,
+      "sectorMedianPE": 16.1,
       "sectorPeerCount": 4,
       "sector": "Communication Services"
     },
@@ -4263,11 +4263,11 @@
       "strike": "$102/100",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
       "pot": 43,
-      "ap": 2406.7,
+      "ap": 2591.8,
       "ivr": 76,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -4279,10 +4279,10 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 68,
+      "daysToEarnings": 67,
       "marginOfSafety": false,
       "delta": -0.45,
-      "iv": 114.6,
+      "iv": 118.7,
       "premium": 1.3,
       "breakeven": 101.2,
       "breakevenLow": null,
@@ -4320,12 +4320,18 @@
             "oi": 8847
           }
         ],
-        "expiryOI": 1194240
+        "expiryOI": 1194383
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.0,
+      "newsSentiment": -0.14,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Stock Market Today, Dec. 4: Sandisk Rises Despite Goldman Sachs Target Cut and Competition Headlines",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-sandisk-rises-despite-goldman-sachs-target-cut-and-competition-headlines/",
+          "sentiment": -0.42
+        },
         {
           "title": "Does SanDisk Stock's Big Year Change Anything?",
           "publisher": "Trefis",
@@ -4337,16 +4343,10 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/04/why-sandisk-stock-dropped-then-popped-on-friday/",
           "sentiment": 0.0
-        },
-        {
-          "title": "Stocks to Watch: Nvidia, Sandisk, CoreWeave, Strategy",
-          "publisher": "The Wall Street Journal",
-          "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/stocks-to-watch-nvidia-sandisk-coreweave-strategy-2yYNOrMOyITZc8bOfuPj?siteid=yhoof2&yptr=yahoo",
-          "sentiment": 0.0
         }
       ],
-      "volRegime": "Cheap",
-      "ivRvRatio": 0.85,
+      "volRegime": "Fair",
+      "ivRvRatio": 0.88,
       "realizedVol": 134.7,
       "expDate": "2026-12-18",
       "legs": [
@@ -4364,7 +4364,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -83.2,
+      "peVsSectorPct": -81.2,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23,
       "sector": "Technology"
@@ -4379,11 +4379,11 @@
       "strike": "$58/56",
       "hedge": null,
       "exp": "Dec 31",
-      "dte": 27,
+      "dte": 26,
       "backExp": null,
       "backExpDate": null,
       "pot": 41,
-      "ap": 2145.5,
+      "ap": 2228.0,
       "ivr": 74,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -4395,10 +4395,10 @@
       "sell": true,
       "ema": false,
       "earningsSoon": false,
-      "daysToEarnings": 55,
+      "daysToEarnings": 54,
       "marginOfSafety": false,
       "delta": -0.44,
-      "iv": 67.7,
+      "iv": 68.9,
       "premium": 0.77,
       "breakeven": 57.23,
       "breakevenLow": null,
@@ -4436,12 +4436,18 @@
             "oi": 126
           }
         ],
-        "expiryOI": 49528
+        "expiryOI": 49542
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.0,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Why Intel (INTC) Dipped More Than Broader Market Today",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-intel-intc-dipped-more-214503853.html",
+          "sentiment": 0.0
+        },
         {
           "title": "Intel (INTC) Handed Nearly 10% Of Its Equity To The U.S. Government",
           "publisher": "Simply Wall St.",
@@ -4453,16 +4459,10 @@
           "publisher": "GuruFocus.com",
           "link": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-slide-6-39-190122397.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "Why Nvidia, Oracle, Micron, Intel, AMD, and Broadcom All Getting Clobbered Today (And What It Means for Investors)",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/",
-          "sentiment": 0.0
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.69,
+      "ivRvRatio": 0.7,
       "realizedVol": 98.1,
       "expDate": "2026-12-31",
       "legs": [
@@ -4490,14 +4490,14 @@
       "strike": "$65/70/92/98",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 40,
-      "ap": 226.0,
+      "ap": 231.5,
       "ivr": 90,
       "ivRankLimited": false,
-      "dailyReturn": 3.1,
+      "dailyReturn": 3.17,
       "roc": 26.0,
       "score": 7.7,
       "buy": true,
@@ -4506,10 +4506,10 @@
       "sell": false,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 54,
+      "daysToEarnings": 53,
       "marginOfSafety": true,
-      "delta": 0.0,
-      "iv": 47.6,
+      "delta": -0.0,
+      "iv": 48.1,
       "premium": 1.3,
       "breakeven": 68.7,
       "breakevenLow": 68.7,
@@ -4589,7 +4589,7 @@
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.67,
+      "ivRvRatio": 0.68,
       "realizedVol": 71.1,
       "expDate": "2027-01-15",
       "legs": [
@@ -4634,14 +4634,14 @@
       "strike": "$430/450",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 41,
-      "ap": 104.3,
+      "ap": 106.8,
       "ivr": 74,
       "ivRankLimited": false,
-      "dailyReturn": 5.71,
+      "dailyReturn": 5.85,
       "roc": 12.0,
       "score": 6.8,
       "buy": false,
@@ -4650,10 +4650,10 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 60,
+      "daysToEarnings": 59,
       "marginOfSafety": true,
       "delta": 0.21,
-      "iv": 42.5,
+      "iv": 43.0,
       "premium": 2.4,
       "breakeven": 432.4,
       "breakevenLow": null,
@@ -4661,7 +4661,7 @@
       "breakevenMovePct": null,
       "maxLoss": 1760.0,
       "pcOI": 1.32,
-      "pcVol": 2.4,
+      "pcVol": 2.39,
       "debitStrategy": false,
       "liquidity": {
         "minOI": 560,
@@ -4717,7 +4717,7 @@
         }
       ],
       "volRegime": "Fair",
-      "ivRvRatio": 1.03,
+      "ivRvRatio": 1.05,
       "realizedVol": 41.1,
       "expDate": "2027-01-15",
       "legs": [
@@ -4735,8 +4735,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -10.7,
-      "sectorMedianPE": 8.4,
+      "peVsSectorPct": -12.9,
+      "sectorMedianPE": 8.5,
       "sectorPeerCount": 7,
       "sector": "Energy"
     },
@@ -4750,14 +4750,14 @@
       "strike": "$300/280",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 46,
-      "ap": 107.5,
+      "ap": 110.1,
       "ivr": 18,
       "ivRankLimited": false,
-      "dailyReturn": 5.89,
+      "dailyReturn": 6.04,
       "roc": 12.37,
       "score": 5.7,
       "buy": true,
@@ -4766,17 +4766,17 @@
       "sell": false,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 61,
+      "daysToEarnings": 60,
       "marginOfSafety": true,
       "delta": -0.23,
-      "iv": 29.2,
+      "iv": 29.5,
       "premium": 2.47,
       "breakeven": 297.52,
       "breakevenLow": null,
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 1752.5,
-      "pcOI": 1.13,
+      "pcOI": 1.14,
       "pcVol": 1.31,
       "debitStrategy": false,
       "liquidity": {
@@ -4807,7 +4807,7 @@
             "oi": 934
           }
         ],
-        "expiryOI": 17265
+        "expiryOI": 17201
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.73,
@@ -4821,7 +4821,7 @@
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 1.5,
+      "ivRvRatio": 1.51,
       "realizedVol": 19.5,
       "expDate": "2027-01-15",
       "legs": [
@@ -4854,14 +4854,14 @@
       "strike": "$195/210/280/300",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 53,
-      "ap": 89.1,
+      "ap": 91.2,
       "ivr": 35,
       "ivRankLimited": false,
-      "dailyReturn": 4.88,
+      "dailyReturn": 5.0,
       "roc": 10.25,
       "score": 6.4,
       "buy": false,
@@ -4870,10 +4870,10 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 54,
+      "daysToEarnings": 53,
       "marginOfSafety": true,
       "delta": -0.02,
-      "iv": 50.2,
+      "iv": 50.8,
       "premium": 2.05,
       "breakeven": 207.95,
       "breakevenLow": 207.95,
@@ -4927,7 +4927,7 @@
             "oi": 1279
           }
         ],
-        "expiryOI": 22773
+        "expiryOI": 22755
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.23,
@@ -4953,7 +4953,7 @@
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 2.08,
+      "ivRvRatio": 2.11,
       "realizedVol": 24.1,
       "expDate": "2027-01-15",
       "legs": [
@@ -4998,14 +4998,14 @@
       "strike": "$360/350",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
       "pot": 38,
-      "ap": 365.0,
+      "ap": 393.1,
       "ivr": 41,
       "ivRankLimited": false,
-      "dailyReturn": 10.0,
+      "dailyReturn": 10.77,
       "roc": 14.0,
       "score": 7.5,
       "buy": true,
@@ -5014,10 +5014,10 @@
       "sell": false,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 60,
+      "daysToEarnings": 59,
       "marginOfSafety": true,
       "delta": -0.19,
-      "iv": 29.4,
+      "iv": 30.4,
       "premium": 1.4,
       "breakeven": 358.6,
       "breakevenLow": null,
@@ -5025,7 +5025,7 @@
       "breakevenMovePct": null,
       "maxLoss": 860.0,
       "pcOI": 0.75,
-      "pcVol": 0.56,
+      "pcVol": 0.83,
       "debitStrategy": false,
       "liquidity": {
         "minOI": 338,
@@ -5055,7 +5055,7 @@
             "oi": 338
           }
         ],
-        "expiryOI": 12335
+        "expiryOI": 12333
       },
       "potIsProfitProb": false,
       "newsSentiment": -0.23,
@@ -5069,7 +5069,7 @@
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 1.68,
+      "ivRvRatio": 1.74,
       "realizedVol": 17.5,
       "expDate": "2026-12-18",
       "legs": [
@@ -5102,14 +5102,14 @@
       "strike": "$130/120",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
-      "pot": 55,
-      "ap": 182.5,
+      "pot": 56,
+      "ap": 196.5,
       "ivr": 11,
       "ivRankLimited": false,
-      "dailyReturn": 5.0,
+      "dailyReturn": 5.38,
       "roc": 7.0,
       "score": 5.9,
       "buy": true,
@@ -5118,10 +5118,10 @@
       "sell": false,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 67,
+      "daysToEarnings": 66,
       "marginOfSafety": true,
       "delta": -0.28,
-      "iv": 16.2,
+      "iv": 16.8,
       "premium": 0.7,
       "breakeven": 129.3,
       "breakevenLow": null,
@@ -5185,7 +5185,7 @@
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 1.32,
+      "ivRvRatio": 1.37,
       "realizedVol": 12.3,
       "expDate": "2026-12-18",
       "legs": [
@@ -5210,67 +5210,67 @@
       "isETF": false,
       "spot": 83.94,
       "spotPriceStale": false,
-      "strike": "$79/77",
+      "strike": "$75/65",
       "hedge": null,
-      "exp": "Dec 11",
-      "dte": 7,
+      "exp": "Jan 15",
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
-      "pot": 40,
-      "ap": 560.5,
+      "pot": 33,
+      "ap": 56.5,
       "ivr": 87,
       "ivRankLimited": false,
-      "dailyReturn": 3.07,
-      "roc": 10.75,
-      "score": 8.3,
+      "dailyReturn": 1.55,
+      "roc": 6.35,
+      "score": 8.5,
       "buy": true,
       "momentum": "bull",
       "ret3m": 2.1,
       "sell": false,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 111,
+      "daysToEarnings": 110,
       "marginOfSafety": true,
-      "delta": -0.2,
-      "iv": 54.8,
-      "premium": 0.21,
-      "breakeven": 78.78,
+      "delta": -0.16,
+      "iv": 38.6,
+      "premium": 0.64,
+      "breakeven": 74.36,
       "breakevenLow": null,
       "breakevenHigh": null,
       "breakevenMovePct": null,
-      "maxLoss": 178.5,
-      "pcOI": 1.24,
-      "pcVol": 1.87,
+      "maxLoss": 936.5,
+      "pcOI": 0.58,
+      "pcVol": 2.23,
       "debitStrategy": false,
       "liquidity": {
-        "minOI": 245,
-        "worstSpreadPct": null,
-        "midPremium": null,
-        "fillPremium": null,
+        "minOI": 10281,
+        "worstSpreadPct": 53.1,
+        "midPremium": 0.64,
+        "fillPremium": 0.49,
         "weakLeg": {
           "type": "put",
-          "strike": 77.0,
+          "strike": 65.0,
           "action": "buy"
         },
         "legQuotes": [
           {
             "type": "put",
-            "strike": 79.0,
+            "strike": 75.0,
             "action": "sell",
-            "bid": 0.0,
-            "ask": 0.87,
-            "oi": 1256
+            "bid": 0.65,
+            "ask": 1.12,
+            "oi": 26934
           },
           {
             "type": "put",
-            "strike": 77.0,
+            "strike": 65.0,
             "action": "buy",
-            "bid": 0.01,
-            "ask": 0.26,
-            "oi": 245
+            "bid": 0.2,
+            "ask": 0.3,
+            "oi": 10281
           }
         ],
-        "expiryOI": 8801
+        "expiryOI": 366255
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.0,
@@ -5295,27 +5295,27 @@
           "sentiment": 0.0
         }
       ],
-      "volRegime": "Rich",
-      "ivRvRatio": 1.16,
+      "volRegime": "Cheap",
+      "ivRvRatio": 0.82,
       "realizedVol": 47.1,
-      "expDate": "2026-12-11",
+      "expDate": "2027-01-15",
       "legs": [
         {
           "type": "put",
-          "strike": 79.0,
+          "strike": 75.0,
           "action": "sell",
           "qty": 1
         },
         {
           "type": "put",
-          "strike": 77.0,
+          "strike": 65.0,
           "action": "buy",
           "qty": 1
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -59.0,
-      "sectorMedianPE": 22.7,
+      "peVsSectorPct": -58.5,
+      "sectorMedianPE": 22.6,
       "sectorPeerCount": 4,
       "sector": "Consumer Cyclical"
     },
@@ -5329,14 +5329,14 @@
       "strike": "$88/92/105/115",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 42,
-      "ap": 113.0,
+      "ap": 115.7,
       "ivr": 15,
       "ivRankLimited": false,
-      "dailyReturn": 3.1,
+      "dailyReturn": 3.17,
       "roc": 13.0,
       "score": 6.4,
       "buy": false,
@@ -5345,10 +5345,10 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 62,
+      "daysToEarnings": 61,
       "marginOfSafety": true,
       "delta": 0.02,
-      "iv": 22.9,
+      "iv": 23.2,
       "premium": 1.3,
       "breakeven": 91.2,
       "breakevenLow": 91.2,
@@ -5428,7 +5428,7 @@
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 1.17,
+      "ivRvRatio": 1.19,
       "realizedVol": 19.5,
       "expDate": "2027-01-15",
       "legs": [
@@ -5459,7 +5459,7 @@
       ],
       "valuationLabel": "Cheap",
       "peVsSectorPct": 0.0,
-      "sectorMedianPE": 8.4,
+      "sectorMedianPE": 8.5,
       "sectorPeerCount": 7,
       "sector": "Energy"
     },
@@ -5473,14 +5473,14 @@
       "strike": "$175/165",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 36,
-      "ap": 95.6,
+      "ap": 97.9,
       "ivr": 27,
       "ivRankLimited": false,
-      "dailyReturn": 2.62,
+      "dailyReturn": 2.68,
       "roc": 11.0,
       "score": 7.4,
       "buy": true,
@@ -5489,10 +5489,10 @@
       "sell": false,
       "ema": false,
       "earningsSoon": false,
-      "daysToEarnings": 67,
+      "daysToEarnings": 66,
       "marginOfSafety": true,
       "delta": -0.18,
-      "iv": 27.9,
+      "iv": 28.2,
       "premium": 1.1,
       "breakeven": 173.9,
       "breakevenLow": null,
@@ -5530,7 +5530,7 @@
             "oi": 1901
           }
         ],
-        "expiryOI": 80705
+        "expiryOI": 80584
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.35,
@@ -5550,7 +5550,7 @@
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 1.23,
+      "ivRvRatio": 1.24,
       "realizedVol": 22.7,
       "expDate": "2027-01-15",
       "legs": [
@@ -5583,14 +5583,14 @@
       "strike": "$38/39/44/45",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
       "pot": 40,
-      "ap": 756.1,
+      "ap": 814.2,
       "ivr": 19,
       "ivRankLimited": false,
-      "dailyReturn": 2.07,
+      "dailyReturn": 2.23,
       "roc": 29.0,
       "score": 6.5,
       "buy": true,
@@ -5599,10 +5599,10 @@
       "sell": false,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 61,
+      "daysToEarnings": 60,
       "marginOfSafety": true,
       "delta": -0.02,
-      "iv": 36.1,
+      "iv": 37.4,
       "premium": 0.29,
       "breakeven": 38.71,
       "breakevenLow": 38.71,
@@ -5610,7 +5610,7 @@
       "breakevenMovePct": null,
       "maxLoss": 71.0,
       "pcOI": 0.8,
-      "pcVol": 1.25,
+      "pcVol": 1.22,
       "debitStrategy": false,
       "liquidity": {
         "minOI": 328,
@@ -5656,7 +5656,7 @@
             "oi": 13795
           }
         ],
-        "expiryOI": 231475
+        "expiryOI": 231547
       },
       "potIsProfitProb": false,
       "newsSentiment": -0.11,
@@ -5682,7 +5682,7 @@
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 1.2,
+      "ivRvRatio": 1.25,
       "realizedVol": 30.0,
       "expDate": "2026-12-18",
       "legs": [
@@ -5727,14 +5727,14 @@
       "strike": "$110/120/140/150",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 36,
-      "ap": 103.9,
+      "ap": 106.4,
       "ivr": 23,
       "ivRankLimited": false,
-      "dailyReturn": 2.85,
+      "dailyReturn": 2.91,
       "roc": 11.95,
       "score": 6.7,
       "buy": true,
@@ -5743,10 +5743,10 @@
       "sell": false,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 47,
+      "daysToEarnings": 46,
       "marginOfSafety": true,
       "delta": -0.05,
-      "iv": 24.3,
+      "iv": 24.6,
       "premium": 1.19,
       "breakeven": 118.81,
       "breakevenLow": 118.81,
@@ -5826,7 +5826,7 @@
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 1.31,
+      "ivRvRatio": 1.33,
       "realizedVol": 18.5,
       "expDate": "2027-01-15",
       "legs": [
@@ -5866,14 +5866,14 @@
       "strike": "$360/340",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 48,
-      "ap": 105.3,
+      "ap": 107.9,
       "ivr": 42,
       "ivRankLimited": false,
-      "dailyReturn": 5.77,
+      "dailyReturn": 5.91,
       "roc": 12.12,
       "score": 7.3,
       "buy": true,
@@ -5882,17 +5882,17 @@
       "sell": false,
       "ema": false,
       "earningsSoon": false,
-      "daysToEarnings": 54,
+      "daysToEarnings": 53,
       "marginOfSafety": true,
       "delta": -0.24,
-      "iv": 22.5,
+      "iv": 22.8,
       "premium": 2.42,
       "breakeven": 357.57,
       "breakevenLow": null,
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 1757.5,
-      "pcOI": 0.88,
+      "pcOI": 0.87,
       "pcVol": 1.52,
       "debitStrategy": false,
       "liquidity": {
@@ -5923,7 +5923,7 @@
             "oi": 264
           }
         ],
-        "expiryOI": 8193
+        "expiryOI": 8269
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.17,
@@ -5949,7 +5949,7 @@
         }
       ],
       "volRegime": "Fair",
-      "ivRvRatio": 1.1,
+      "ivRvRatio": 1.12,
       "realizedVol": 20.4,
       "expDate": "2027-01-15",
       "legs": [
@@ -5967,8 +5967,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -32.1,
-      "sectorMedianPE": 32.7,
+      "peVsSectorPct": -32.7,
+      "sectorMedianPE": 33.0,
       "sectorPeerCount": 5,
       "sector": "Industrials"
     },
@@ -5982,11 +5982,11 @@
       "strike": "$200/190",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 32,
-      "ap": 1934.3,
+      "ap": 1981.5,
       "ivr": 54,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -5998,17 +5998,17 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 55,
+      "daysToEarnings": 54,
       "marginOfSafety": false,
       "delta": -0.38,
-      "iv": 30.9,
+      "iv": 31.2,
       "premium": 3.1,
       "breakeven": 196.9,
       "breakevenLow": null,
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 310.0,
-      "pcOI": 1.92,
+      "pcOI": 1.94,
       "pcVol": 1.01,
       "debitStrategy": true,
       "liquidity": {
@@ -6039,7 +6039,7 @@
             "oi": 1226
           }
         ],
-        "expiryOI": 23375
+        "expiryOI": 23308
       },
       "potIsProfitProb": true,
       "newsSentiment": -0.14,
@@ -6065,7 +6065,7 @@
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.81,
+      "ivRvRatio": 0.82,
       "realizedVol": 38.2,
       "expDate": "2027-01-15",
       "legs": [
@@ -6083,7 +6083,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -27.5,
+      "peVsSectorPct": -26.1,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23,
       "sector": "Technology"
@@ -6098,11 +6098,11 @@
       "strike": "$16/16",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
       "pot": 37,
-      "ap": 2824.3,
+      "ap": 3041.6,
       "ivr": 59,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -6114,10 +6114,10 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 90,
+      "daysToEarnings": 89,
       "marginOfSafety": false,
       "delta": -0.47,
-      "iv": 54.7,
+      "iv": 56.6,
       "premium": 0.48,
       "breakeven": 16.02,
       "breakevenLow": null,
@@ -6125,7 +6125,7 @@
       "breakevenMovePct": null,
       "maxLoss": 48.0,
       "pcOI": 1.06,
-      "pcVol": 19.55,
+      "pcVol": 19.5,
       "debitStrategy": true,
       "liquidity": {
         "minOI": 1611,
@@ -6155,7 +6155,7 @@
             "oi": 2579
           }
         ],
-        "expiryOI": 512893
+        "expiryOI": 512896
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.0,
@@ -6169,7 +6169,7 @@
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 1.49,
+      "ivRvRatio": 1.54,
       "realizedVol": 36.7,
       "expDate": "2026-12-18",
       "legs": [
@@ -6187,8 +6187,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -53.6,
-      "sectorMedianPE": 8.4,
+      "peVsSectorPct": -54.1,
+      "sectorMedianPE": 8.5,
       "sectorPeerCount": 7,
       "sector": "Energy"
     },
@@ -6202,14 +6202,14 @@
       "strike": "$39/41/49/52",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 38,
-      "ap": 132.9,
+      "ap": 136.1,
       "ivr": 0,
       "ivRankLimited": false,
-      "dailyReturn": 1.27,
+      "dailyReturn": 1.3,
       "roc": 15.29,
       "score": 6.2,
       "buy": false,
@@ -6218,10 +6218,10 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 67,
+      "daysToEarnings": 66,
       "marginOfSafety": true,
       "delta": -0.01,
-      "iv": 29.0,
+      "iv": 29.4,
       "premium": 0.54,
       "breakeven": 40.47,
       "breakevenLow": 40.47,
@@ -6295,7 +6295,7 @@
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 1.37,
+      "ivRvRatio": 1.39,
       "realizedVol": 21.1,
       "expDate": "2027-01-15",
       "legs": [
@@ -6325,8 +6325,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 157.1,
-      "sectorMedianPE": 8.4,
+      "peVsSectorPct": 152.9,
+      "sectorMedianPE": 8.5,
       "sectorPeerCount": 7,
       "sector": "Energy"
     },
@@ -6340,14 +6340,14 @@
       "strike": "$135/145/170/180",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 37,
-      "ap": 139.0,
+      "ap": 142.4,
       "ivr": 53,
       "ivRankLimited": false,
-      "dailyReturn": 3.81,
+      "dailyReturn": 3.9,
       "roc": 16.0,
       "score": 7.2,
       "buy": false,
@@ -6356,10 +6356,10 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 61,
+      "daysToEarnings": 60,
       "marginOfSafety": true,
       "delta": 0.03,
-      "iv": 24.4,
+      "iv": 24.7,
       "premium": 1.6,
       "breakeven": 143.4,
       "breakevenLow": 143.4,
@@ -6427,7 +6427,7 @@
         }
       ],
       "volRegime": "Fair",
-      "ivRvRatio": 1.06,
+      "ivRvRatio": 1.07,
       "realizedVol": 23.1,
       "expDate": "2027-01-15",
       "legs": [
@@ -6472,14 +6472,14 @@
       "strike": "$55/47",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 26,
-      "ap": 35.3,
+      "ap": 36.1,
       "ivr": 78,
       "ivRankLimited": false,
-      "dailyReturn": 0.77,
+      "dailyReturn": 0.79,
       "roc": 4.06,
       "score": 6.9,
       "buy": true,
@@ -6488,10 +6488,10 @@
       "sell": false,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 69,
+      "daysToEarnings": 68,
       "marginOfSafety": true,
       "delta": -0.13,
-      "iv": 28.1,
+      "iv": 28.4,
       "premium": 0.33,
       "breakeven": 54.67,
       "breakevenLow": null,
@@ -6529,12 +6529,18 @@
             "oi": 1254
           }
         ],
-        "expiryOI": 34118
+        "expiryOI": 34109
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.16,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": 0.11,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Here\u2019s Why British American Tobacco (BTI) Ranks on Billionaire Ray Dalio\u2019s High Dividend Stock List",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-british-american-tobacco-bti-022051604.html",
+          "sentiment": 0.0
+        },
         {
           "title": "Wall Street Bulls Look Optimistic About British American Tobacco (BTI): Should You Buy?",
           "publisher": "Zacks",
@@ -6549,7 +6555,7 @@
         }
       ],
       "volRegime": "Fair",
-      "ivRvRatio": 0.92,
+      "ivRvRatio": 0.93,
       "realizedVol": 30.4,
       "expDate": "2027-01-15",
       "legs": [
@@ -6582,26 +6588,26 @@
       "strike": "$25/20",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 29,
-      "ap": 26.1,
+      "ap": 26.7,
       "ivr": 25,
       "ivRankLimited": false,
-      "dailyReturn": 0.36,
+      "dailyReturn": 0.37,
       "roc": 3.0,
-      "score": 5.2,
+      "score": 5.3,
       "buy": true,
       "momentum": "bull",
       "ret3m": 23.5,
       "sell": false,
       "ema": false,
       "earningsSoon": false,
-      "daysToEarnings": 43,
+      "daysToEarnings": 42,
       "marginOfSafety": true,
       "delta": -0.14,
-      "iv": 41.6,
+      "iv": 42.1,
       "premium": 0.15,
       "breakeven": 24.85,
       "breakevenLow": null,
@@ -6665,7 +6671,7 @@
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 1.64,
+      "ivRvRatio": 1.66,
       "realizedVol": 25.4,
       "expDate": "2027-01-15",
       "legs": [
@@ -6683,7 +6689,7 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 14.6,
+      "peVsSectorPct": 11.5,
       "sectorMedianPE": 16.1,
       "sectorPeerCount": 10,
       "sector": "Financial Services"
@@ -6698,14 +6704,14 @@
       "strike": "$40/45/52/58",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 37,
-      "ap": 32.2,
+      "ap": 32.9,
       "ivr": 44,
       "ivRankLimited": false,
-      "dailyReturn": 0.44,
+      "dailyReturn": 0.45,
       "roc": 3.7,
       "score": 5.8,
       "buy": true,
@@ -6714,10 +6720,10 @@
       "sell": false,
       "ema": false,
       "earningsSoon": false,
-      "daysToEarnings": 70,
+      "daysToEarnings": 69,
       "marginOfSafety": true,
       "delta": -0.01,
-      "iv": 22.1,
+      "iv": 22.4,
       "premium": 0.18,
       "breakeven": 44.81,
       "breakevenLow": 44.81,
@@ -6771,7 +6777,7 @@
             "oi": 957
           }
         ],
-        "expiryOI": 29704
+        "expiryOI": 29696
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.55,
@@ -6797,7 +6803,7 @@
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 1.22,
+      "ivRvRatio": 1.24,
       "realizedVol": 18.1,
       "expDate": "2027-01-15",
       "legs": [
@@ -6827,8 +6833,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 178.6,
-      "sectorMedianPE": 8.4,
+      "peVsSectorPct": 174.1,
+      "sectorMedianPE": 8.5,
       "sectorPeerCount": 7,
       "sector": "Energy"
     },
@@ -6842,11 +6848,11 @@
       "strike": "$75/70",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 34,
-      "ap": 1934.3,
+      "ap": 1981.5,
       "ivr": 89,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -6858,10 +6864,10 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 73,
+      "daysToEarnings": 72,
       "marginOfSafety": false,
       "delta": -0.41,
-      "iv": 33.4,
+      "iv": 33.7,
       "premium": 1.55,
       "breakeven": 73.45,
       "breakevenLow": null,
@@ -6958,11 +6964,11 @@
       "strike": "$68/72",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 40,
-      "ap": 1983.2,
+      "ap": 2031.5,
       "ivr": 43,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -6974,10 +6980,10 @@
       "sell": false,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 69,
+      "daysToEarnings": 68,
       "marginOfSafety": false,
       "delta": 0.49,
-      "iv": 28.5,
+      "iv": 28.9,
       "premium": 1.52,
       "breakeven": 69.03,
       "breakevenLow": null,
@@ -7015,12 +7021,18 @@
             "oi": 546
           }
         ],
-        "expiryOI": 20129
+        "expiryOI": 20045
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.0,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.29,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Amanda Baldwin Joins Unilever as Global Beauty & Personal Care Chief Growth & Marketing Officer",
+          "publisher": "WWD",
+          "link": "https://wwd.com/beauty-industry-news/beauty-features/amanda-baldwin-unilever-beauty-chief-growth-marketing-1239482130/",
+          "sentiment": 0.86
+        },
         {
           "title": "Unilever (LSE:ULVR) Names Yuen Tan President Of North America",
           "publisher": "Simply Wall St.",
@@ -7032,16 +7044,10 @@
           "publisher": "Simply Wall St.",
           "link": "https://finance.yahoo.com/markets/stocks/articles/unilever-lse-ulvr-stock-looks-031527052.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "Unilever (LSE:ULVR) Could Be 20% Overvalued After Competition Headlines",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/unilever-lse-ulvr-could-20-021447462.html",
-          "sentiment": 0.0
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 1.24,
+      "ivRvRatio": 1.26,
       "realizedVol": 22.9,
       "expDate": "2027-01-15",
       "legs": [
@@ -7074,14 +7080,14 @@
       "strike": "$230/250",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 32,
-      "ap": 17.4,
+      "ap": 17.8,
       "ivr": 94,
       "ivRankLimited": false,
-      "dailyReturn": 0.95,
+      "dailyReturn": 0.98,
       "roc": 2.0,
       "score": 5.7,
       "buy": false,
@@ -7090,10 +7096,10 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 83,
+      "daysToEarnings": 82,
       "marginOfSafety": true,
       "delta": 0.16,
-      "iv": 51.8,
+      "iv": 52.5,
       "premium": 0.4,
       "breakeven": 230.4,
       "breakevenLow": null,
@@ -7157,7 +7163,7 @@
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 2.31,
+      "ivRvRatio": 2.34,
       "realizedVol": 22.4,
       "expDate": "2027-01-15",
       "legs": [
@@ -7190,7 +7196,7 @@
       "strike": "$45/40",
       "hedge": null,
       "exp": "Jan 21",
-      "dte": 413,
+      "dte": 412,
       "backExp": null,
       "backExpDate": null,
       "pot": 41,
@@ -7206,7 +7212,7 @@
       "sell": false,
       "ema": false,
       "earningsSoon": true,
-      "daysToEarnings": 61,
+      "daysToEarnings": 60,
       "marginOfSafety": true,
       "delta": -0.21,
       "iv": 27.0,
@@ -7250,9 +7256,15 @@
         "expiryOI": 10545
       },
       "potIsProfitProb": false,
-      "newsSentiment": -0.2,
-      "newsSentimentLabel": "Negative",
+      "newsSentiment": -0.07,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "GSK (LSE:GSK) Starts Phase III Trial To Test Shingrix Against Heart Attacks And Strokes",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/healthcare/articles/gsk-lse-gsk-starts-phase-221108398.html",
+          "sentiment": 0.32
+        },
         {
           "title": "GSK Bets on Longer-Acting HIV Shots as \u00a325 Billion Market Takes Shape",
           "publisher": "MarketBeat",
@@ -7264,12 +7276,6 @@
           "publisher": "Investing.com",
           "link": "https://finance.yahoo.com/healthcare/articles/bofa-reshuffles-european-healthcare-picks-122032339.html",
           "sentiment": -0.54
-        },
-        {
-          "title": "GSK (LSE:GSK) Gets FDA Review Nod As Canada Backs Exdensur Funding",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/healthcare/articles/gsk-lse-gsk-gets-fda-181229587.html",
-          "sentiment": -0.05
         }
       ],
       "volRegime": "Fair",
@@ -7291,7 +7297,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -32.5,
+      "peVsSectorPct": -33.2,
       "sectorMedianPE": 26.8,
       "sectorPeerCount": 5,
       "sector": "Healthcare"
@@ -7306,26 +7312,26 @@
       "strike": "$50/45",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
-      "pot": 51,
-      "ap": 325.9,
+      "pot": 40,
+      "ap": 351.0,
       "ivr": 97,
       "ivRankLimited": false,
-      "dailyReturn": 4.46,
+      "dailyReturn": 4.81,
       "roc": 12.5,
-      "score": 8.1,
+      "score": 8.4,
       "buy": true,
       "momentum": "bull",
       "ret3m": 21.5,
       "sell": false,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 55,
+      "daysToEarnings": 54,
       "marginOfSafety": true,
-      "delta": -0.26,
-      "iv": 63.8,
+      "delta": -0.2,
+      "iv": 50.0,
       "premium": 0.62,
       "breakeven": 49.38,
       "breakevenLow": null,
@@ -7363,7 +7369,7 @@
             "oi": 3140
           }
         ],
-        "expiryOI": 33245
+        "expiryOI": 33228
       },
       "potIsProfitProb": false,
       "newsSentiment": -0.04,
@@ -7388,8 +7394,8 @@
           "sentiment": 0.0
         }
       ],
-      "volRegime": "Rich",
-      "ivRvRatio": 1.46,
+      "volRegime": "Fair",
+      "ivRvRatio": 1.14,
       "realizedVol": 43.7,
       "expDate": "2026-12-18",
       "legs": [
@@ -7422,14 +7428,14 @@
       "strike": "$85/90",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
       "pot": 42,
-      "ap": 260.7,
+      "ap": 280.8,
       "ivr": 71,
       "ivRankLimited": false,
-      "dailyReturn": 3.57,
+      "dailyReturn": 3.85,
       "roc": 10.0,
       "score": 6.7,
       "buy": false,
@@ -7438,10 +7444,10 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 76,
+      "daysToEarnings": 75,
       "marginOfSafety": true,
       "delta": 0.21,
-      "iv": 34.0,
+      "iv": 35.3,
       "premium": 0.5,
       "breakeven": 85.5,
       "breakevenLow": null,
@@ -7505,7 +7511,7 @@
         }
       ],
       "volRegime": "Fair",
-      "ivRvRatio": 0.95,
+      "ivRvRatio": 0.99,
       "realizedVol": 35.7,
       "expDate": "2026-12-18",
       "legs": [
@@ -7538,14 +7544,14 @@
       "strike": "$180/190",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 47,
-      "ap": 119.5,
+      "ap": 122.4,
       "ivr": 72,
       "ivRankLimited": false,
-      "dailyReturn": 3.27,
+      "dailyReturn": 3.35,
       "roc": 13.75,
       "score": 7.2,
       "buy": false,
@@ -7554,10 +7560,10 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 53,
+      "daysToEarnings": 52,
       "marginOfSafety": true,
       "delta": 0.23,
-      "iv": 56.9,
+      "iv": 57.6,
       "premium": 1.38,
       "breakeven": 181.38,
       "breakevenLow": null,
@@ -7621,7 +7627,7 @@
         }
       ],
       "volRegime": "Fair",
-      "ivRvRatio": 0.95,
+      "ivRvRatio": 0.96,
       "realizedVol": 59.8,
       "expDate": "2027-01-15",
       "legs": [
@@ -7654,33 +7660,33 @@
       "strike": "$120/130",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
-      "pot": 41,
-      "ap": 46.9,
+      "pot": 40,
+      "ap": 48.1,
       "ivr": 96,
       "ivRankLimited": false,
-      "dailyReturn": 1.29,
+      "dailyReturn": 1.32,
       "roc": 5.4,
-      "score": 7.6,
+      "score": 7.7,
       "buy": false,
       "momentum": "bear",
       "ret3m": -6.8,
       "sell": true,
       "ema": false,
       "earningsSoon": false,
-      "daysToEarnings": 83,
+      "daysToEarnings": 82,
       "marginOfSafety": true,
       "delta": 0.2,
-      "iv": 19.9,
+      "iv": 20.1,
       "premium": 0.54,
       "breakeven": 120.54,
       "breakevenLow": null,
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 946.0,
-      "pcOI": 1.48,
+      "pcOI": 1.49,
       "pcVol": 3.31,
       "debitStrategy": false,
       "liquidity": {
@@ -7711,7 +7717,7 @@
             "oi": 885
           }
         ],
-        "expiryOI": 32707
+        "expiryOI": 32355
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.0,
@@ -7737,7 +7743,7 @@
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.78,
+      "ivRvRatio": 0.79,
       "realizedVol": 25.5,
       "expDate": "2027-01-15",
       "legs": [
@@ -7770,14 +7776,14 @@
       "strike": "$85/90",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 36,
-      "ap": 56.5,
+      "ap": 57.9,
       "ivr": 20,
       "ivRankLimited": false,
-      "dailyReturn": 0.77,
+      "dailyReturn": 0.79,
       "roc": 6.5,
       "score": 6.6,
       "buy": false,
@@ -7786,17 +7792,17 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 76,
+      "daysToEarnings": 75,
       "marginOfSafety": true,
       "delta": 0.18,
-      "iv": 24.3,
+      "iv": 24.6,
       "premium": 0.33,
       "breakeven": 85.33,
       "breakevenLow": null,
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 467.5,
-      "pcOI": 0.6,
+      "pcOI": 0.59,
       "pcVol": 0.15,
       "debitStrategy": false,
       "liquidity": {
@@ -7827,7 +7833,7 @@
             "oi": 2132
           }
         ],
-        "expiryOI": 29482
+        "expiryOI": 29233
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.16,
@@ -7853,7 +7859,7 @@
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 1.23,
+      "ivRvRatio": 1.24,
       "realizedVol": 19.8,
       "expDate": "2027-01-15",
       "legs": [
@@ -7886,11 +7892,11 @@
       "strike": "$18/22",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
       "pot": 38,
-      "ap": 17.4,
+      "ap": 17.8,
       "ivr": 73,
       "ivRankLimited": false,
       "dailyReturn": 0.24,
@@ -7905,7 +7911,7 @@
       "daysToEarnings": null,
       "marginOfSafety": true,
       "delta": 0.19,
-      "iv": 52.9,
+      "iv": 53.5,
       "premium": 0.1,
       "breakeven": 17.6,
       "breakevenLow": null,
@@ -7943,14 +7949,14 @@
             "oi": 40887
           }
         ],
-        "expiryOI": 198363
+        "expiryOI": 198606
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.0,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [],
       "volRegime": "Rich",
-      "ivRvRatio": 1.37,
+      "ivRvRatio": 1.39,
       "realizedVol": 38.5,
       "expDate": "2027-01-15",
       "legs": [
@@ -7968,8 +7974,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -58.3,
-      "sectorMedianPE": 8.4,
+      "peVsSectorPct": -58.8,
+      "sectorMedianPE": 8.5,
       "sectorPeerCount": 7,
       "sector": "Energy"
     },
@@ -7983,11 +7989,11 @@
       "strike": "$85/75",
       "hedge": null,
       "exp": "Jan 15",
-      "dte": 42,
+      "dte": 41,
       "backExp": null,
       "backExpDate": null,
-      "pot": 39,
-      "ap": 1669.6,
+      "pot": 40,
+      "ap": 1710.3,
       "ivr": 59,
       "ivRankLimited": false,
       "dailyReturn": null,
@@ -7999,10 +8005,10 @@
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 81,
+      "daysToEarnings": 80,
       "marginOfSafety": true,
       "delta": -0.55,
-      "iv": 30.4,
+      "iv": 30.8,
       "premium": 3.42,
       "breakeven": 81.58,
       "breakevenLow": null,
@@ -8066,7 +8072,7 @@
         }
       ],
       "volRegime": "Fair",
-      "ivRvRatio": 1.0,
+      "ivRvRatio": 1.02,
       "realizedVol": 30.3,
       "expDate": "2027-01-15",
       "legs": [
@@ -8099,26 +8105,26 @@
       "strike": "$92/98",
       "hedge": null,
       "exp": "Dec 18",
-      "dte": 14,
+      "dte": 13,
       "backExp": null,
       "backExpDate": null,
-      "pot": 25,
-      "ap": 20.9,
+      "pot": 24,
+      "ap": 22.5,
       "ivr": 17,
       "ivRankLimited": false,
-      "dailyReturn": 0.29,
+      "dailyReturn": 0.31,
       "roc": 0.8,
-      "score": 4.9,
+      "score": 5.0,
       "buy": false,
       "momentum": "bear",
       "ret3m": -0.2,
       "sell": true,
       "ema": true,
       "earningsSoon": false,
-      "daysToEarnings": 68,
+      "daysToEarnings": 67,
       "marginOfSafety": true,
       "delta": 0.12,
-      "iv": 23.6,
+      "iv": 24.4,
       "premium": 0.04,
       "breakeven": 92.54,
       "breakevenLow": null,
@@ -8182,7 +8188,7 @@
         }
       ],
       "volRegime": "Fair",
-      "ivRvRatio": 1.08,
+      "ivRvRatio": 1.11,
       "realizedVol": 21.9,
       "expDate": "2026-12-18",
       "legs": [
@@ -8200,8 +8206,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 3.6,
-      "sectorMedianPE": 8.4,
+      "peVsSectorPct": 2.4,
+      "sectorMedianPE": 8.5,
       "sectorPeerCount": 7,
       "sector": "Energy"
     }
@@ -8222,22 +8228,22 @@
       "chg3m": 8.2,
       "chg6m": 12.7,
       "chg1y": 24.5,
-      "volRatio": 0.71,
+      "volRatio": 0.73,
       "peRatio": 38.5,
       "sector": "Technology",
       "industry": "Consumer Electronics",
-      "pegRatio": 3.96,
+      "pegRatio": 3.92,
       "dividendYield": 0.31,
       "marketCap": 5026245771264,
       "score": 8.1,
-      "newsSentiment": -0.2,
-      "newsSentimentLabel": "Negative",
+      "newsSentiment": 0.59,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
-          "title": "Apple's Biggest Cash Cow Faces Bold New Threat From Meta",
-          "publisher": "GuruFocus.com",
-          "link": "https://finance.yahoo.com/technology/articles/apples-biggest-cash-cow-faces-201619883.html",
-          "sentiment": -0.2
+          "title": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time.",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/04/warren-buffett-said-he-didn-t-understand-tech-here-s-how-apple-became-berkshire-hathaway-s-biggest-winner-of-all-time/",
+          "sentiment": 0.59
         }
       ],
       "valuationLabel": "Fair",
@@ -8260,24 +8266,17 @@
       "chg3m": -9.8,
       "chg6m": 8.4,
       "chg1y": -6.1,
-      "volRatio": 0.98,
+      "volRatio": 0.99,
       "peRatio": 23.5,
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "pegRatio": 1.51,
+      "pegRatio": 1.48,
       "dividendYield": 0.84,
       "marketCap": 3341787594752,
       "score": 4.3,
       "newsSentiment": 0.0,
       "newsSentimentLabel": "Neutral",
-      "newsHeadlines": [
-        {
-          "title": "Microsoft\u2019s (MSFT) Cloud Momentum Appears Priced In for 2027",
-          "publisher": "TipRanks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-cloud-momentum-appears-211600384.html",
-          "sentiment": 0.0
-        }
-      ],
+      "newsHeadlines": [],
       "valuationLabel": "Cheap",
       "peVsSectorPct": -31.9,
       "sectorMedianPE": 34.5,
@@ -8298,38 +8297,38 @@
       "chg3m": -39.6,
       "chg6m": -32.1,
       "chg1y": null,
-      "volRatio": 1.13,
-      "peRatio": 14.9,
+      "volRatio": 1.15,
+      "peRatio": 16.2,
       "sector": "Technology",
       "industry": "Semiconductors",
       "pegRatio": 0.17,
       "dividendYield": 0.66,
       "marketCap": 3351845011456,
       "score": 2.8,
-      "newsSentiment": -0.59,
-      "newsSentimentLabel": "Negative",
+      "newsSentiment": 0.24,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
-          "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
+          "title": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
           "publisher": "Yahoo Finance",
-          "link": "https://finance.yahoo.com/markets/article/nvidia-is-2026s-worst-chip-stock-as-micron-races-ahead-172914824.html",
-          "sentiment": -0.62
+          "link": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html",
+          "sentiment": 0.39
         },
         {
-          "title": "Why Jensen Huang will always be a 'lingering threat' to Nvidia",
-          "publisher": "Yahoo Finance Video",
-          "link": "https://finance.yahoo.com/video/why-jensen-huang-will-always-be-a-lingering-threat-to-nvidia-184242463.html",
-          "sentiment": -0.53
+          "title": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?",
+          "publisher": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/technology/article/nvidia-delays-10-q-report-after-revealing-a-breakdown-in-internal-safeguards-what-else-dont-investors-know-232919684.html",
+          "sentiment": 0.34
         },
         {
-          "title": "Nvidia CEO Jensen Huang's rockstar swagger evaporated during brutal Senate hearing",
+          "title": "Nvidia delays quarterly filing, citing CEO Jensen Huang's affairs with employees",
           "publisher": "Yahoo Finance",
-          "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huangs-rockstar-swagger-evaporated-during-brutal-senate-hearing-182142881.html",
-          "sentiment": -0.62
+          "link": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html",
+          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -56.8,
+      "peVsSectorPct": -53.0,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23
     },
@@ -8349,13 +8348,13 @@
       "chg6m": 5.7,
       "chg1y": -6.8,
       "volRatio": 0.7,
-      "peRatio": 21.3,
+      "peRatio": 20.6,
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
-      "pegRatio": 1.38,
+      "pegRatio": 1.34,
       "dividendYield": 0.33,
       "marketCap": 1599440158720,
-      "score": 6.1,
+      "score": 6.7,
       "newsSentiment": -0.07,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
@@ -8378,9 +8377,9 @@
           "sentiment": 0.0
         }
       ],
-      "valuationLabel": "Rich",
-      "peVsSectorPct": 34.8,
-      "sectorMedianPE": 15.8,
+      "valuationLabel": "Fair",
+      "peVsSectorPct": 28.0,
+      "sectorMedianPE": 16.1,
       "sectorPeerCount": 4
     },
     {
@@ -8399,10 +8398,10 @@
       "chg6m": -22.9,
       "chg1y": -12.3,
       "volRatio": 0.71,
-      "peRatio": 14.6,
+      "peRatio": 14.7,
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
-      "pegRatio": 0.51,
+      "pegRatio": 0.5,
       "dividendYield": 0.31,
       "marketCap": 3463834501120,
       "score": 2.8,
@@ -8417,8 +8416,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -7.6,
-      "sectorMedianPE": 15.8,
+      "peVsSectorPct": -8.7,
+      "sectorMedianPE": 16.1,
       "sectorPeerCount": 4
     },
     {
@@ -8436,11 +8435,11 @@
       "chg3m": -10.9,
       "chg6m": 2.7,
       "chg1y": 2.8,
-      "volRatio": 0.88,
-      "peRatio": 13.3,
+      "volRatio": 0.94,
+      "peRatio": 13.5,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
-      "pegRatio": 1.59,
+      "pegRatio": 1.57,
       "dividendYield": 2.06,
       "marketCap": 844085526528,
       "score": 4.0,
@@ -8467,7 +8466,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -17.6,
+      "peVsSectorPct": -16.4,
       "sectorMedianPE": 16.1,
       "sectorPeerCount": 10
     },
@@ -8486,38 +8485,38 @@
       "chg3m": -38.4,
       "chg6m": -54.0,
       "chg1y": -54.6,
-      "volRatio": 1.46,
-      "peRatio": 15.3,
+      "volRatio": 1.48,
+      "peRatio": 16.9,
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "pegRatio": 2.67,
+      "pegRatio": 2.68,
       "dividendYield": 1.86,
       "marketCap": 304038871040,
       "score": 2.8,
-      "newsSentiment": -0.22,
+      "newsSentiment": -0.2,
       "newsSentimentLabel": "Negative",
       "newsHeadlines": [
         {
-          "title": "Oracle Is Down 43% This Year. Debt Is the Number to Watch on Dec. 14.",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/04/oracle-is-down-43-this-year-debt-is-the-number-to-watch-on-dec-14/",
-          "sentiment": -0.3
+          "title": "\u2018Priced for Trouble,\u2019 Says Investor About Oracle Stock",
+          "publisher": "TipRanks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/priced-trouble-says-investor-oracle-224020118.html",
+          "sentiment": 0.0
         },
         {
-          "title": "Oracle Stocks Slide 7.98% as OpenAI Revenue Stall Tests a $664 Billion Backlog",
-          "publisher": "GuruFocus.com",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-slide-7-98-192302860.html",
+          "title": "OpenAI Is Missing Its Growth Target. That Could Be Terrible News for Oracle Stock.",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/04/openai-is-missing-its-growth-target-that-could-be-terrible-news-for-oracle-stock/",
+          "sentiment": -0.4
+        },
+        {
+          "title": "Stock Market Today, Dec. 4: Oracle Falls After Report OpenAI Revenue Stalled Near $50 Billion",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-oracle-falls-after-report-openai-revenue-stalled-near-usd50-billion/",
           "sentiment": -0.2
-        },
-        {
-          "title": "Why Oracle Stock Is Falling Today",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/04/why-oracle-stock-is-falling-today/",
-          "sentiment": -0.15
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -55.7,
+      "peVsSectorPct": -51.0,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23
     },
@@ -8536,33 +8535,39 @@
       "chg3m": -1.5,
       "chg6m": 3.5,
       "chg1y": 10.9,
-      "volRatio": 0.75,
+      "volRatio": 0.76,
       "peRatio": 20.6,
       "sector": "Consumer Cyclical",
       "industry": "Internet Retail",
-      "pegRatio": 0.57,
+      "pegRatio": 0.56,
       "dividendYield": 0.0,
       "marketCap": 2752159940608,
       "score": 8.2,
-      "newsSentiment": 0.5,
+      "newsSentiment": 0.23,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
-          "title": "Amazon bets on trust to get businesses using AI agents",
-          "publisher": "AFP",
-          "link": "https://finance.yahoo.com/technology/ai/articles/amazon-bets-trust-businesses-using-205437059.html",
-          "sentiment": 0.61
+          "title": "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks \u2014 But Loads Up On This Biotech Company Working On CRISPR Tech",
+          "publisher": "Stocktwits",
+          "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-sells-pltr-amzn-shop-net-buys-beam/cN5JpPIR9sY",
+          "sentiment": 0.0
         },
         {
-          "title": "$1,000 Invested in Amazon at Its IPO Is Worth This Much Today",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/04/1000-invested-in-amazon-at-its-ipo-is-worth-this-much-today/",
-          "sentiment": 0.38
+          "title": "Why Amazon fits this portfolio manager's defensive strategy",
+          "publisher": "TheStreet",
+          "link": "https://www.thestreet.com/investing/why-amazon-and-ferguson-fit-this-portfolio-managers-defensive-strategy",
+          "sentiment": 0.2
+        },
+        {
+          "title": "How to Play AMZN Stock as Amazon Rolls Out Project C2",
+          "publisher": "Barchart",
+          "link": "https://www.barchart.com/story/news/9148379/how-to-play-amzn-stock-as-amazon-rolls-out-project-c2",
+          "sentiment": 0.48
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -9.3,
-      "sectorMedianPE": 22.7,
+      "peVsSectorPct": -9.1,
+      "sectorMedianPE": 22.6,
       "sectorPeerCount": 4
     },
     {
@@ -8580,7 +8585,7 @@
       "chg3m": -67.4,
       "chg6m": -79.1,
       "chg1y": -17.8,
-      "volRatio": 1.25,
+      "volRatio": 1.28,
       "peRatio": 23.0,
       "sector": null,
       "industry": null,
@@ -8626,7 +8631,7 @@
       "chg3m": -31.6,
       "chg6m": -32.1,
       "chg1y": -11.4,
-      "volRatio": 1.04,
+      "volRatio": 1.06,
       "peRatio": 24.2,
       "sector": null,
       "industry": null,
@@ -8661,38 +8666,38 @@
       "chg6m": -29.4,
       "chg1y": -42.2,
       "volRatio": 1.0,
-      "peRatio": 16.8,
+      "peRatio": 17.3,
       "sector": "Communication Services",
       "industry": "Entertainment",
-      "pegRatio": 0.68,
+      "pegRatio": 0.67,
       "dividendYield": 0.0,
       "marketCap": 238084784128,
       "score": 2.2,
-      "newsSentiment": 0.24,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": -0.19,
+      "newsSentimentLabel": "Negative",
       "newsHeadlines": [
+        {
+          "title": "No, Netflix Is Not a Value Stock: Its \u201cP/E of 18\u201d Includes the $2.8 Billion Break-Up Fee",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/no-netflix-is-not-a-value-stock-its-p-e-of-18-includes-the-2-8-billion-break-up-fee?ref=yahoofinance&tlnk=yf-261204-xw5pg5hf",
+          "sentiment": -0.26
+        },
+        {
+          "title": "Netflix (NFLX) Suffers a Larger Drop Than the General Market: Key Insights",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-suffers-larger-drop-214504319.html",
+          "sentiment": -0.64
+        },
         {
           "title": "Netflix Stock Is Down 45%. Is It Time to Press Play?",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/04/netflix-stock-is-down-45-is-it-time-to-press-play/",
           "sentiment": 0.34
-        },
-        {
-          "title": "Netflix (NFLX) Stock May Be 32% Undervalued On New Film Label Hires",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-stock-may-32-141816526.html",
-          "sentiment": 0.0
-        },
-        {
-          "title": "Can Netflix Stock Bounce Here As Growth Slows?",
-          "publisher": "Trefis",
-          "link": "https://www.trefis.com/stock/nflx/articles/631287/can-netflix-stock-bounce-here-as-growth-slows/2026-12-04",
-          "sentiment": 0.38
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 6.3,
-      "sectorMedianPE": 15.8,
+      "peVsSectorPct": 7.5,
+      "sectorMedianPE": 16.1,
       "sectorPeerCount": 4
     },
     {
@@ -8710,11 +8715,11 @@
       "chg3m": -40.2,
       "chg6m": -24.9,
       "chg1y": -50.6,
-      "volRatio": 0.86,
+      "volRatio": 0.9,
       "peRatio": 60.8,
       "sector": "Technology",
       "industry": "Software - Application",
-      "pegRatio": 1.44,
+      "pegRatio": 1.4,
       "dividendYield": 0.0,
       "marketCap": 87662469120,
       "score": 1.6,
@@ -8764,13 +8769,19 @@
       "peRatio": 12.2,
       "sector": "Technology",
       "industry": "Software - Application",
-      "pegRatio": 1.52,
+      "pegRatio": 1.48,
       "dividendYield": 0.0,
       "marketCap": 85079121920,
       "score": 3.1,
       "newsSentiment": -0.13,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Is Adobe (ADBE) Becoming A Bigger Force In AI Retail Analytics?",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/technology/ai/articles/adobe-adbe-becoming-bigger-force-231655129.html",
+          "sentiment": 0.0
+        },
         {
           "title": "Michael Burry Adds BBW Stock After Earnings Crash: Compares Toy Retailer To Adobe, Lululemon",
           "publisher": "Stocktwits",
@@ -8781,12 +8792,6 @@
           "title": "Gear Up for Adobe (ADBE) Q4 Earnings: Wall Street Estimates for Key Metrics",
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/stocks/articles/gear-adobe-adbe-q4-earnings-131503277.html",
-          "sentiment": 0.0
-        },
-        {
-          "title": "How Far Could Adobe Stock Move By December 2027?",
-          "publisher": "Trefis",
-          "link": "https://www.trefis.com/stock/adbe/articles/630941/how-far-could-adobe-stock-move-by-december-2027/2026-12-03",
           "sentiment": 0.0
         }
       ],
@@ -8811,16 +8816,22 @@
       "chg6m": -2.5,
       "chg1y": -30.2,
       "volRatio": 1.34,
-      "peRatio": 16.4,
+      "peRatio": 16.5,
       "sector": "Technology",
       "industry": "Software - Application",
-      "pegRatio": 0.39,
+      "pegRatio": 0.37,
       "dividendYield": 0.91,
       "marketCap": 143463071744,
       "score": 3.7,
       "newsSentiment": 0.0,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Salesforce\u2019s Revenue Grew 13%, but Its Stock Is Down 30% This Year. One CNBC Trader Is Buying",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/04/salesforces-revenue-grew-13-but-its-stock-is-down-30-this-year-one-cnbc-trader-is-buying/",
+          "sentiment": 0.0
+        },
         {
           "title": "3 Trending Stocks Analysts Are Watching Today (Dec. 4): Salesforce, Snowflake, and Okta",
           "publisher": "TipRanks",
@@ -8832,16 +8843,10 @@
           "publisher": "TheStreet",
           "link": "https://www.thestreet.com/investing/salesforce-customers-run-out-ai-upgrade-bank-of-america",
           "sentiment": 0.0
-        },
-        {
-          "title": "HubSpot CEO: Software Becomes \u201cthe Arms and the Legs\u201d for Claude. That\u2019s a Test for Salesforce",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/hubspot-ceo-software-becomes-the-arms-and-the-legs-for-claude-thats-a-test-for-salesforce?ref=yahoofinance&tlnk=yf-261204-3g3qwxx5",
-          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -52.5,
+      "peVsSectorPct": -52.2,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23
     },
@@ -8864,7 +8869,7 @@
       "peRatio": 2227.6,
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "pegRatio": null,
+      "pegRatio": 5.92,
       "dividendYield": 0.0,
       "marketCap": 275488768000,
       "score": 7.9,
@@ -8905,16 +8910,22 @@
       "chg6m": 31.3,
       "chg1y": -2.1,
       "volRatio": 0.62,
-      "peRatio": 117.1,
+      "peRatio": 119.4,
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "pegRatio": 1.24,
+      "pegRatio": 1.23,
       "dividendYield": 0.0,
       "marketCap": 428697812992,
       "score": 6.9,
       "newsSentiment": -0.04,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks \u2014 But Loads Up On This Biotech Company Working On CRISPR Tech",
+          "publisher": "Stocktwits",
+          "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-sells-pltr-amzn-shop-net-buys-beam/cN5JpPIR9sY",
+          "sentiment": 0.0
+        },
         {
           "title": "Insider Alert: Palantir CTO Dumps $20 Million in Stock",
           "publisher": "GuruFocus.com",
@@ -8926,16 +8937,10 @@
           "publisher": "Investor's Business Daily",
           "link": "https://www.investors.com/research/ibd-stock-analysis/palantir-stock-pltr-monitors-multiple-buy-points-wall-street-watches/?src=A00220&yptr=yahoo",
           "sentiment": 0.0
-        },
-        {
-          "title": "A $100 Billion Reason to Buy Palantir Stock Now",
-          "publisher": "Barchart",
-          "link": "https://www.barchart.com/story/news/9141821/a-100-billion-reason-to-buy-palantir-stock-now",
-          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 239.4,
+      "peVsSectorPct": 246.1,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23
     },
@@ -8955,31 +8960,25 @@
       "chg6m": -13.2,
       "chg1y": 22.9,
       "volRatio": 0.84,
-      "peRatio": 23.2,
+      "peRatio": 24.4,
       "sector": "Technology",
       "industry": "Semiconductors",
-      "pegRatio": 0.69,
+      "pegRatio": 0.7,
       "dividendYield": 1.0,
       "marketCap": 1858883813376,
       "score": 3.1,
-      "newsSentiment": -0.76,
-      "newsSentimentLabel": "Negative",
+      "newsSentiment": 0.44,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
-          "title": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Level; Nvidia, Taiwan Semi Tumble (Live Coverage)",
-          "publisher": "Investor's Business Daily",
-          "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-openai-anthropic-nvidia-jobs-report/?src=A00220&yptr=yahoo",
-          "sentiment": -0.82
-        },
-        {
-          "title": "Trump accused Taiwan of 'stealing' US chip business \u2014 now he's breaking ground on Taiwanese giant TSMC's $265B bet",
-          "publisher": "Moneywise",
-          "link": "https://finance.yahoo.com/technology/articles/trump-accused-taiwan-stealing-us-180500225.html",
-          "sentiment": -0.71
+          "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here\u2019s the Better Buy.",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/04/micron-vs-taiwan-semiconductor-the-capex-supercycle-is-big-enough-for-both-here-s-the-better-buy/",
+          "sentiment": 0.44
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -32.8,
+      "peVsSectorPct": -29.3,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23
     },
@@ -8999,10 +8998,10 @@
       "chg6m": -9.7,
       "chg1y": 158.4,
       "volRatio": 0.74,
-      "peRatio": 14.0,
+      "peRatio": 20.6,
       "sector": "Technology",
       "industry": "Computer Hardware",
-      "pegRatio": 0.56,
+      "pegRatio": 0.59,
       "dividendYield": 0.67,
       "marketCap": 225821622272,
       "score": 4.0,
@@ -9029,7 +9028,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -59.4,
+      "peVsSectorPct": -40.3,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23
     },
@@ -9049,16 +9048,22 @@
       "chg6m": 71.5,
       "chg1y": 134.7,
       "volRatio": 1.15,
-      "peRatio": 818.6,
+      "peRatio": 804.5,
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "pegRatio": 13.55,
+      "pegRatio": 15.47,
       "dividendYield": 0.0,
       "marketCap": 383086788608,
       "score": 7.3,
-      "newsSentiment": 0.24,
+      "newsSentiment": 0.19,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Top Research Reports for Micron, Palo Alto Networks & Danaher",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-micron-palo-205600861.html",
+          "sentiment": 0.2
+        },
         {
           "title": "CrowdStrike, Palo Alto Networks to benefit from cybersecurity capacity crunch, says Wedbush",
           "publisher": "Proactive",
@@ -9070,16 +9075,10 @@
           "publisher": "GuruFocus.com",
           "link": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-stocks-rise-185809934.html",
           "sentiment": -0.1
-        },
-        {
-          "title": "90% of AI Apps Remain Unsecured\u2014Why Palo Alto Looks Ready for $510 in 2027",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/04/90-of-ai-apps-remain-unsecured-why-palo-alto-looks-ready-for-510-in-2027/",
-          "sentiment": 0.36
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 2272.8,
+      "peVsSectorPct": 2231.9,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23
     },
@@ -9098,11 +9097,11 @@
       "chg3m": -26.6,
       "chg6m": -36.1,
       "chg1y": 32.4,
-      "volRatio": 0.54,
-      "peRatio": 43.6,
+      "volRatio": 0.55,
+      "peRatio": 45.7,
       "sector": "Technology",
       "industry": "Electronic Components",
-      "pegRatio": 2.39,
+      "pegRatio": 2.47,
       "dividendYield": 0.94,
       "marketCap": 97278025728,
       "score": 2.2,
@@ -9129,7 +9128,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 26.4,
+      "peVsSectorPct": 32.5,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23
     },
@@ -9148,7 +9147,7 @@
       "chg3m": -5.2,
       "chg6m": -0.8,
       "chg1y": 7.3,
-      "volRatio": 0.93,
+      "volRatio": 0.95,
       "peRatio": 22.1,
       "sector": null,
       "industry": null,
@@ -9156,9 +9155,16 @@
       "dividendYield": 1.03,
       "marketCap": null,
       "score": 3.2,
-      "newsSentiment": 0.0,
-      "newsSentimentLabel": "Neutral",
-      "newsHeadlines": []
+      "newsSentiment": 0.57,
+      "newsSentimentLabel": "Positive",
+      "newsHeadlines": [
+        {
+          "title": "Buying SPY At Once Won 38 Of 47 Dips",
+          "publisher": "Trefis",
+          "link": "https://www.trefis.com/stock/spy/articles/631316/buying-spy-at-once-won-38-of-47-dips/2026-12-04",
+          "sentiment": 0.57
+        }
+      ]
     },
     {
       "sym": "QQQ",
@@ -9175,7 +9181,7 @@
       "chg3m": -8.9,
       "chg6m": -7.0,
       "chg1y": 5.1,
-      "volRatio": 0.94,
+      "volRatio": 0.96,
       "peRatio": 24.6,
       "sector": null,
       "industry": null,
@@ -9202,12 +9208,12 @@
       "chg3m": 11.9,
       "chg6m": 16.4,
       "chg1y": null,
-      "volRatio": 0.65,
-      "peRatio": 24.8,
+      "volRatio": 0.71,
+      "peRatio": 24.7,
       "sector": "Consumer Cyclical",
       "industry": "Home Improvement Retail",
-      "pegRatio": 251.73,
-      "dividendYield": 2.63,
+      "pegRatio": 250.7,
+      "dividendYield": 2.61,
       "marketCap": 356023697408,
       "score": 8.3,
       "newsSentiment": 0.18,
@@ -9233,8 +9239,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 9.3,
-      "sectorMedianPE": 22.7,
+      "peVsSectorPct": 9.1,
+      "sectorMedianPE": 22.6,
       "sectorPeerCount": 4
     },
     {
@@ -9242,7 +9248,7 @@
       "isETF": false,
       "price": 1105.04,
       "priceStale": false,
-      "high52wk": 1118.39,
+      "high52wk": 1118.45,
       "low52wk": 816.18,
       "pctFromHigh": -1.2,
       "pctFromLow": 35.4,
@@ -9252,32 +9258,32 @@
       "chg3m": 24.2,
       "chg6m": 17.3,
       "chg1y": 27.7,
-      "volRatio": 0.89,
-      "peRatio": 52.7,
+      "volRatio": 0.92,
+      "peRatio": 53.4,
       "sector": "Consumer Defensive",
       "industry": "Discount Stores",
-      "pegRatio": 4.04,
+      "pegRatio": 4.06,
       "dividendYield": 0.54,
       "marketCap": 489675653120,
       "score": 7.1,
-      "newsSentiment": 0.42,
+      "newsSentiment": 0.57,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Costco's holiday momentum just left analysts impressed",
+          "publisher": "TheStreet",
+          "link": "https://www.thestreet.com/investing/stocks/costco-holiday-momentum-members-spent-more-november-analysts-impressed",
+          "sentiment": 0.7
+        },
         {
           "title": "COST Stock In Focus Ahead Of Earnings Next Week: RBC Expects Strong Comparable-Sales Growth, But Flags Costco\u2019s Valuation",
           "publisher": "Stocktwits",
           "link": "https://stocktwits.com/news-articles/markets/equity/cost-stock-in-focus-ahead-of-earnings-next-week-rbc-expects-strong-comparable-sales-growth-but-flags-costco-s-valuation/cN5I2ksR9sW",
           "sentiment": 0.45
-        },
-        {
-          "title": "Costco\u2019s Secret Growth Engine Could Make Investors a Lot of Money",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/04/costcos-secret-growth-engine-could-make-investors-a-lot-of-money/",
-          "sentiment": 0.38
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 235.7,
+      "peVsSectorPct": 240.1,
       "sectorMedianPE": 15.7,
       "sectorPeerCount": 4
     },
@@ -9296,11 +9302,11 @@
       "chg3m": 0.6,
       "chg6m": -9.3,
       "chg1y": 43.0,
-      "volRatio": 0.95,
+      "volRatio": 1.02,
       "peRatio": 29.1,
       "sector": "Technology",
       "industry": "Communication Equipment",
-      "pegRatio": 3.89,
+      "pegRatio": 4.19,
       "dividendYield": 1.54,
       "marketCap": 431540371456,
       "score": 6.5,
@@ -9346,11 +9352,11 @@
       "chg3m": -32.0,
       "chg6m": -42.3,
       "chg1y": 53.8,
-      "volRatio": 0.87,
-      "peRatio": 47.2,
+      "volRatio": 0.88,
+      "peRatio": 94.9,
       "sector": "Technology",
       "industry": "Semiconductors",
-      "pegRatio": 17.71,
+      "pegRatio": 18.58,
       "dividendYield": 0.15,
       "marketCap": 136715657216,
       "score": 1.6,
@@ -9377,7 +9383,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 36.8,
+      "peVsSectorPct": 175.1,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23
     },
@@ -9427,8 +9433,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -37.0,
-      "sectorMedianPE": 32.7,
+      "peVsSectorPct": -37.6,
+      "sectorMedianPE": 33.0,
       "sectorPeerCount": 5
     },
     {
@@ -9450,7 +9456,7 @@
       "peRatio": 38.0,
       "sector": "Technology",
       "industry": "Software - Application",
-      "pegRatio": 0.8,
+      "pegRatio": 0.79,
       "dividendYield": 0.0,
       "marketCap": 131824934912,
       "score": 2.8,
@@ -9497,16 +9503,22 @@
       "chg6m": -18.2,
       "chg1y": 80.8,
       "volRatio": 0.8,
-      "peRatio": 122.4,
+      "peRatio": 130.6,
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
       "pegRatio": 0.07,
       "dividendYield": 0.0,
       "marketCap": 63716974592,
       "score": 4.8,
-      "newsSentiment": 0.47,
+      "newsSentiment": 0.16,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Gas Turbines Are Sold Out. That\u2019s Bloom Energy\u2019s Opening, and Its Biggest Risk.",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/04/gas-turbines-are-sold-out-thats-bloom-energys-opening-and-its-biggest-risk/",
+          "sentiment": -0.27
+        },
         {
           "title": "Bloom Energy Has the Demand. Can It Build Fast Enough to Take Advantage?",
           "publisher": "Motley Fool",
@@ -9518,17 +9530,11 @@
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/stocks/articles/buy-growth-accelerates-despite-premium-160800769.html",
           "sentiment": 0.38
-        },
-        {
-          "title": "BE Gains 14.5% in a Week as Power Demand Grows: Can the Rally Last?",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/gains-14-5-week-power-152500519.html",
-          "sentiment": 0.66
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 274.3,
-      "sectorMedianPE": 32.7,
+      "peVsSectorPct": 295.8,
+      "sectorMedianPE": 33.0,
       "sectorPeerCount": 5
     },
     {
@@ -9546,38 +9552,38 @@
       "chg3m": -11.2,
       "chg6m": -17.5,
       "chg1y": -18.1,
-      "volRatio": 0.93,
-      "peRatio": 40.5,
+      "volRatio": 0.97,
+      "peRatio": 38.4,
       "sector": "Technology",
       "industry": "Semiconductors",
-      "pegRatio": 1.03,
-      "dividendYield": 0.76,
+      "pegRatio": 1.04,
+      "dividendYield": 0.82,
       "marketCap": 1514099965952,
       "score": 3.0,
-      "newsSentiment": -0.37,
-      "newsSentimentLabel": "Negative",
+      "newsSentiment": 0.07,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
-          "title": "Wall Street Braces for Wild Swing in Broadcom Stock",
-          "publisher": "GuruFocus.com",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-braces-wild-swing-201444235.html",
+          "title": "Is Broadcom Stock a Buy After OpenAI Reportedly Fell Short of Its Sales Target?",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/04/is-broadcom-stock-a-buy-after-openai-reportedly-fell-short-of-its-sales-target/",
           "sentiment": 0.0
         },
         {
-          "title": "Broadcom Stocks Drop 6.31% Five Days Before Earnings as OpenAI Doubts Spread",
-          "publisher": "GuruFocus.com",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-drop-6-31-182442095.html",
-          "sentiment": -0.51
+          "title": "Here's Why Broadcom Inc. (AVGO) Fell More Than Broader Market",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-broadcom-inc-avgo-214503218.html",
+          "sentiment": 0.0
         },
         {
-          "title": "Broadcom's Earnings Risk Lies In The Weeks After",
-          "publisher": "Trefis",
-          "link": "https://www.trefis.com/stock/avgo/articles/631305/broadcom-s-earnings-risk-lies-in-the-weeks-after/2026-12-04",
-          "sentiment": -0.6
+          "title": "Why Broadcom Is Morgan Stanley\u2019s New Top AI Chip Stock",
+          "publisher": "Barchart",
+          "link": "https://www.barchart.com/story/news/9147173/why-broadcom-is-morgan-stanleys-new-top-ai-chip-stock",
+          "sentiment": 0.2
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 17.4,
+      "peVsSectorPct": 11.3,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23
     },
@@ -9596,11 +9602,11 @@
       "chg3m": 1.2,
       "chg6m": 27.1,
       "chg1y": 52.5,
-      "volRatio": 0.61,
+      "volRatio": 0.71,
       "peRatio": 52.6,
       "sector": "Technology",
       "industry": "Computer Hardware",
-      "pegRatio": 1.23,
+      "pegRatio": 1.25,
       "dividendYield": 0.0,
       "marketCap": 247690035200,
       "score": 6.9,
@@ -9646,16 +9652,16 @@
       "chg3m": -28.5,
       "chg6m": -15.8,
       "chg1y": 206.8,
-      "volRatio": 1.02,
-      "peRatio": 9.8,
+      "volRatio": 1.03,
+      "peRatio": 10.2,
       "sector": "Technology",
       "industry": "Semiconductors",
       "pegRatio": 0.14,
       "dividendYield": 0.08,
       "marketCap": 825188024320,
       "score": 3.7,
-      "newsSentiment": -0.09,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": -0.2,
+      "newsSentimentLabel": "Negative",
       "newsHeadlines": [
         {
           "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
@@ -9664,20 +9670,20 @@
           "sentiment": -0.62
         },
         {
-          "title": "Goldman Sachs Just Called Micron Stock a Buy. Here's Why I'm Not Buying Yet.",
+          "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here\u2019s the Better Buy.",
           "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/04/goldman-sachs-just-called-micron-stock-a-buy-here-s-why-i-m-not-buying-yet/",
-          "sentiment": 0.0
+          "link": "https://www.fool.com/investing/2026/12/04/micron-vs-taiwan-semiconductor-the-capex-supercycle-is-big-enough-for-both-here-s-the-better-buy/",
+          "sentiment": 0.44
         },
         {
-          "title": "Micron Stocks Drop 5.61% as AI Chip Rout Erases Thursday's Rally",
-          "publisher": "GuruFocus.com",
-          "link": "https://finance.yahoo.com/technology/ai/articles/micron-stocks-drop-5-61-190431476.html",
-          "sentiment": 0.34
+          "title": "A NAND Warning Hit Micron. Its President Said He Doesn\u2019t \u201cSee a Time\u201d Memory Comes Into Balance",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/a-nand-warning-hit-micron-its-president-said-he-doesnt-see-a-time-memory-comes-into-balance?ref=yahoofinance&tlnk=yf-261204-mvhvq59g",
+          "sentiment": -0.42
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -71.6,
+      "peVsSectorPct": -70.4,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23
     },
@@ -9696,11 +9702,11 @@
       "chg3m": 16.0,
       "chg6m": 5.0,
       "chg1y": -9.7,
-      "volRatio": 0.85,
+      "volRatio": 0.87,
       "peRatio": 451.3,
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
-      "pegRatio": 41.85,
+      "pegRatio": 41.87,
       "dividendYield": 0.0,
       "marketCap": 1623200104448,
       "score": 7.1,
@@ -9727,8 +9733,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 1888.1,
-      "sectorMedianPE": 22.7,
+      "peVsSectorPct": 1892.5,
+      "sectorMedianPE": 22.6,
       "sectorPeerCount": 4
     },
     {
@@ -9750,29 +9756,23 @@
       "peRatio": 96.4,
       "sector": "Technology",
       "industry": "Semiconductors",
-      "pegRatio": 12.93,
+      "pegRatio": 13.85,
       "dividendYield": 0.0,
       "marketCap": 746666328064,
       "score": 3.2,
-      "newsSentiment": 0.08,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": -0.31,
+      "newsSentimentLabel": "Negative",
       "newsHeadlines": [
+        {
+          "title": "Jensen Huang Got a Brutal Bipartisan Grilling This Week. AMD CEO Lisa Su Joined President Trump at Taiwan Semiconductor's Groundbreaking.",
+          "publisher": "Barchart",
+          "link": "https://www.barchart.com/story/news/9147319/jensen-huang-got-a-brutal-bipartisan-grilling-this-week-amd-ceo-lisa-su-joined-president-trump-at-taiwan-semiconductor-s-groundbreaking",
+          "sentiment": -0.62
+        },
         {
           "title": "AMD Stock Is Down Around 30% From Its All-Time High. Is It Time to Buy This Beaten-Down AI Giant?",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/04/amd-stock-is-down-around-30-from-its-all-time-high-is-it-time-to-buy-this-beaten-down-ai-giant/",
-          "sentiment": 0.0
-        },
-        {
-          "title": "Why Advanced Micro Devices Stock Is Down Today",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/04/why-advanced-micro-devices-stock-is-down-today/",
-          "sentiment": 0.25
-        },
-        {
-          "title": "Is AMD Stock a Buy Right Now?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/04/is-amd-stock-a-buy-right-now/",
           "sentiment": 0.0
         }
       ],
@@ -9796,8 +9796,8 @@
       "chg3m": -10.8,
       "chg6m": null,
       "chg1y": -18.0,
-      "volRatio": 0.71,
-      "peRatio": 574.0,
+      "volRatio": 0.72,
+      "peRatio": 550.0,
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
       "pegRatio": null,
@@ -9827,8 +9827,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 1655.4,
-      "sectorMedianPE": 32.7,
+      "peVsSectorPct": 1566.7,
+      "sectorMedianPE": 33.0,
       "sectorPeerCount": 5
     },
     {
@@ -9846,8 +9846,8 @@
       "chg3m": -15.7,
       "chg6m": -22.5,
       "chg1y": -10.9,
-      "volRatio": 0.67,
-      "peRatio": 14.8,
+      "volRatio": 0.68,
+      "peRatio": 14.9,
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
       "pegRatio": 0.51,
@@ -9865,8 +9865,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -6.3,
-      "sectorMedianPE": 15.8,
+      "peVsSectorPct": -7.5,
+      "sectorMedianPE": 16.1,
       "sectorPeerCount": 4
     },
     {
@@ -9884,17 +9884,23 @@
       "chg3m": -52.9,
       "chg6m": -47.4,
       "chg1y": 258.8,
-      "volRatio": 1.36,
-      "peRatio": 5.8,
+      "volRatio": 1.37,
+      "peRatio": 6.5,
       "sector": "Technology",
       "industry": "Computer Hardware",
       "pegRatio": null,
       "dividendYield": 0.0,
       "marketCap": 116631740416,
       "score": 3.4,
-      "newsSentiment": 0.0,
+      "newsSentiment": -0.14,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Stock Market Today, Dec. 4: Sandisk Rises Despite Goldman Sachs Target Cut and Competition Headlines",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-sandisk-rises-despite-goldman-sachs-target-cut-and-competition-headlines/",
+          "sentiment": -0.42
+        },
         {
           "title": "Does SanDisk Stock's Big Year Change Anything?",
           "publisher": "Trefis",
@@ -9906,16 +9912,10 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/04/why-sandisk-stock-dropped-then-popped-on-friday/",
           "sentiment": 0.0
-        },
-        {
-          "title": "Stocks to Watch: Nvidia, Sandisk, CoreWeave, Strategy",
-          "publisher": "The Wall Street Journal",
-          "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/stocks-to-watch-nvidia-sandisk-coreweave-strategy-2yYNOrMOyITZc8bOfuPj?siteid=yhoof2&yptr=yahoo",
-          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -83.2,
+      "peVsSectorPct": -81.2,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23
     },
@@ -9934,7 +9934,7 @@
       "chg3m": -38.9,
       "chg6m": -41.0,
       "chg1y": 41.3,
-      "volRatio": 0.78,
+      "volRatio": 0.79,
       "peRatio": null,
       "sector": "Technology",
       "industry": "Semiconductors",
@@ -9946,6 +9946,12 @@
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
+          "title": "Why Intel (INTC) Dipped More Than Broader Market Today",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-intel-intc-dipped-more-214503853.html",
+          "sentiment": 0.0
+        },
+        {
           "title": "Intel (INTC) Handed Nearly 10% Of Its Equity To The U.S. Government",
           "publisher": "Simply Wall St.",
           "link": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-handed-nearly-10-191436040.html",
@@ -9955,12 +9961,6 @@
           "title": "Intel Stocks Slide 6.39% as Chip Rout Meets a Stretched Valuation",
           "publisher": "GuruFocus.com",
           "link": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-slide-6-39-190122397.html",
-          "sentiment": 0.0
-        },
-        {
-          "title": "Why Nvidia, Oracle, Micron, Intel, AMD, and Broadcom All Getting Clobbered Today (And What It Means for Investors)",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/",
           "sentiment": 0.0
         }
       ]
@@ -9984,7 +9984,7 @@
       "peRatio": 34.5,
       "sector": "Technology",
       "industry": "Electronic Components",
-      "pegRatio": 1.13,
+      "pegRatio": 1.14,
       "dividendYield": 0.73,
       "marketCap": 195886497792,
       "score": 7.8,
@@ -10031,7 +10031,7 @@
       "chg6m": 44.4,
       "chg1y": 100.3,
       "volRatio": 0.68,
-      "peRatio": 7.5,
+      "peRatio": 7.4,
       "sector": "Energy",
       "industry": "Oil & Gas Refining & Marketing",
       "pegRatio": 0.06,
@@ -10061,8 +10061,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -10.7,
-      "sectorMedianPE": 8.4,
+      "peVsSectorPct": -12.9,
+      "sectorMedianPE": 8.5,
       "sectorPeerCount": 7
     },
     {
@@ -10080,12 +10080,12 @@
       "chg3m": 14.1,
       "chg6m": 25.3,
       "chg1y": 22.5,
-      "volRatio": 0.61,
+      "volRatio": 0.87,
       "peRatio": 26.2,
       "sector": "Financial Services",
       "industry": "Financial Data & Stock Exchanges",
-      "pegRatio": 2.13,
-      "dividendYield": 1.64,
+      "pegRatio": 2.08,
+      "dividendYield": 1.63,
       "marketCap": 114334818304,
       "score": 7.9,
       "newsSentiment": 0.73,
@@ -10169,10 +10169,10 @@
       "chg6m": 8.2,
       "chg1y": 9.0,
       "volRatio": 0.62,
-      "peRatio": 32.7,
+      "peRatio": 33.0,
       "sector": "Industrials",
       "industry": "Specialty Industrial Machinery",
-      "pegRatio": 2.15,
+      "pegRatio": 2.16,
       "dividendYield": 0.83,
       "marketCap": 119930658816,
       "score": 6.8,
@@ -10200,7 +10200,7 @@
       ],
       "valuationLabel": "Fair",
       "peVsSectorPct": 0.0,
-      "sectorMedianPE": 32.7,
+      "sectorMedianPE": 33.0,
       "sectorPeerCount": 5
     },
     {
@@ -10218,11 +10218,11 @@
       "chg3m": 10.8,
       "chg6m": 16.3,
       "chg1y": 29.1,
-      "volRatio": 1.09,
+      "volRatio": 1.35,
       "peRatio": 13.2,
       "sector": "Financial Services",
       "industry": "Insurance - Property & Casualty",
-      "pegRatio": 1.71,
+      "pegRatio": 1.69,
       "dividendYield": 1.09,
       "marketCap": 144154673152,
       "score": 8.9,
@@ -10256,8 +10256,8 @@
       "chg3m": 10.9,
       "chg6m": 8.2,
       "chg1y": 17.4,
-      "volRatio": 0.79,
-      "peRatio": 19.4,
+      "volRatio": 0.81,
+      "peRatio": 19.3,
       "sector": "Utilities",
       "industry": "Utilities - Regulated Electric",
       "pegRatio": 1.34,
@@ -10303,10 +10303,10 @@
       "chg6m": -1.3,
       "chg1y": -28.6,
       "volRatio": 0.78,
-      "peRatio": 9.3,
+      "peRatio": 9.4,
       "sector": "Consumer Cyclical",
       "industry": "Internet Retail",
-      "pegRatio": 0.38,
+      "pegRatio": 0.37,
       "dividendYield": 0.0,
       "marketCap": 119479902208,
       "score": 8.0,
@@ -10333,8 +10333,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -59.0,
-      "sectorMedianPE": 22.7,
+      "peVsSectorPct": -58.5,
+      "sectorMedianPE": 22.6,
       "sectorPeerCount": 4
     },
     {
@@ -10353,7 +10353,7 @@
       "chg6m": 16.5,
       "chg1y": 38.8,
       "volRatio": 0.8,
-      "peRatio": 8.4,
+      "peRatio": 8.5,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
       "pegRatio": 0.15,
@@ -10384,7 +10384,7 @@
       ],
       "valuationLabel": "Cheap",
       "peVsSectorPct": 0.0,
-      "sectorMedianPE": 8.4,
+      "sectorMedianPE": 8.5,
       "sectorPeerCount": 7
     },
     {
@@ -10406,7 +10406,7 @@
       "peRatio": 25.8,
       "sector": "Financial Services",
       "industry": "Insurance Brokers",
-      "pegRatio": 2.68,
+      "pegRatio": 2.66,
       "dividendYield": 1.86,
       "marketCap": 102368722944,
       "score": 7.9,
@@ -10500,8 +10500,8 @@
       "peRatio": 10.4,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
-      "pegRatio": 0.5,
-      "dividendYield": 4.32,
+      "pegRatio": 0.51,
+      "dividendYield": 4.36,
       "marketCap": 181624193024,
       "score": 6.8,
       "newsSentiment": -0.11,
@@ -10547,7 +10547,7 @@
       "chg6m": -9.8,
       "chg1y": 3.5,
       "volRatio": 0.76,
-      "peRatio": 28.3,
+      "peRatio": 28.2,
       "sector": "Real Estate",
       "industry": "REIT - Industrial",
       "pegRatio": 2.48,
@@ -10596,7 +10596,7 @@
       "peRatio": 22.2,
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "pegRatio": 2.78,
+      "pegRatio": 2.8,
       "dividendYield": 1.7,
       "marketCap": 101904056320,
       "score": 7.9,
@@ -10623,8 +10623,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -32.1,
-      "sectorMedianPE": 32.7,
+      "peVsSectorPct": -32.7,
+      "sectorMedianPE": 33.0,
       "sectorPeerCount": 5
     },
     {
@@ -10643,10 +10643,10 @@
       "chg6m": 10.7,
       "chg1y": -15.9,
       "volRatio": 0.53,
-      "peRatio": 25.0,
+      "peRatio": 25.5,
       "sector": "Technology",
       "industry": "Software - Application",
-      "pegRatio": 3.45,
+      "pegRatio": 3.39,
       "dividendYield": 1.45,
       "marketCap": 235988615168,
       "score": 4.4,
@@ -10673,7 +10673,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -27.5,
+      "peVsSectorPct": -26.1,
       "sectorMedianPE": 34.5,
       "sectorPeerCount": 23
     },
@@ -10696,8 +10696,8 @@
       "peRatio": 3.9,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
-      "pegRatio": 2.88,
-      "dividendYield": 8.68,
+      "pegRatio": 2.82,
+      "dividendYield": 8.67,
       "marketCap": 106267598848,
       "score": 3.6,
       "newsSentiment": 0.0,
@@ -10711,8 +10711,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -53.6,
-      "sectorMedianPE": 8.4,
+      "peVsSectorPct": -54.1,
+      "sectorMedianPE": 8.5,
       "sectorPeerCount": 7
     },
     {
@@ -10731,7 +10731,7 @@
       "chg6m": 5.4,
       "chg1y": 29.5,
       "volRatio": 0.75,
-      "peRatio": 21.6,
+      "peRatio": 21.5,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
       "pegRatio": 0.02,
@@ -10755,8 +10755,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 157.1,
-      "sectorMedianPE": 8.4,
+      "peVsSectorPct": 152.9,
+      "sectorMedianPE": 8.5,
       "sectorPeerCount": 7
     },
     {
@@ -10778,7 +10778,7 @@
       "peRatio": 29.8,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
-      "pegRatio": 7.53,
+      "pegRatio": 7.56,
       "dividendYield": 3.08,
       "marketCap": 295399620608,
       "score": 5.3,
@@ -10817,12 +10817,18 @@
       "sector": "Consumer Defensive",
       "industry": "Tobacco",
       "pegRatio": 10.18,
-      "dividendYield": 5.57,
+      "dividendYield": 5.51,
       "marketCap": 130196512768,
       "score": 7.7,
-      "newsSentiment": 0.16,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": 0.11,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Here\u2019s Why British American Tobacco (BTI) Ranks on Billionaire Ray Dalio\u2019s High Dividend Stock List",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-british-american-tobacco-bti-022051604.html",
+          "sentiment": 0.0
+        },
         {
           "title": "Wall Street Bulls Look Optimistic About British American Tobacco (BTI): Should You Buy?",
           "publisher": "Zacks",
@@ -10856,11 +10862,11 @@
       "chg3m": 23.5,
       "chg6m": 22.3,
       "chg1y": -19.8,
-      "volRatio": 0.64,
-      "peRatio": 18.5,
+      "volRatio": 0.82,
+      "peRatio": 18.0,
       "sector": "Financial Services",
       "industry": "Banks - Regional",
-      "pegRatio": 2.0,
+      "pegRatio": 1.96,
       "dividendYield": 1.46,
       "marketCap": 147300384768,
       "score": 7.9,
@@ -10887,7 +10893,7 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 14.6,
+      "peVsSectorPct": 11.5,
       "sectorMedianPE": 16.1,
       "sectorPeerCount": 10
     },
@@ -10906,11 +10912,11 @@
       "chg3m": -1.4,
       "chg6m": -11.0,
       "chg1y": 6.9,
-      "volRatio": 1.08,
-      "peRatio": 23.4,
+      "volRatio": 1.11,
+      "peRatio": 23.3,
       "sector": "Energy",
       "industry": "Oil & Gas Midstream",
-      "pegRatio": 83.81,
+      "pegRatio": 83.4,
       "dividendYield": 5.8,
       "marketCap": 108672008192,
       "score": 5.2,
@@ -10937,8 +10943,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 178.6,
-      "sectorMedianPE": 8.4,
+      "peVsSectorPct": 174.1,
+      "sectorMedianPE": 8.5,
       "sectorPeerCount": 7
     },
     {
@@ -11007,13 +11013,13 @@
       "chg6m": 45.4,
       "chg1y": 22.9,
       "volRatio": 0.67,
-      "peRatio": 21.4,
+      "peRatio": 20.8,
       "sector": "Financial Services",
       "industry": "Banks - Regional",
-      "pegRatio": 0.97,
-      "dividendYield": 0.68,
+      "pegRatio": 0.95,
+      "dividendYield": 0.67,
       "marketCap": 134452035584,
-      "score": 7.3,
+      "score": 7.9,
       "newsSentiment": 0.46,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
@@ -11030,8 +11036,8 @@
           "sentiment": 0.73
         }
       ],
-      "valuationLabel": "Rich",
-      "peVsSectorPct": 32.5,
+      "valuationLabel": "Fair",
+      "peVsSectorPct": 28.8,
       "sectorMedianPE": 16.1,
       "sectorPeerCount": 10
     },
@@ -11054,13 +11060,19 @@
       "peRatio": 13.5,
       "sector": "Consumer Defensive",
       "industry": "Household & Personal Products",
-      "pegRatio": 1.03,
+      "pegRatio": 1.04,
       "dividendYield": 3.17,
       "marketCap": 143672705024,
       "score": 9.1,
-      "newsSentiment": 0.0,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.29,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Amanda Baldwin Joins Unilever as Global Beauty & Personal Care Chief Growth & Marketing Officer",
+          "publisher": "WWD",
+          "link": "https://wwd.com/beauty-industry-news/beauty-features/amanda-baldwin-unilever-beauty-chief-growth-marketing-1239482130/",
+          "sentiment": 0.86
+        },
         {
           "title": "Unilever (LSE:ULVR) Names Yuen Tan President Of North America",
           "publisher": "Simply Wall St.",
@@ -11071,12 +11083,6 @@
           "title": "Unilever (LSE:ULVR) Stock Looks In Line On Sustainability Label Ruling",
           "publisher": "Simply Wall St.",
           "link": "https://finance.yahoo.com/markets/stocks/articles/unilever-lse-ulvr-stock-looks-031527052.html",
-          "sentiment": 0.0
-        },
-        {
-          "title": "Unilever (LSE:ULVR) Could Be 20% Overvalued After Competition Headlines",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/unilever-lse-ulvr-could-20-021447462.html",
           "sentiment": 0.0
         }
       ],
@@ -11100,11 +11106,11 @@
       "chg3m": -9.4,
       "chg6m": -1.1,
       "chg1y": 18.9,
-      "volRatio": 0.69,
+      "volRatio": 0.8,
       "peRatio": 16.6,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
-      "pegRatio": 1.97,
+      "pegRatio": 2.04,
       "dividendYield": 2.6,
       "marketCap": 260730535936,
       "score": 3.2,
@@ -11151,16 +11157,22 @@
       "chg6m": 2.5,
       "chg1y": 11.0,
       "volRatio": 0.58,
-      "peRatio": 18.1,
+      "peRatio": 17.9,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
-      "pegRatio": 1.77,
+      "pegRatio": 1.79,
       "dividendYield": 3.57,
       "marketCap": 104562876416,
       "score": 8.2,
-      "newsSentiment": -0.2,
-      "newsSentimentLabel": "Negative",
+      "newsSentiment": -0.07,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "GSK (LSE:GSK) Starts Phase III Trial To Test Shingrix Against Heart Attacks And Strokes",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/healthcare/articles/gsk-lse-gsk-starts-phase-221108398.html",
+          "sentiment": 0.32
+        },
         {
           "title": "GSK Bets on Longer-Acting HIV Shots as \u00a325 Billion Market Takes Shape",
           "publisher": "MarketBeat",
@@ -11172,16 +11184,10 @@
           "publisher": "Investing.com",
           "link": "https://finance.yahoo.com/healthcare/articles/bofa-reshuffles-european-healthcare-picks-122032339.html",
           "sentiment": -0.54
-        },
-        {
-          "title": "GSK (LSE:GSK) Gets FDA Review Nod As Canada Backs Exdensur Funding",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/healthcare/articles/gsk-lse-gsk-gets-fda-181229587.html",
-          "sentiment": -0.05
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -32.5,
+      "peVsSectorPct": -33.2,
       "sectorMedianPE": 26.8,
       "sectorPeerCount": 5
     },
@@ -11204,7 +11210,7 @@
       "peRatio": 26.8,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
-      "pegRatio": 0.46,
+      "pegRatio": 0.45,
       "dividendYield": 4.47,
       "marketCap": 129113202688,
       "score": 8.4,
@@ -11254,7 +11260,7 @@
       "peRatio": 10.9,
       "sector": "Basic Materials",
       "industry": "Other Industrial Metals & Mining",
-      "pegRatio": 37.36,
+      "pegRatio": 38.08,
       "dividendYield": 5.8,
       "marketCap": 130558959616,
       "score": 3.5,
@@ -11304,7 +11310,7 @@
       "peRatio": 20.3,
       "sector": "Basic Materials",
       "industry": "Copper",
-      "pegRatio": 1.31,
+      "pegRatio": 1.33,
       "dividendYield": 3.41,
       "marketCap": 130306424832,
       "score": 2.7,
@@ -11350,11 +11356,11 @@
       "chg3m": -6.8,
       "chg6m": 0.9,
       "chg1y": 30.3,
-      "volRatio": 0.85,
+      "volRatio": 0.89,
       "peRatio": 15.7,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
-      "pegRatio": 9.04,
+      "pegRatio": 3.03,
       "dividendYield": 2.9,
       "marketCap": 182789046272,
       "score": 3.3,
@@ -11454,7 +11460,7 @@
       "peRatio": 3.5,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
-      "pegRatio": 2.56,
+      "pegRatio": 2.5,
       "dividendYield": 9.79,
       "marketCap": 100232970240,
       "score": 3.6,
@@ -11462,8 +11468,8 @@
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -58.3,
-      "sectorMedianPE": 8.4,
+      "peVsSectorPct": -58.8,
+      "sectorMedianPE": 8.5,
       "sectorPeerCount": 7
     },
     {
@@ -11481,7 +11487,7 @@
       "chg3m": -22.1,
       "chg6m": -7.6,
       "chg1y": 22.1,
-      "volRatio": 0.54,
+      "volRatio": 0.56,
       "peRatio": 10.8,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
@@ -11535,7 +11541,7 @@
       "peRatio": 8.7,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
-      "pegRatio": 0.45,
+      "pegRatio": 0.44,
       "dividendYield": 4.46,
       "marketCap": 191283347456,
       "score": 3.9,
@@ -11562,26 +11568,26 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 3.6,
-      "sectorMedianPE": 8.4,
+      "peVsSectorPct": 2.4,
+      "sectorMedianPE": 8.5,
       "sectorPeerCount": 7
     }
   ],
   "hedge": {
     "symbol": "QQQ",
     "spot": 654.41,
-    "strike": 590.0,
-    "otmPct": 9.8,
-    "exp": "Jan 15",
-    "expDate": "2027-01-15",
-    "dte": 42,
+    "strike": 585.0,
+    "otmPct": 10.6,
+    "exp": "Jan 22",
+    "expDate": "2027-01-22",
+    "dte": 48,
     "delta": -0.15,
     "iv": 32.9,
-    "premium": 6.73,
-    "costPerContract": 673.5
+    "premium": 6.97,
+    "costPerContract": 697.0
   },
   "market": {
-    "asOf": "2026-12-04T22:10:03.856664+00:00",
+    "asOf": "2026-12-05T04:18:29.084003+00:00",
     "gauges": [
       {
         "key": "qqq",
