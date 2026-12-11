@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:15:25.406339+00:00",
+  "generated_at": "2026-12-11T04:05:10.880022+00:00",
   "source": "yfinance screener (unofficial, free)",
   "criteria": {
     "min_market_cap": 100000000000,
@@ -9,7 +9,7 @@
       "NYQ"
     ],
     "ranked_by": "avg daily dollar volume (3-month)",
-    "candidates_above_min_cap": 163,
+    "candidates_above_min_cap": 157,
     "min_expiry_open_interest": 20000,
     "options_gate": "applied",
     "momentum_pool_min_market_cap": 20000000000
@@ -21,17 +21,13 @@
     "SPCX",
     "TSLA",
     "MSFT",
+    "AMZN",
     "INTC",
     "ORCL",
     "APH",
-    "PGR",
-    "PH",
-    "PDD",
-    "CB",
     "DUK",
     "ICE",
     "SHEL",
-    "MRSH",
     "NVO",
     "AZN",
     "PLD",
@@ -42,9 +38,9 @@
     "NVS",
     "BTI",
     "HDB",
+    "IBN",
     "BHP",
     "ENB",
-    "IBN",
     "UL",
     "RY",
     "SNY",
@@ -53,9 +49,8 @@
     "SCCO",
     "TD",
     "BUD",
-    "HSBC",
     "TTE",
-    "BNS",
+    "HSBC",
     "SONY",
     "BMO",
     "SAN",
@@ -70,452 +65,407 @@
     {
       "symbol": "ANT",
       "name": "Anthropic, PBC",
-      "marketCap": 1583546236928.0,
-      "avgDollarVolume": 32178926127.48,
-      "price": 118.47,
-      "ma50": 102.98538,
-      "ma200": 102.98538
+      "marketCap": 1553203855360.0,
+      "avgDollarVolume": 29932469280.0,
+      "price": 116.2,
+      "ma50": 104.09143,
+      "ma200": 104.09143
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
-      "marketCap": 3207204700160.0,
-      "avgDollarVolume": 26845727025.579998,
-      "price": 132.82,
-      "ma50": 190.8476,
-      "ma200": 201.1717
+      "marketCap": 3032138645504.0,
+      "avgDollarVolume": 25718813806.789997,
+      "price": 125.57,
+      "ma50": 188.9598,
+      "ma200": 200.87155
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
-      "marketCap": 5119251841024.0,
-      "avgDollarVolume": 15224982935.07,
-      "price": 352.27,
-      "ma50": 345.178,
-      "ma200": 307.8938
+      "marketCap": 4961722695680.0,
+      "avgDollarVolume": 14549121686.16,
+      "price": 341.43,
+      "ma50": 345.6354,
+      "ma200": 308.29446
     },
     {
       "symbol": "SPCX",
       "name": "Space Exploration Technologies ",
-      "marketCap": 1873915150336.0,
-      "avgDollarVolume": 13672876976.4,
-      "price": 137.98,
-      "ma50": 144.1612,
-      "ma200": 143.66669
+      "marketCap": 1890755805184.0,
+      "avgDollarVolume": 13798755773.44,
+      "price": 139.22,
+      "ma50": 143.936,
+      "ma200": 143.6212
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
-      "marketCap": 1379591520256.0,
-      "avgDollarVolume": 12698147902.859999,
-      "price": 349.02,
-      "ma50": 382.343,
-      "ma200": 380.7607
+      "marketCap": 1375045943296.0,
+      "avgDollarVolume": 12708038274.26,
+      "price": 347.87,
+      "ma50": 382.2666,
+      "ma200": 380.4589
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
-      "marketCap": 3400380186624.0,
-      "avgDollarVolume": 11350933754.279999,
-      "price": 457.89,
-      "ma50": 514.9424,
-      "ma200": 447.8875
+      "marketCap": 3279407546368.0,
+      "avgDollarVolume": 11023367577.6,
+      "price": 441.6,
+      "ma50": 513.921,
+      "ma200": 448.23196
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "marketCap": 2702095155200.0,
+      "avgDollarVolume": 10648701258.949999,
+      "price": 249.89,
+      "ma50": 256.3934,
+      "ma200": 248.2118
     },
     {
       "symbol": "INTC",
       "name": "Intel Corporation",
-      "marketCap": 305878237184.0,
-      "avgDollarVolume": 6978555989.849999,
-      "price": 57.55,
-      "ma50": 78.098,
-      "ma200": 88.19195
+      "marketCap": 283183185920.0,
+      "avgDollarVolume": 6450267915.360001,
+      "price": 53.28,
+      "ma50": 76.9304,
+      "ma200": 88.2491
     },
     {
       "symbol": "ORCL",
       "name": "Oracle Corporation",
-      "marketCap": 309744304128.0,
-      "avgDollarVolume": 3559496897.5,
-      "price": 99.35,
-      "ma50": 123.7422,
-      "ma200": 150.4453
+      "marketCap": 301669449728.0,
+      "avgDollarVolume": 3423380314.44,
+      "price": 96.76,
+      "ma50": 122.9734,
+      "ma200": 150.21135
     },
     {
       "symbol": "APH",
       "name": "Amphenol Corporation",
-      "marketCap": 190923276288.0,
-      "avgDollarVolume": 1067516337.7199999,
-      "price": 77.32,
-      "ma50": 79.8752,
-      "ma200": 75.93123
-    },
-    {
-      "symbol": "PGR",
-      "name": "Progressive Corporation (The)",
-      "marketCap": 133367816192.0,
-      "avgDollarVolume": 617231913.2,
-      "price": 230.86,
-      "ma50": 225.9898,
-      "ma200": 212.77405
-    },
-    {
-      "symbol": "PH",
-      "name": "Parker-Hannifin Corporation",
-      "marketCap": 121796894720.0,
-      "avgDollarVolume": 616106076.3,
-      "price": 965.9,
-      "ma50": 938.131,
-      "ma200": 944.73035
-    },
-    {
-      "symbol": "PDD",
-      "name": "PDD Holdings Inc.",
-      "marketCap": 126853095424.0,
-      "avgDollarVolume": 607469012.48,
-      "price": 89.12,
-      "ma50": 81.3872,
-      "ma200": 88.36875
-    },
-    {
-      "symbol": "CB",
-      "name": "Chubb Limited",
-      "marketCap": 142179319808.0,
-      "avgDollarVolume": 599375916.72,
-      "price": 372.12,
-      "ma50": 360.9808,
-      "ma200": 341.35583
+      "marketCap": 180898086912.0,
+      "avgDollarVolume": 1009161554.94,
+      "price": 73.26,
+      "ma50": 79.7348,
+      "ma200": 75.93907
     },
     {
       "symbol": "DUK",
       "name": "Duke Energy Corporation (Holdin",
-      "marketCap": 101190541312.0,
-      "avgDollarVolume": 568367746.38,
-      "price": 129.78,
-      "ma50": 124.9274,
-      "ma200": 125.351
+      "marketCap": 100652539904.0,
+      "avgDollarVolume": 566830833.66,
+      "price": 129.09,
+      "ma50": 125.2388,
+      "ma200": 125.3576
     },
     {
       "symbol": "ICE",
       "name": "Intercontinental Exchange Inc.",
-      "marketCap": 102880247808.0,
-      "avgDollarVolume": 567587024.36,
-      "price": 184.09,
-      "ma50": 166.7296,
-      "ma200": 155.79805
+      "marketCap": 101209268224.0,
+      "avgDollarVolume": 562605441.1,
+      "price": 181.1,
+      "ma50": 167.3676,
+      "ma200": 155.9417
     },
     {
       "symbol": "SHEL",
       "name": "Shell PLC",
-      "marketCap": 280171642880.0,
-      "avgDollarVolume": 548749298.63,
-      "price": 99.71,
-      "ma50": 99.8946,
-      "ma200": 91.2093
-    },
-    {
-      "symbol": "MRSH",
-      "name": "Marsh",
-      "marketCap": 101365391360.0,
-      "avgDollarVolume": 541566485.4599999,
-      "price": 213.17,
-      "ma50": 197.0876,
-      "ma200": 180.93515
+      "marketCap": 274893275136.0,
+      "avgDollarVolume": 534612232.51000005,
+      "price": 97.87,
+      "ma50": 99.9878,
+      "ma200": 91.29435
     },
     {
       "symbol": "NVO",
       "name": "Novo Nordisk A/S",
-      "marketCap": 182811770880.0,
-      "avgDollarVolume": 518109265.03,
-      "price": 41.51,
-      "ma50": 39.6164,
-      "ma200": 42.4869
+      "marketCap": 178671976448.0,
+      "avgDollarVolume": 510126206.32,
+      "price": 40.57,
+      "ma50": 39.6804,
+      "ma200": 42.5015
     },
     {
       "symbol": "AZN",
       "name": "AstraZeneca PLC",
-      "marketCap": 292287283200.0,
-      "avgDollarVolume": 507224070.90000004,
-      "price": 188.46,
-      "ma50": 174.9754,
-      "ma200": 179.02185
+      "marketCap": 285246062592.0,
+      "avgDollarVolume": 492327171.59999996,
+      "price": 183.92,
+      "ma50": 175.4604,
+      "ma200": 178.9311
     },
     {
       "symbol": "PLD",
       "name": "Prologis, Inc.",
-      "marketCap": 123770101760.0,
-      "avgDollarVolume": 482692193.7,
-      "price": 127.3,
-      "ma50": 127.935,
-      "ma200": 136.99796
+      "marketCap": 121086631936.0,
+      "avgDollarVolume": 473045014.52000004,
+      "price": 124.54,
+      "ma50": 127.8288,
+      "ma200": 136.93295
     },
     {
       "symbol": "GD",
       "name": "General Dynamics Corporation",
-      "marketCap": 102528286720.0,
-      "avgDollarVolume": 465042193.72,
-      "price": 379.42,
-      "ma50": 352.5662,
-      "ma200": 355.7735
+      "marketCap": 101895954432.0,
+      "avgDollarVolume": 461818171.76,
+      "price": 377.08,
+      "ma50": 353.5078,
+      "ma200": 355.9147
     },
     {
       "symbol": "SAP",
       "name": "SAP  SE",
-      "marketCap": 239497396224.0,
-      "avgDollarVolume": 441825392.5,
-      "price": 207.5,
-      "ma50": 220.9452,
-      "ma200": 192.4895
+      "marketCap": 230009831424.0,
+      "avgDollarVolume": 421862408.24,
+      "price": 199.28,
+      "ma50": 220.8782,
+      "ma200": 192.5447
     },
     {
       "symbol": "PBR",
       "name": "Petroleo Brasileiro S.A. Petrob",
-      "marketCap": 105816498176.0,
-      "avgDollarVolume": 398831471.82000005,
-      "price": 16.42,
-      "ma50": 20.5658,
-      "ma200": 19.48515
+      "marketCap": 104656510976.0,
+      "avgDollarVolume": 391474180.71999997,
+      "price": 16.24,
+      "ma50": 20.4812,
+      "ma200": 19.48455
     },
     {
       "symbol": "BP",
       "name": "BP p.l.c.",
-      "marketCap": 115572219904.0,
-      "avgDollarVolume": 374607201.01,
-      "price": 44.87,
-      "ma50": 46.0668,
-      "ma200": 43.9124
+      "marketCap": 113923760128.0,
+      "avgDollarVolume": 367732289.15999997,
+      "price": 44.23,
+      "ma50": 46.0938,
+      "ma200": 43.94525
     },
     {
       "symbol": "NVS",
       "name": "Novartis AG",
-      "marketCap": 295645118464.0,
-      "avgDollarVolume": 313904183.09999996,
-      "price": 156.54,
-      "ma50": 153.1404,
-      "ma200": 152.23415
+      "marketCap": 287240749056.0,
+      "avgDollarVolume": 303132251.99,
+      "price": 152.09,
+      "ma50": 153.357,
+      "ma200": 152.1813
     },
     {
       "symbol": "BTI",
       "name": "British American Tobacco  Indus",
-      "marketCap": 128558915584.0,
-      "avgDollarVolume": 290890129.32,
-      "price": 59.91,
-      "ma50": 58.7554,
-      "ma200": 59.16845
+      "marketCap": 125189906432.0,
+      "avgDollarVolume": 277034140.76,
+      "price": 58.34,
+      "ma50": 58.8566,
+      "ma200": 59.15845
     },
     {
       "symbol": "HDB",
       "name": "HDFC Bank Limited",
-      "marketCap": 145962713088.0,
-      "avgDollarVolume": 281290564.27,
-      "price": 28.37,
-      "ma50": 24.619,
-      "ma200": 24.988
-    },
-    {
-      "symbol": "BHP",
-      "name": "BHP Group Limited",
-      "marketCap": 196456169472.0,
-      "avgDollarVolume": 243760757.39999998,
-      "price": 77.3,
-      "ma50": 79.3462,
-      "ma200": 82.10415
-    },
-    {
-      "symbol": "ENB",
-      "name": "Enbridge Inc",
-      "marketCap": 108381986816.0,
-      "avgDollarVolume": 241678553.06,
-      "price": 48.58,
-      "ma50": 47.4932,
-      "ma200": 51.95255
+      "marketCap": 142721368064.0,
+      "avgDollarVolume": 274417977.74,
+      "price": 27.74,
+      "ma50": 24.7336,
+      "ma200": 24.9687
     },
     {
       "symbol": "IBN",
       "name": "ICICI Bank Limited",
-      "marketCap": 134787768320.0,
-      "avgDollarVolume": 240215165.29999998,
-      "price": 37.51,
-      "ma50": 31.924,
-      "ma200": 29.10555
+      "marketCap": 133062942720.0,
+      "avgDollarVolume": 238423468.71,
+      "price": 37.03,
+      "ma50": 32.1292,
+      "ma200": 29.1394
+    },
+    {
+      "symbol": "BHP",
+      "name": "BHP Group Limited",
+      "marketCap": 187662647296.0,
+      "avgDollarVolume": 231905300.64000002,
+      "price": 73.84,
+      "ma50": 79.1958,
+      "ma200": 82.0924
+    },
+    {
+      "symbol": "ENB",
+      "name": "Enbridge Inc",
+      "marketCap": 106664116224.0,
+      "avgDollarVolume": 230998031.04000002,
+      "price": 47.81,
+      "ma50": 47.5318,
+      "ma200": 51.93345
     },
     {
       "symbol": "UL",
       "name": "Unilever PLC",
-      "marketCap": 143694233600.0,
-      "avgDollarVolume": 234284892.74,
-      "price": 66.73,
-      "ma50": 64.627,
-      "ma200": 62.06885
+      "marketCap": 140399575040.0,
+      "avgDollarVolume": 229879226.0,
+      "price": 65.2,
+      "ma50": 64.7368,
+      "ma200": 62.02955
     },
     {
       "symbol": "RY",
       "name": "Royal Bank Of Canada",
-      "marketCap": 257731117056.0,
-      "avgDollarVolume": 222924099.72,
-      "price": 187.32,
-      "ma50": 196.3054,
-      "ma200": 192.4862
+      "marketCap": 249269387264.0,
+      "avgDollarVolume": 215211480.66,
+      "price": 181.17,
+      "ma50": 196.0558,
+      "ma200": 192.56955
     },
     {
       "symbol": "SNY",
       "name": "Sanofi",
-      "marketCap": 129593450496.0,
-      "avgDollarVolume": 218918996.73,
-      "price": 53.97,
-      "ma50": 45.4914,
-      "ma200": 44.67125
+      "marketCap": 125391331328.0,
+      "avgDollarVolume": 213373374.34,
+      "price": 52.22,
+      "ma50": 45.756,
+      "ma200": 44.70455
     },
     {
       "symbol": "GSK",
       "name": "GSK plc",
-      "marketCap": 103535017984.0,
-      "avgDollarVolume": 213319216.10999998,
-      "price": 51.37,
-      "ma50": 49.4588,
-      "ma200": 51.76975
+      "marketCap": 101761400832.0,
+      "avgDollarVolume": 211848012.09,
+      "price": 50.49,
+      "ma50": 49.4992,
+      "ma200": 51.731
     },
     {
       "symbol": "RIO",
       "name": "Rio Tinto Plc",
-      "marketCap": 132396908544.0,
-      "avgDollarVolume": 205643343.4,
-      "price": 81.4,
-      "ma50": 84.685,
-      "ma200": 94.60665
+      "marketCap": 127371026432.0,
+      "avgDollarVolume": 197602442.16,
+      "price": 78.31,
+      "ma50": 84.4298,
+      "ma200": 94.5231
     },
     {
       "symbol": "SCCO",
       "name": "Southern Copper Corporation",
-      "marketCap": 129666457600.0,
-      "avgDollarVolume": 195815656.0,
-      "price": 151.96,
-      "ma50": 175.44965,
-      "ma200": 180.70448
+      "marketCap": 123087560704.0,
+      "avgDollarVolume": 183924375.75,
+      "price": 144.25,
+      "ma50": 174.47795,
+      "ma200": 180.44383
     },
     {
       "symbol": "TD",
       "name": "Toronto Dominion Bank (The)",
-      "marketCap": 182675423232.0,
-      "avgDollarVolume": 180587648.62,
-      "price": 112.54,
-      "ma50": 119.5946,
-      "ma200": 113.63355
+      "marketCap": 179672498176.0,
+      "avgDollarVolume": 178784163.51,
+      "price": 110.69,
+      "ma50": 119.4654,
+      "ma200": 113.7208
     },
     {
       "symbol": "BUD",
       "name": "Anheuser-Busch Inbev SA Sponsor",
-      "marketCap": 154635698176.0,
-      "avgDollarVolume": 171378846.08,
-      "price": 78.53,
-      "ma50": 80.3224,
-      "ma200": 78.7754
-    },
-    {
-      "symbol": "HSBC",
-      "name": "HSBC Holdings, plc.",
-      "marketCap": 279331799040.0,
-      "avgDollarVolume": 146310588.4,
-      "price": 81.8,
-      "ma50": 89.0632,
-      "ma200": 93.21155
+      "marketCap": 151426023424.0,
+      "avgDollarVolume": 168703450.70000002,
+      "price": 76.9,
+      "ma50": 80.4072,
+      "ma200": 78.76475
     },
     {
       "symbol": "TTE",
       "name": "TotalEnergies SE",
-      "marketCap": 191205507072.0,
-      "avgDollarVolume": 145276986.24,
-      "price": 87.48,
-      "ma50": 88.535,
-      "ma200": 87.27635
+      "marketCap": 187577221120.0,
+      "avgDollarVolume": 143190240.89999998,
+      "price": 85.82,
+      "ma50": 88.5304,
+      "ma200": 87.3182
     },
     {
-      "symbol": "BNS",
-      "name": "Bank Nova Scotia Halifax Pfd 3",
-      "marketCap": 100072431616.0,
-      "avgDollarVolume": 124272651.06,
-      "price": 82.69,
-      "ma50": 89.8248,
-      "ma200": 84.03375
+      "symbol": "HSBC",
+      "name": "HSBC Holdings, plc.",
+      "marketCap": 271777103872.0,
+      "avgDollarVolume": 142538606.49,
+      "price": 79.59,
+      "ma50": 88.6848,
+      "ma200": 93.18115
     },
     {
       "symbol": "SONY",
       "name": "Sony Group Corporation",
-      "marketCap": 151192322048.0,
-      "avgDollarVolume": 120261882.0,
-      "price": 26.0,
-      "ma50": 25.802,
-      "ma200": 22.84305
+      "marketCap": 147354353664.0,
+      "avgDollarVolume": 117493167.12,
+      "price": 25.34,
+      "ma50": 25.8546,
+      "ma200": 22.86505
     },
     {
       "symbol": "BMO",
       "name": "Bank Of Montreal",
-      "marketCap": 109176422400.0,
-      "avgDollarVolume": 102936922.23,
-      "price": 158.19,
-      "ma50": 166.4928,
-      "ma200": 163.3554
+      "marketCap": 105601384448.0,
+      "avgDollarVolume": 99885540.03999999,
+      "price": 153.01,
+      "ma50": 166.2644,
+      "ma200": 163.43484
     },
     {
       "symbol": "SAN",
       "name": "Banco Santander, S.A. Sponsored",
-      "marketCap": 167972651008.0,
-      "avgDollarVolume": 91905985.6,
-      "price": 11.66,
-      "ma50": 12.4288,
-      "ma200": 12.85545
+      "marketCap": 160913768448.0,
+      "avgDollarVolume": 88127714.42999999,
+      "price": 11.17,
+      "ma50": 12.3782,
+      "ma200": 12.8512
     },
     {
       "symbol": "UBS",
       "name": "UBS Group AG Registered",
-      "marketCap": 134937288704.0,
-      "avgDollarVolume": 87962691.74000001,
-      "price": 44.53,
-      "ma50": 47.0474,
-      "ma200": 47.2358
+      "marketCap": 130270707712.0,
+      "avgDollarVolume": 85317395.13000001,
+      "price": 42.99,
+      "ma50": 46.9624,
+      "ma200": 47.25245
     },
     {
       "symbol": "TM",
       "name": "Toyota Motor Corporation",
-      "marketCap": 245306900480.0,
-      "avgDollarVolume": 68053149.64,
-      "price": 209.02,
-      "ma50": 201.2848,
-      "ma200": 195.7492
+      "marketCap": 242455019520.0,
+      "avgDollarVolume": 67007879.68,
+      "price": 206.59,
+      "ma50": 201.731,
+      "ma200": 195.6011
     },
     {
       "symbol": "MUFG",
       "name": "Mitsubishi UFJ Financial Group,",
-      "marketCap": 223836160000.0,
-      "avgDollarVolume": 63921831.49,
-      "price": 19.91,
-      "ma50": 21.3428,
-      "ma200": 20.39665
+      "marketCap": 216978292736.0,
+      "avgDollarVolume": 62247846.1,
+      "price": 19.3,
+      "ma50": 21.2784,
+      "ma200": 20.40265
     },
     {
       "symbol": "MFG",
       "name": "Mizuho Financial Group, Inc. Sp",
-      "marketCap": 116043079680.0,
-      "avgDollarVolume": 41775411.870000005,
-      "price": 9.63,
-      "ma50": 10.0246,
-      "ma200": 9.6259
+      "marketCap": 112066527232.0,
+      "avgDollarVolume": 41141247.0,
+      "price": 9.3,
+      "ma50": 9.9972,
+      "ma200": 9.6294
     },
     {
       "symbol": "BBVA",
       "name": "Banco Bilbao Vizcaya Argentaria",
-      "marketCap": 131954122752.0,
-      "avgDollarVolume": 40160407.330000006,
-      "price": 24.19,
-      "ma50": 25.3428,
-      "ma200": 24.80685
+      "marketCap": 125954408448.0,
+      "avgDollarVolume": 38783987.74,
+      "price": 23.11,
+      "ma50": 25.2538,
+      "ma200": 24.81015
     },
     {
       "symbol": "SMFG",
       "name": "Sumitomo Mitsui Financial Group",
-      "marketCap": 144699260928.0,
-      "avgDollarVolume": 35081961.6,
-      "price": 22.96,
-      "ma50": 24.1326,
-      "ma200": 23.568
+      "marketCap": 139657478144.0,
+      "avgDollarVolume": 34144150.160000004,
+      "price": 22.16,
+      "ma50": 24.0714,
+      "ma200": 23.56975
     }
   ],
   "momentum": [],
@@ -523,138 +473,137 @@
     "MU",
     "META",
     "AMD",
-    "AMZN",
     "GOOGL",
-    "SNDK",
     "AVGO",
     "TSM",
     "PLTR",
     "MRVL",
     "LLY",
-    "MRNA",
     "PANW",
-    "DELL",
     "V",
-    "SKHY",
     "WMT",
+    "DELL",
     "BRK-B",
+    "SKHY",
     "CRWD",
-    "STX",
     "COST",
+    "STX",
     "WDC",
-    "AMAT",
     "CSCO",
-    "GEV",
     "NFLX",
-    "JPM",
     "APP",
+    "JPM",
+    "GEV",
+    "AMAT",
+    "XOM",
     "UNH",
     "LRCX",
-    "XOM",
     "ASML",
     "TXN",
-    "QCOM",
     "MA",
+    "QCOM",
     "JNJ",
     "GS",
-    "CAT",
     "BAC",
     "CVX",
     "HD",
     "KO",
+    "CAT",
     "KLAC",
     "PG",
-    "GE",
     "MCD",
-    "MDT",
+    "GE",
     "IBM",
+    "ABBV",
+    "MDT",
     "CRM",
     "ADI",
     "TMO",
-    "ABBV",
     "ACN",
     "MRK",
-    "SNOW",
+    "BA",
     "AMGN",
     "ANET",
-    "BA",
-    "SHOP",
-    "PEP",
-    "NET",
     "DIS",
+    "PEP",
+    "SHOP",
+    "NET",
     "VZ",
     "BKNG",
     "C",
     "UBER",
-    "LIN",
     "GILD",
+    "LIN",
+    "T",
     "WFC",
     "TJX",
     "MS",
-    "T",
     "NEE",
     "SPOT",
-    "ISRG",
     "RTX",
-    "PM",
-    "AXP",
     "TMUS",
-    "ARM",
+    "PM",
+    "ISRG",
+    "AXP",
     "PFE",
-    "ABT",
-    "FTNT",
-    "DHR",
     "COP",
-    "ETN",
-    "SBUX",
+    "FTNT",
+    "ABT",
     "REGN",
-    "BABA",
-    "SYK",
+    "DHR",
+    "ARM",
+    "SBUX",
+    "ETN",
     "CVS",
-    "ABNB",
+    "BABA",
     "SCHW",
-    "DE",
-    "LMT",
+    "ABNB",
+    "SYK",
     "MCK",
+    "LMT",
+    "DE",
     "SPGI",
     "UNP",
     "LOW",
-    "NEM",
     "BMY",
-    "VRTX",
-    "COF",
+    "NEM",
     "WELL",
-    "BLK",
+    "COF",
+    "VRTX",
     "ADP",
+    "BLK",
     "SO",
     "MAR",
-    "EQIX",
     "CME",
-    "MO"
+    "MO",
+    "PGR",
+    "CB",
+    "PDD",
+    "PH"
   ],
   "pinnedReport": [
     {
       "symbol": "AAPL",
       "options": "ok",
-      "expiryOI": 30990,
+      "expiryOI": 31859,
       "expiration": "2027-01-08"
     },
     {
       "symbol": "MSFT",
       "options": "ok",
-      "expiryOI": 34420,
+      "expiryOI": 35026,
       "expiration": "2027-01-08"
     },
     {
       "symbol": "NVDA",
       "options": "ok",
-      "expiryOI": 79626,
+      "expiryOI": 86080,
       "expiration": "2027-01-08"
     },
     {
       "symbol": "META",
       "options": "thin",
-      "expiryOI": 6609,
+      "expiryOI": 7119,
       "expiration": "2027-01-08"
     },
     {
@@ -666,19 +615,19 @@
     {
       "symbol": "JPM",
       "options": "thin",
-      "expiryOI": 6538,
+      "expiryOI": 6635,
       "expiration": "2027-01-08"
     },
     {
       "symbol": "ORCL",
       "options": "ok",
-      "expiryOI": 27436,
+      "expiryOI": 28652,
       "expiration": "2027-01-08"
     },
     {
       "symbol": "AMZN",
-      "options": "thin",
-      "expiryOI": 16958,
+      "options": "ok",
+      "expiryOI": 20192,
       "expiration": "2027-01-08"
     },
     {
@@ -696,7 +645,7 @@
     {
       "symbol": "NFLX",
       "options": "thin",
-      "expiryOI": 9085,
+      "expiryOI": 9171,
       "expiration": "2027-01-08"
     },
     {
@@ -714,37 +663,37 @@
     {
       "symbol": "CRM",
       "options": "thin",
-      "expiryOI": 1460,
+      "expiryOI": 1487,
       "expiration": "2027-01-08"
     },
     {
       "symbol": "CRWD",
       "options": "thin",
-      "expiryOI": 5616,
+      "expiryOI": 6160,
       "expiration": "2027-01-08"
     },
     {
       "symbol": "PLTR",
       "options": "thin",
-      "expiryOI": 10461,
+      "expiryOI": 10460,
       "expiration": "2027-01-08"
     },
     {
       "symbol": "TSM",
       "options": "thin",
-      "expiryOI": 6519,
+      "expiryOI": 6581,
       "expiration": "2027-01-08"
     },
     {
       "symbol": "DELL",
       "options": "thin",
-      "expiryOI": 4814,
+      "expiryOI": 4946,
       "expiration": "2027-01-08"
     },
     {
       "symbol": "PANW",
       "options": "thin",
-      "expiryOI": 3255,
+      "expiryOI": 3261,
       "expiration": "2027-01-08"
     },
     {
@@ -768,37 +717,37 @@
     {
       "symbol": "HD",
       "options": "thin",
-      "expiryOI": 1261,
+      "expiryOI": 1264,
       "expiration": "2027-01-08"
     },
     {
       "symbol": "COST",
       "options": "thin",
-      "expiryOI": 7375,
+      "expiryOI": 7378,
       "expiration": "2027-01-08"
     },
     {
       "symbol": "CSCO",
       "options": "thin",
-      "expiryOI": 4715,
+      "expiryOI": 4722,
       "expiration": "2027-01-08"
     },
     {
       "symbol": "MRVL",
       "options": "thin",
-      "expiryOI": 10818,
+      "expiryOI": 11031,
       "expiration": "2027-01-08"
     },
     {
       "symbol": "GEV",
       "options": "thin",
-      "expiryOI": 1822,
+      "expiryOI": 1833,
       "expiration": "2027-01-08"
     },
     {
       "symbol": "UBER",
       "options": "thin",
-      "expiryOI": 18835,
+      "expiryOI": 18842,
       "expiration": "2027-01-08"
     },
     {
@@ -810,13 +759,13 @@
     {
       "symbol": "AVGO",
       "options": "thin",
-      "expiryOI": 11607,
+      "expiryOI": 12450,
       "expiration": "2027-01-08"
     },
     {
       "symbol": "ANET",
       "options": "thin",
-      "expiryOI": 2710,
+      "expiryOI": 2716,
       "expiration": "2027-01-08"
     }
   ]
