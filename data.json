@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:11:49.659512+00:00",
+  "generated_at": "2026-12-12T12:19:46.003271+00:00",
   "source": "yfinance (unofficial, free, EOD)",
   "trades": [
     {
@@ -88,9 +88,15 @@
         "expiryOI": 1606307
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.37,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": 0.01,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027?",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/12/apple-is-up-29-this-year-is-it-a-buy-heading-into-2027/",
+          "sentiment": 0.0
+        },
         {
           "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
           "publisher": "Stocktwits",
@@ -98,10 +104,10 @@
           "sentiment": 0.74
         },
         {
-          "title": "Apple\u2019s Siri settlement isn\u2019t the only payout closing soon\u2014here are 6 more big ones you might qualify for",
-          "publisher": "Fortune",
-          "link": "https://finance.yahoo.com/small-business/articles/apple-siri-settlement-isn-t-185411263.html",
-          "sentiment": 0.0
+          "title": "Bad News: Memory Prices Are \u201cUp About 350% in a Year,\u201d per CNBC. Apple\u2019s CFO Pins Most of Its Margin Pressure on It",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/bad-news-memory-prices-are-up-about-350-in-a-year-per-cnbc-apples-cfo-pins-most-of-its-margin-pressure-on-it?ref=yahoofinance&tlnk=yf-261212-r3cmxr5q",
+          "sentiment": -0.69
         }
       ],
       "volRegime": "Rich",
@@ -134,9 +140,9 @@
           "qty": 1
         }
       ],
-      "valuationLabel": "Fair",
-      "peVsSectorPct": 14.4,
-      "sectorMedianPE": 33.0,
+      "valuationLabel": "Rich",
+      "peVsSectorPct": 16.0,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20,
       "sector": "Technology"
     },
@@ -245,8 +251,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -30.2,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": -29.2,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20,
       "sector": "Technology"
     },
@@ -320,26 +326,26 @@
         "expiryOI": 363474
       },
       "potIsProfitProb": true,
-      "newsSentiment": -0.17,
-      "newsSentimentLabel": "Negative",
+      "newsSentiment": 0.03,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
-          "title": "AI leaders are failing, and the build-out is slow, Nvidia's role in the AI game",
-          "publisher": "Yahoo Finance Video",
-          "link": "https://finance.yahoo.com/video/ai-leaders-are-failing-and-the-build-out-is-slow-nvidias-role-in-the-ai-game-184630606.html",
-          "sentiment": -0.51
+          "title": "My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn\u2019t Micron or Nvidia)",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/12/my-top-artificial-intelligence-ai-stock-to-buy-in-december-is-this-incredibly-cheap-infrastructure-provider-hint-it-isn-t-micron-or-nvidia/",
+          "sentiment": 0.6
         },
         {
-          "title": "Who has more influence: The 'Bank of Nvidia' or the Fed?",
-          "publisher": "Yahoo Finance Video",
-          "link": "https://finance.yahoo.com/video/who-has-more-influence-the-bank-of-nvidia-or-the-fed-181827150.html",
-          "sentiment": 0.0
+          "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2031",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/12/prediction-nvidia-stock-will-be-worth-this-much-by-the-end-of-2031/",
+          "sentiment": 0.23
         },
         {
-          "title": "Nvidia stock tests a 13-year floor at a valuation not seen since 2008",
-          "publisher": "Yahoo Finance",
-          "link": "https://finance.yahoo.com/markets/article/nvidia-stock-tests-a-13-year-floor-at-a-valuation-not-seen-since-2008-151522826.html",
-          "sentiment": 0.0
+          "title": "Harsh: \u201cBringing Jensen Back Was a Bad Idea,\u201d per Gil Luria. Nvidia\u2019s Board Owns That Call",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/harsh-bringing-jensen-back-was-a-bad-idea-per-gil-luria-nvidias-board-owns-that-call?ref=yahoofinance&tlnk=yf-261212-999vjxg6",
+          "sentiment": -0.75
         }
       ],
       "volRegime": "Cheap",
@@ -361,8 +367,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -58.4,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": -57.8,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20,
       "sector": "Technology"
     },
@@ -385,7 +391,7 @@
       "ivRankLimited": false,
       "dailyReturn": null,
       "roc": 151.45,
-      "score": 7.4,
+      "score": 6.8,
       "buy": true,
       "momentum": "bull",
       "ret3m": 3.3,
@@ -436,15 +442,9 @@
         "expiryOI": 662965
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.43,
+      "newsSentiment": 0.28,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
-        {
-          "title": "3 reasons Meta Muse is uniquely advantaged to win the AI agent race",
-          "publisher": "Yahoo Finance Video",
-          "link": "https://finance.yahoo.com/video/3-reasons-meta-muse-is-uniquely-advantaged-to-win-the-ai-agent-race-155948623.html",
-          "sentiment": 0.74
-        },
         {
           "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
           "publisher": "Investor's Business Daily",
@@ -476,8 +476,8 @@
           "qty": 1
         }
       ],
-      "valuationLabel": "Fair",
-      "peVsSectorPct": 29.1,
+      "valuationLabel": "Rich",
+      "peVsSectorPct": 31.3,
       "sectorMedianPE": 17.9,
       "sectorPeerCount": 3,
       "sector": "Communication Services"
@@ -552,9 +552,21 @@
         "expiryOI": 14554
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.0,
+      "newsSentiment": 0.06,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Opinion: OpenAI, Anthropic and Google Have \u201ca Data Network Effect,\u201d per Nilay Patel. Alphabet\u2019s Lead Gets Harder to Catch",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/opinion-openai-anthropic-and-google-have-a-data-network-effect-per-nilay-patel-alphabets-lead-gets-harder-to-catch?ref=yahoofinance&tlnk=yf-261212-rccvxwg6",
+          "sentiment": 0.0
+        },
+        {
+          "title": "Alphabet Will \u201cDo Well if AI Decelerates\u201d Too, per Gil Luria. Its Negative Free Cash Flow Explains Why",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/alphabet-will-do-well-if-ai-decelerates-too-per-gil-luria-its-negative-free-cash-flow-explains-why?ref=yahoofinance&tlnk=yf-261212-h66j28jf",
+          "sentiment": 0.18
+        },
         {
           "title": "Opinion: 21x Earnings Would Put Alphabet Stock Back at $399. Its 5-Year Average Is 22x",
           "publisher": "TIKR",
@@ -697,8 +709,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": -6.6,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": -7.3,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16,
       "sector": "Financial Services"
     },
@@ -813,8 +825,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -53.6,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": -53.2,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20,
       "sector": "Technology"
     },
@@ -854,11 +866,11 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 332.5,
-      "pcOI": 0.85,
+      "pcOI": 0.86,
       "pcVol": 0.61,
       "debitStrategy": true,
       "liquidity": {
-        "minOI": 1046,
+        "minOI": 1031,
         "worstSpreadPct": 8.0,
         "midPremium": 3.33,
         "fillPremium": 3.49,
@@ -874,7 +886,7 @@
             "action": "buy",
             "bid": 6.9,
             "ask": 7.25,
-            "oi": 1046
+            "oi": 1031
           },
           {
             "type": "put",
@@ -882,15 +894,21 @@
             "action": "sell",
             "bid": 3.6,
             "ask": 3.9,
-            "oi": 1260
+            "oi": 1139
           }
         ],
-        "expiryOI": 58157
+        "expiryOI": 56212
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.25,
+      "newsSentiment": 0.31,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Amazon-backed X-energy is eager to build its first next-gen nuclear plant\u2014and it would go next to a Texas petrochemical complex",
+          "publisher": "Fortune",
+          "link": "https://finance.yahoo.com/energy/articles/amazon-backed-x-energy-eager-080700712.html",
+          "sentiment": 0.36
+        },
         {
           "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
           "publisher": "Stocktwits",
@@ -902,12 +920,6 @@
           "publisher": "TheStreet",
           "link": "https://www.thestreet.com/investing/amazons-5-dollar-delivery-warning",
           "sentiment": -0.15
-        },
-        {
-          "title": "Should Same Day Grocery Expansion Require Action From Amazon (AMZN) Investors?",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/same-day-grocery-expansion-require-231031023.html",
-          "sentiment": 0.18
         }
       ],
       "volRegime": "Fair",
@@ -1208,9 +1220,15 @@
         "expiryOI": 9214
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.32,
+      "newsSentiment": 0.56,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Why Netflix Could Be a Big Winner in 2027",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/12/why-netflix-could-be-a-big-winner-in-2027/",
+          "sentiment": 0.59
+        },
         {
           "title": "Netflix Reportedly Wins U.S. Rights To Men's 2030, 2034 World Cup",
           "publisher": "MediaPost",
@@ -1222,12 +1240,6 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-netflix-rises-after-winning-world-cup-streaming-rights/",
           "sentiment": 0.53
-        },
-        {
-          "title": "Netflix Stock Downgraded As Viewer Engagement Wanes",
-          "publisher": "Investor's Business Daily",
-          "link": "https://www.investors.com/news/technology/netflix-stock-downgraded-viewer-engagement-wanes/?src=A00220&yptr=yahoo",
-          "sentiment": -0.13
         }
       ],
       "volRegime": "Rich",
@@ -1365,8 +1377,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 65.1,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": 67.4,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20,
       "sector": "Technology"
     },
@@ -1481,8 +1493,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -65.4,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": -64.9,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20,
       "sector": "Technology"
     },
@@ -1526,7 +1538,7 @@
       "pcVol": 0.76,
       "debitStrategy": true,
       "liquidity": {
-        "minOI": 2691,
+        "minOI": 2161,
         "worstSpreadPct": 16.6,
         "midPremium": 4.03,
         "fillPremium": 4.54,
@@ -1542,7 +1554,7 @@
             "action": "buy",
             "bid": 7.9,
             "ask": 9.2,
-            "oi": 2691
+            "oi": 2161
           },
           {
             "type": "put",
@@ -1550,15 +1562,21 @@
             "action": "sell",
             "bid": 4.15,
             "ask": 4.9,
-            "oi": 5918
+            "oi": 5843
           }
         ],
-        "expiryOI": 207739
+        "expiryOI": 205439
       },
       "potIsProfitProb": true,
-      "newsSentiment": -0.03,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.21,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "\u201cCoupled to the Megatrend,\u201d Software Grows 40%; Decoupled, 10%, per a Top VC. Snowflake Is In, Salesforce Isn\u2019t",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/coupled-to-the-megatrend-software-grows-40-decoupled-10-per-a-top-vc-snowflake-is-in-salesforce-isnt?ref=yahoofinance&tlnk=yf-261212-hq5pw5mm",
+          "sentiment": 0.2
+        },
         {
           "title": "Salesforce Is Now the Cheapest Stock in Its Peer Group After a 21% Sell-Off",
           "publisher": "Barchart",
@@ -1570,12 +1588,6 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/coverage/better-buy/2026/12/11/arista-networks-vs-salesforce-which-tech-stock-is-a-better-buy-for-2027/",
           "sentiment": 0.44
-        },
-        {
-          "title": "Adobe Is \u201cthe Poster Child of AI Disruption\u201d as Software Sinks, per CNBC\u2019s Oliver Renick. Salesforce Wears the Same Label",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/adobe-is-the-poster-child-of-ai-disruption-as-software-sinks-per-cnbcs-oliver-renick-salesforce-wears-the-same-label?ref=yahoofinance&tlnk=yf-261211-hqq77xgh",
-          "sentiment": -0.54
         }
       ],
       "volRegime": "Fair",
@@ -1597,8 +1609,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -55.4,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": -55.7,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20,
       "sector": "Technology"
     },
@@ -1638,7 +1650,7 @@
       "breakevenHigh": 262.57,
       "breakevenMovePct": null,
       "maxLoss": 742.5,
-      "pcOI": 1.03,
+      "pcOI": 1.01,
       "pcVol": 0.68,
       "debitStrategy": false,
       "liquidity": {
@@ -1666,7 +1678,7 @@
             "action": "buy",
             "bid": 2.44,
             "ask": 3.3,
-            "oi": 275
+            "oi": 250
           },
           {
             "type": "call",
@@ -1682,13 +1694,13 @@
             "action": "buy",
             "bid": 2.25,
             "ask": 2.66,
-            "oi": 428
+            "oi": 429
           }
         ],
-        "expiryOI": 15727
+        "expiryOI": 15431
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.3,
+      "newsSentiment": 0.45,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
@@ -1702,12 +1714,6 @@
           "publisher": "Barchart",
           "link": "https://www.barchart.com/story/news/9249192/up-100-ytd-the-crowdstrike-stock-rally-continues-as-billionaire-bill-gates-warnings-of-cyberattacks-every-week-by-2027",
           "sentiment": 0.32
-        },
-        {
-          "title": "Thinking of Buying CrowdStrike Stock? Here's What Bulls and Bears Should Consider.",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/11/thinking-buying-crowdstrike-stock-what-bulls-bears-should-consider/",
-          "sentiment": 0.0
         }
       ],
       "volRegime": "Cheap",
@@ -1741,8 +1747,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 5752.2,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": 5833.2,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20,
       "sector": "Technology"
     },
@@ -1857,8 +1863,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 259.0,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": 271.4,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20,
       "sector": "Technology"
     },
@@ -1961,8 +1967,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -33.5,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": -34.2,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20,
       "sector": "Technology"
     },
@@ -2077,8 +2083,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -62.4,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": -60.9,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20,
       "sector": "Technology"
     },
@@ -2156,6 +2162,12 @@
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
+          "title": "Palo Alto\u2019s CEO Sees \u201c$1 Trillion Tech Debt\u201d Paid Down in the Next Few Years. Michael Burry Is Short. Who\u2019s Right?",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/palo-altos-ceo-sees-1-trillion-tech-debt-paid-down-in-the-next-few-years-michael-burry-is-short-whos-right?ref=yahoofinance&tlnk=yf-261212-35prf2x5",
+          "sentiment": 0.0
+        },
+        {
           "title": "Palo Alto Networks Heads These 3 Top Cybersecurity Stocks To Watch",
           "publisher": "Simply Wall St.",
           "link": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-heads-3-021213319.html",
@@ -2166,12 +2178,6 @@
           "publisher": "Simply Wall St.",
           "link": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-stock-201624908.html",
           "sentiment": -0.53
-        },
-        {
-          "title": "Fortinet Rises 3% as Palo Alto CEO Says Updating Cryptography Will Be \u201cLike a Y2K Event\u201d",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/fortinet-rises-3-as-palo-alto-ceo-says-updating-cryptography-will-be-like-a-y2k-event?ref=yahoofinance&tlnk=yf-261211-rjfgrfc5",
-          "sentiment": 0.0
         }
       ],
       "volRegime": "Cheap",
@@ -2193,8 +2199,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 2241.7,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": 2274.2,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20,
       "sector": "Technology"
     },
@@ -2265,7 +2271,7 @@
             "oi": 957
           }
         ],
-        "expiryOI": 120767
+        "expiryOI": 120757
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.0,
@@ -2309,8 +2315,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 23.2,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": 26.8,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20,
       "sector": "Technology"
     },
@@ -2480,7 +2486,7 @@
             "oi": 39505
           }
         ],
-        "expiryOI": 2203320
+        "expiryOI": 2203281
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.0,
@@ -2588,9 +2594,15 @@
         "expiryOI": 66651
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.21,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": -0.03,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Opinion: Home Prices Could Fall \u201c30 to 50%\u201d in Places, per a Housing Analyst. Bad News for Home Depot",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/opinion-home-prices-could-fall-30-to-50-in-places-per-a-housing-analyst-bad-news-for-home-depot?ref=yahoofinance&tlnk=yf-261212-mx63gq69",
+          "sentiment": -0.54
+        },
         {
           "title": "Booking Holdings vs. Home Depot: Which Stock Is a Better Buy for 2027?",
           "publisher": "Motley Fool",
@@ -2602,12 +2614,6 @@
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-valuation-looks-expensive-150400394.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "How Many Shares of Lowe\u2019s or Home Depot Pay $1,000 a Month in Dividends?",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/how-many-shares-of-lowes-or-home-depot-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261210-ffhrphvv",
-          "sentiment": 0.2
         }
       ],
       "volRegime": "Rich",
@@ -2670,18 +2676,18 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 875.0,
-      "pcOI": 1.23,
+      "pcOI": 1.16,
       "pcVol": 3.95,
       "debitStrategy": false,
       "liquidity": {
-        "minOI": 669,
+        "minOI": 550,
         "worstSpreadPct": 40.0,
         "midPremium": 1.25,
         "fillPremium": 0.03,
         "weakLeg": {
           "type": "put",
-          "strike": 990.0,
-          "action": "buy"
+          "strike": 1000.0,
+          "action": "sell"
         },
         "legQuotes": [
           {
@@ -2690,7 +2696,7 @@
             "action": "sell",
             "bid": 7.1,
             "ask": 9.4,
-            "oi": 685
+            "oi": 550
           },
           {
             "type": "put",
@@ -2698,26 +2704,26 @@
             "action": "buy",
             "bid": 5.6,
             "ask": 8.4,
-            "oi": 669
+            "oi": 668
           }
         ],
-        "expiryOI": 96058
+        "expiryOI": 92612
       },
       "potIsProfitProb": false,
-      "newsSentiment": -0.35,
-      "newsSentimentLabel": "Negative",
+      "newsSentiment": 0.21,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
-          "title": "There's more than panic buying at Costco. Look at memberships.",
-          "publisher": "Yahoo Finance Video",
-          "link": "https://finance.yahoo.com/video/theres-more-than-panic-buying-at-costco-look-at-memberships-152455442.html",
-          "sentiment": -0.55
+          "title": "Costco Isn\u2019t Just Bulk Toilet Paper: 10 Weirdly Useful Things You Can Score",
+          "publisher": "The Penny Hoarder",
+          "link": "https://finance.yahoo.com/general/articles/10-strange-things-costco-membership-153205066.html",
+          "sentiment": 0.18
         },
         {
-          "title": "Fed tightening is the market's biggest concern, Costco sees panic buying, AI stocks hammered",
-          "publisher": "Yahoo Finance Video",
-          "link": "https://finance.yahoo.com/video/fed-tightening-is-the-markets-biggest-concern-costco-sees-panic-buying-ai-stocks-hammered-151218777.html",
-          "sentiment": -0.51
+          "title": "Costco Will Give \u201cthe Majority of Tariff Refunds Back to Members.\u201d Don\u2019t Count on a Profit Windfall",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/costco-will-give-the-majority-of-tariff-refunds-back-to-members-dont-count-on-a-profit-windfall?ref=yahoofinance&tlnk=yf-261212-g894xx8c",
+          "sentiment": 0.44
         },
         {
           "title": "Jim Cramer gives Costco investors blunt advice after $30 payout",
@@ -2745,7 +2751,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 239.1,
+      "peVsSectorPct": 234.4,
       "sectorMedianPE": 15.1,
       "sectorPeerCount": 4,
       "sector": "Consumer Defensive"
@@ -2849,8 +2855,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": -10.5,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": -9.2,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20,
       "sector": "Technology"
     },
@@ -2965,8 +2971,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 40.2,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": 186.2,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20,
       "sector": "Technology"
     },
@@ -3037,7 +3043,7 @@
             "oi": 916
           }
         ],
-        "expiryOI": 77277
+        "expiryOI": 77241
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.08,
@@ -3081,8 +3087,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -70.5,
-      "sectorMedianPE": 61.0,
+      "peVsSectorPct": -71.9,
+      "sectorMedianPE": 64.1,
       "sectorPeerCount": 4,
       "sector": "Industrials"
     },
@@ -3156,9 +3162,15 @@
         "expiryOI": 24711
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.18,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": -0.08,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Uber accused of inflating driver insurance costs in class-action lawsuit",
+          "publisher": "LA Times",
+          "link": "https://finance.yahoo.com/small-business/articles/uber-accused-inflating-driver-insurance-110000231.html",
+          "sentiment": -0.69
+        },
         {
           "title": "Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform",
           "publisher": "Stocktwits",
@@ -3170,12 +3182,6 @@
           "publisher": "Benzinga Private Markets",
           "link": "https://www.benzinga.com/markets/private-markets/26/12/64097427/openai-brings-in-former-uber-executive-to-help-shape-its-public-image-ahead-of-ipo?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
           "sentiment": 0.45
-        },
-        {
-          "title": "Uber (UBER) Stock May Be Trading At A Premium As Delivery Deal Expands",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/uber-uber-stock-may-trading-201623188.html",
-          "sentiment": 0.1
         }
       ],
       "volRegime": "Rich",
@@ -3197,8 +3203,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 10.5,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": 9.2,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20,
       "sector": "Technology"
     },
@@ -3238,11 +3244,11 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 390.0,
-      "pcOI": 0.8,
+      "pcOI": 0.65,
       "pcVol": 0.92,
       "debitStrategy": true,
       "liquidity": {
-        "minOI": 212,
+        "minOI": 195,
         "worstSpreadPct": 15.4,
         "midPremium": 3.9,
         "fillPremium": 4.52,
@@ -3258,7 +3264,7 @@
             "action": "buy",
             "bid": 13.5,
             "ask": 14.45,
-            "oi": 801
+            "oi": 727
           },
           {
             "type": "put",
@@ -3266,10 +3272,10 @@
             "action": "sell",
             "bid": 9.3,
             "ask": 10.85,
-            "oi": 212
+            "oi": 195
           }
         ],
-        "expiryOI": 19159
+        "expiryOI": 16584
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.12,
@@ -3313,8 +3319,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 64.1,
-      "sectorMedianPE": 61.0,
+      "peVsSectorPct": 66.2,
+      "sectorMedianPE": 64.1,
       "sectorPeerCount": 4,
       "sector": "Industrials"
     },
@@ -3325,19 +3331,19 @@
       "isETF": false,
       "spot": 350.8,
       "spotPriceStale": false,
-      "strike": "$360/380",
+      "strike": "$360/365",
       "hedge": null,
-      "exp": "Jan 15",
-      "dte": 34,
+      "exp": "Dec 24",
+      "dte": 12,
       "backExp": null,
       "backExpDate": null,
-      "pot": 43,
-      "ap": 1856.9,
+      "pot": 40,
+      "ap": 5904.5,
       "ivr": 95,
       "ivRankLimited": false,
       "dailyReturn": null,
-      "roc": 172.97,
-      "score": 7.1,
+      "roc": 194.12,
+      "score": 7.8,
       "buy": true,
       "momentum": "bull",
       "ret3m": 1.9,
@@ -3346,25 +3352,25 @@
       "earningsSoon": false,
       "daysToEarnings": 81,
       "marginOfSafety": false,
-      "delta": 0.48,
-      "iv": 51.5,
-      "premium": 7.33,
-      "breakeven": 367.32,
+      "delta": 0.42,
+      "iv": 55.2,
+      "premium": 1.7,
+      "breakeven": 361.7,
       "breakevenLow": null,
       "breakevenHigh": null,
       "breakevenMovePct": null,
-      "maxLoss": 732.5,
-      "pcOI": 0.74,
-      "pcVol": 0.5,
+      "maxLoss": 170.0,
+      "pcOI": 0.79,
+      "pcVol": 0.46,
       "debitStrategy": true,
       "liquidity": {
-        "minOI": 7835,
-        "worstSpreadPct": 5.0,
-        "midPremium": 7.33,
-        "fillPremium": 7.61,
+        "minOI": 243,
+        "worstSpreadPct": 18.5,
+        "midPremium": 1.7,
+        "fillPremium": 2.45,
         "weakLeg": {
           "type": "call",
-          "strike": 380.0,
+          "strike": 365.0,
           "action": "sell"
         },
         "legQuotes": [
@@ -3372,48 +3378,48 @@
             "type": "call",
             "strike": 360.0,
             "action": "buy",
-            "bid": 18.0,
-            "ask": 18.6,
-            "oi": 10478
+            "bid": 9.95,
+            "ask": 11.3,
+            "oi": 680
           },
           {
             "type": "call",
-            "strike": 380.0,
+            "strike": 365.0,
             "action": "sell",
-            "bid": 10.7,
-            "ask": 11.25,
-            "oi": 7835
+            "bid": 8.1,
+            "ask": 9.75,
+            "oi": 243
           }
         ],
-        "expiryOI": 486999
+        "expiryOI": 27558
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.62,
+      "newsSentiment": 0.54,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "\u201cLook Who\u2019s Laughing Now,\u201d Says Broadcom\u2019s Chip Chief. Custom Chips Now Give Broadcom Pricing Power",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/look-whos-laughing-now-says-broadcoms-chip-chief-custom-chips-now-give-broadcom-pricing-power?ref=yahoofinance&tlnk=yf-261212-23qvcmhj",
+          "sentiment": 0.49
+        },
+        {
+          "title": "\u201cProprietary Equals Lock-In, Which Equals Super Expensive,\u201d Says Broadcom. Warning for Nvidia\u2019s NVLink",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/proprietary-equals-lock-in-which-equals-super-expensive-says-broadcom-warning-for-nvidias-nvlink?ref=yahoofinance&tlnk=yf-261212-g4wqrjw5",
+          "sentiment": 0.27
+        },
         {
           "title": "Broadcom (AVGO) Shares Soar. Investors Cheer Over 3 Reasons",
           "publisher": "Insider Monkey",
           "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-shares-soar-investors-023705008.html",
           "sentiment": 0.87
-        },
-        {
-          "title": "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/",
-          "sentiment": 0.72
-        },
-        {
-          "title": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/",
-          "sentiment": 0.27
         }
       ],
       "volRegime": "Cheap",
-      "ivRvRatio": 0.66,
+      "ivRvRatio": 0.71,
       "realizedVol": 78.2,
-      "expDate": "2027-01-15",
+      "expDate": "2026-12-24",
       "legs": [
         {
           "type": "call",
@@ -3423,14 +3429,14 @@
         },
         {
           "type": "call",
-          "strike": 380.0,
+          "strike": 365.0,
           "action": "sell",
           "qty": 1
         }
       ],
-      "valuationLabel": "Rich",
-      "peVsSectorPct": 35.1,
-      "sectorMedianPE": 33.0,
+      "valuationLabel": "Fair",
+      "peVsSectorPct": 16.0,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20,
       "sector": "Technology"
     },
@@ -3470,11 +3476,11 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 832.5,
-      "pcOI": 0.96,
+      "pcOI": 0.95,
       "pcVol": 1.29,
       "debitStrategy": false,
       "liquidity": {
-        "minOI": 1154,
+        "minOI": 1151,
         "worstSpreadPct": 52.5,
         "midPremium": 1.67,
         "fillPremium": 1.11,
@@ -3490,7 +3496,7 @@
             "action": "sell",
             "bid": 4.4,
             "ask": 5.05,
-            "oi": 2318
+            "oi": 2317
           },
           {
             "type": "put",
@@ -3498,10 +3504,10 @@
             "action": "buy",
             "bid": 2.25,
             "ask": 3.85,
-            "oi": 1154
+            "oi": 1151
           }
         ],
-        "expiryOI": 114967
+        "expiryOI": 114800
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.34,
@@ -3545,8 +3551,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 54.2,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": 56.3,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20,
       "sector": "Technology"
     },
@@ -3586,17 +3592,17 @@
       "breakevenHigh": 153.12,
       "breakevenMovePct": null,
       "maxLoss": 687.5,
-      "pcOI": 1.48,
+      "pcOI": 1.49,
       "pcVol": 1.75,
       "debitStrategy": false,
       "liquidity": {
-        "minOI": 4723,
+        "minOI": 4334,
         "worstSpreadPct": 9.0,
         "midPremium": 3.12,
         "fillPremium": 2.94,
         "weakLeg": {
-          "type": "call",
-          "strike": 150.0,
+          "type": "put",
+          "strike": 105.0,
           "action": "sell"
         },
         "legQuotes": [
@@ -3606,7 +3612,7 @@
             "action": "sell",
             "bid": 4.3,
             "ask": 4.6,
-            "oi": 5168
+            "oi": 4334
           },
           {
             "type": "put",
@@ -3614,7 +3620,7 @@
             "action": "buy",
             "bid": 2.35,
             "ask": 2.5,
-            "oi": 9155
+            "oi": 9540
           },
           {
             "type": "call",
@@ -3622,7 +3628,7 @@
             "action": "sell",
             "bid": 2.7,
             "ask": 2.85,
-            "oi": 4723
+            "oi": 5137
           },
           {
             "type": "call",
@@ -3630,13 +3636,13 @@
             "action": "buy",
             "bid": 1.6,
             "ask": 1.75,
-            "oi": 6762
+            "oi": 6736
           }
         ],
-        "expiryOI": 494913
+        "expiryOI": 482429
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.35,
+      "newsSentiment": 0.38,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
@@ -3646,16 +3652,16 @@
           "sentiment": 0.53
         },
         {
-          "title": "Anthropic co-founder will donate shares to Trump Accounts",
-          "publisher": "Yahoo Finance",
-          "link": "https://finance.yahoo.com/markets/article/anthropic-co-founder-will-donate-shares-to-trump-accounts-161808515.html",
-          "sentiment": 0.3
+          "title": "Opinion: OpenAI, Anthropic and Google Have \u201ca Data Network Effect,\u201d per Nilay Patel. Alphabet\u2019s Lead Gets Harder to Catch",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/opinion-openai-anthropic-and-google-have-a-data-network-effect-per-nilay-patel-alphabets-lead-gets-harder-to-catch?ref=yahoofinance&tlnk=yf-261212-rccvxwg6",
+          "sentiment": 0.0
         },
         {
-          "title": "Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/12/prediction-anthropic-stock-will-be-worth-this-much-by-the-end-of-2027/",
-          "sentiment": 0.23
+          "title": "Anthropic\u2019s First Major Investor Reportedly Warns AI Labs Are Putting Profits Over Safety \u2014 \u2018We Just Need To Stop\u2019",
+          "publisher": "Stocktwits",
+          "link": "https://stocktwits.com/news-articles/markets/equity/anthropic-first-major-investor-warns-ai-labs-profit-over-safety-jaan-tallinn/cN5qXL7R9zW",
+          "sentiment": 0.62
         }
       ],
       "volRegime": "Unknown",
@@ -3775,26 +3781,26 @@
         "expiryOI": 895616
       },
       "potIsProfitProb": false,
-      "newsSentiment": -0.26,
+      "newsSentiment": -0.52,
       "newsSentimentLabel": "Negative",
       "newsHeadlines": [
+        {
+          "title": "After SpaceX-Tesla Merger Talks Fail, Musk\u2019s Biggest Fans Are Feeling Betrayed",
+          "publisher": "The Wall Street Journal",
+          "link": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a?siteid=yhoof2&yptr=yahoo",
+          "sentiment": -0.79
+        },
+        {
+          "title": "AST SpaceMobile Is Down 67% in 2026. Is It Time to Sell, or Load Up?",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/ast-spacemobile-is-down-67-in-2026-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261212-mwrf39w5",
+          "sentiment": 0.0
+        },
         {
           "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/11/elon-musk-broke-his-silence-on-the-failed-tesla-spacex-merger-with-a-9-word-joke-shareholders-of-both-stocks-shouldn-t-laugh-it-off/",
           "sentiment": -0.78
-        },
-        {
-          "title": "How Could SpaceX (SPCX) Change Air Travel With Real Time Launch Data?",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/technology/articles/could-spacex-spcx-change-air-031716052.html",
-          "sentiment": 0.0
-        },
-        {
-          "title": "SpaceX has AT&T, Verizon and T-Mobile on their toes again",
-          "publisher": "TheStreet",
-          "link": "https://www.thestreet.com/retail/spacex-has-att-verizon-t-mobile-on-their-toes",
-          "sentiment": 0.0
         }
       ],
       "volRegime": "Fair",
@@ -3828,8 +3834,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 889.7,
-      "sectorMedianPE": 61.0,
+      "peVsSectorPct": 840.3,
+      "sectorMedianPE": 64.1,
       "sectorPeerCount": 4,
       "sector": "Industrials"
     },
@@ -3903,26 +3909,26 @@
         "expiryOI": 12597
       },
       "potIsProfitProb": true,
-      "newsSentiment": -0.08,
+      "newsSentiment": 0.12,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "After SpaceX-Tesla Merger Talks Fail, Musk\u2019s Biggest Fans Are Feeling Betrayed",
+          "publisher": "The Wall Street Journal",
+          "link": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a?siteid=yhoof2&yptr=yahoo",
+          "sentiment": -0.79
+        },
+        {
+          "title": "Tesla Has \u201cRelatively Flat Revenues, Declining Free Cash Flow,\u201d per a Top VC. Optimus and Cybercab Have to Fix That",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/tesla-has-relatively-flat-revenues-declining-free-cash-flow-per-a-top-vc-optimus-and-cybercab-have-to-fix-that?ref=yahoofinance&tlnk=yf-261212-478f8pg2",
+          "sentiment": 0.62
+        },
         {
           "title": "Ross Gerber Praises Rivian\u2019s Anthropic Claude Integration, Takes a Swipe at Tesla: \u2018Love the Direction\u2019",
           "publisher": "Benzinga",
           "link": "https://finance.yahoo.com/technology/ai/articles/ross-gerber-praises-rivian-anthropic-043005349.html",
           "sentiment": 0.53
-        },
-        {
-          "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/11/elon-musk-broke-his-silence-on-the-failed-tesla-spacex-merger-with-a-9-word-joke-shareholders-of-both-stocks-shouldn-t-laugh-it-off/",
-          "sentiment": -0.78
-        },
-        {
-          "title": "Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform",
-          "publisher": "Stocktwits",
-          "link": "https://stocktwits.com/news-articles/markets/equity/zero-to-sixty-tesla-and-space-x-call-off-merger-rivian-unveils-uber-robotaxi-with-lost-item-cameras-and-lucid-details-sub-50-000-platform/cN5pybFR9zT",
-          "sentiment": 0.0
         }
       ],
       "volRegime": "Cheap",
@@ -4019,9 +4025,15 @@
         "expiryOI": 1651103
       },
       "potIsProfitProb": true,
-      "newsSentiment": -0.11,
+      "newsSentiment": 0.01,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Intel Stock Has Moved 7% or More in a Day 40 Times in 2026. Here's How Big a Position I Think Makes Sense.",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/12/intel-stock-has-moved-7-or-more-in-a-day-40-times-in-2026-here-s-how-big-a-position-i-think-makes-sense/",
+          "sentiment": 0.0
+        },
         {
           "title": "Intel (INTC) Stock Gets Fair Value Trim As Analysts Split On AI And PC Risks",
           "publisher": "Simply Wall St.",
@@ -4033,12 +4045,6 @@
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/11/jim-cramer-calls-intel-his-biggest-investing-mistake-of-2026/",
           "sentiment": -0.34
-        },
-        {
-          "title": "Intel Lost 16% in a Week. Citi Just Cut Its Target, but Still Sees 69% Upside",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/intel-lost-16-in-a-week-citi-just-cut-its-target-but-still-sees-69-upside?ref=yahoofinance&tlnk=yf-261211-fwq26p5v",
-          "sentiment": -0.37
         }
       ],
       "volRegime": "Cheap",
@@ -4171,8 +4177,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 80.1,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": 78.8,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16,
       "sector": "Financial Services"
     },
@@ -4213,7 +4219,7 @@
       "breakevenMovePct": null,
       "maxLoss": 617.5,
       "pcOI": 0.7,
-      "pcVol": 2.03,
+      "pcVol": 2.68,
       "debitStrategy": true,
       "liquidity": {
         "minOI": 283,
@@ -4243,7 +4249,7 @@
             "oi": 283
           }
         ],
-        "expiryOI": 7320
+        "expiryOI": 7312
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.44,
@@ -4287,8 +4293,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 85.3,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": 83.9,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16,
       "sector": "Financial Services"
     },
@@ -4547,8 +4553,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -1.2,
-      "sectorMedianPE": 8.1,
+      "peVsSectorPct": -2.4,
+      "sectorMedianPE": 8.2,
       "sectorPeerCount": 5,
       "sector": "Energy"
     },
@@ -4588,11 +4594,11 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 922.5,
-      "pcOI": 0.39,
+      "pcOI": 0.4,
       "pcVol": 0.16,
       "debitStrategy": false,
       "liquidity": {
-        "minOI": 2122,
+        "minOI": 2137,
         "worstSpreadPct": null,
         "midPremium": null,
         "fillPremium": null,
@@ -4608,7 +4614,7 @@
             "action": "sell",
             "bid": 0.15,
             "ask": 2.2,
-            "oi": 3339
+            "oi": 3382
           },
           {
             "type": "put",
@@ -4616,10 +4622,10 @@
             "action": "buy",
             "bid": 0.0,
             "ask": 3.6,
-            "oi": 2122
+            "oi": 2137
           }
         ],
-        "expiryOI": 80974
+        "expiryOI": 81017
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.32,
@@ -4849,20 +4855,26 @@
         "expiryOI": 8352
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.67,
+      "newsSentiment": 0.39,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
-          "title": "Can a New Abrams Tank Contract Strengthen General Dynamics' Growth?",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/abrams-tank-contract-strengthen-general-131100253.html",
-          "sentiment": 0.72
+          "title": "L3Harris, General Dynamics, Lockheed Martin Land Over $15B In Pentagon Deals, But Shares Remain Flat \u2013 A Look At This Week\u2019s Defense Contracts",
+          "publisher": "Stocktwits",
+          "link": "https://stocktwits.com/news-articles/markets/equity/l3-harris-general-dynamics-lockheed-martin-land-over-15-b-in-pentagon-deals-but-shares-remain-flat-a-look-at-this-week-s-defense-contracts/cN5qL6oR9z0",
+          "sentiment": 0.62
         },
         {
-          "title": "General Dynamics Corporation (GD)\u2019s Financial Performance Reflects Reasons Behind Hedge Funds\u2019 Interest",
-          "publisher": "Insider Monkey",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/general-dynamics-corporation-gd-financial-181928368.html",
-          "sentiment": 0.62
+          "title": "How Investors May Respond To General Dynamics Stock $5.354 Billion Abrams Contract",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-general-dynamics-081238253.html",
+          "sentiment": 0.27
+        },
+        {
+          "title": "What Does General Dynamics (GD) $5.35 Billion Abrams Contract Mean For Investors?",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/does-general-dynamics-gd-5-071215056.html",
+          "sentiment": 0.27
         }
       ],
       "volRegime": "Rich",
@@ -4884,8 +4896,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -64.1,
-      "sectorMedianPE": 61.0,
+      "peVsSectorPct": -66.2,
+      "sectorMedianPE": 64.1,
       "sectorPeerCount": 4,
       "sector": "Industrials"
     },
@@ -4925,7 +4937,7 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 1882.5,
-      "pcOI": 1.92,
+      "pcOI": 1.94,
       "pcVol": 1.25,
       "debitStrategy": false,
       "liquidity": {
@@ -4956,7 +4968,7 @@
             "oi": 902
           }
         ],
-        "expiryOI": 23953
+        "expiryOI": 23886
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.0,
@@ -4988,8 +5000,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -25.3,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": -26.2,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20,
       "sector": "Technology"
     },
@@ -5085,8 +5097,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -54.3,
-      "sectorMedianPE": 8.1,
+      "peVsSectorPct": -54.9,
+      "sectorMedianPE": 8.2,
       "sectorPeerCount": 5,
       "sector": "Energy"
     },
@@ -5130,7 +5142,7 @@
       "pcVol": 1.31,
       "debitStrategy": false,
       "liquidity": {
-        "minOI": 1981,
+        "minOI": 1945,
         "worstSpreadPct": 57.1,
         "midPremium": 0.21,
         "fillPremium": 0.16,
@@ -5146,7 +5158,7 @@
             "action": "sell",
             "bid": 0.29,
             "ask": 0.42,
-            "oi": 2288
+            "oi": 2270
           },
           {
             "type": "call",
@@ -5154,10 +5166,10 @@
             "action": "buy",
             "bid": 0.1,
             "ask": 0.18,
-            "oi": 1981
+            "oi": 1945
           }
         ],
-        "expiryOI": 113025
+        "expiryOI": 112525
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.37,
@@ -5195,8 +5207,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 138.3,
-      "sectorMedianPE": 8.1,
+      "peVsSectorPct": 148.8,
+      "sectorMedianPE": 8.2,
       "sectorPeerCount": 5,
       "sector": "Energy"
     },
@@ -5443,8 +5455,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 39.0,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": 34.3,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16,
       "sector": "Financial Services"
     },
@@ -5488,7 +5500,7 @@
       "pcVol": 0.08,
       "debitStrategy": false,
       "liquidity": {
-        "minOI": 1253,
+        "minOI": 1254,
         "worstSpreadPct": null,
         "midPremium": null,
         "fillPremium": null,
@@ -5504,7 +5516,7 @@
             "action": "sell",
             "bid": 0.75,
             "ask": 0.95,
-            "oi": 1825
+            "oi": 1795
           },
           {
             "type": "put",
@@ -5512,7 +5524,7 @@
             "action": "buy",
             "bid": 0.0,
             "ask": 0.2,
-            "oi": 1253
+            "oi": 1254
           },
           {
             "type": "call",
@@ -5520,7 +5532,7 @@
             "action": "sell",
             "bid": 0.05,
             "ask": 0.2,
-            "oi": 3587
+            "oi": 3603
           },
           {
             "type": "call",
@@ -5531,7 +5543,7 @@
             "oi": 4385
           }
         ],
-        "expiryOI": 34156
+        "expiryOI": 34129
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.22,
@@ -5697,8 +5709,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 54.4,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": 56.9,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16,
       "sector": "Financial Services"
     },
@@ -5738,7 +5750,7 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 232.5,
-      "pcOI": 0.94,
+      "pcOI": 0.9,
       "pcVol": 0.67,
       "debitStrategy": true,
       "liquidity": {
@@ -5766,32 +5778,32 @@
             "action": "sell",
             "bid": 2.15,
             "ask": 3.6,
-            "oi": 492
+            "oi": 486
           }
         ],
-        "expiryOI": 10496
+        "expiryOI": 10709
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.41,
+      "newsSentiment": 0.26,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "BHP Group (ASX:BHP) Updates Pilbara Heritage Protections In Native Title Deal",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bhp-group-asx-bhp-updates-090910378.html",
+          "sentiment": 0.0
+        },
+        {
+          "title": "BHP Group (ASX:BHP) Could Be 17% Above Fair Value Following Vicu\u00f1a Approval",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bhp-group-asx-bhp-could-080957828.html",
+          "sentiment": 0.78
+        },
         {
           "title": "BHP selects Jacobs for Minerals Australia engineering work",
           "publisher": "Mining Technology",
           "link": "https://www.mining-technology.com/news/bhp-jacobs-minerals-australia-engineering-work/",
           "sentiment": 0.0
-        },
-        {
-          "title": "BHP awards engineering contract to Worley for Australian assets",
-          "publisher": "Mining Technology",
-          "link": "https://www.mining-technology.com/news/bhp-engineering-contract-worley-australian-assets/",
-          "sentiment": 0.57
-        },
-        {
-          "title": "BHP (ASX:BHP) Shares Look Fully Valued As Copper Spending Rises",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/bhp-asx-bhp-shares-look-171023246.html",
-          "sentiment": 0.66
         }
       ],
       "volRegime": "Fair",
@@ -5814,7 +5826,7 @@
       ],
       "valuationLabel": "Fair",
       "peVsSectorPct": 0.0,
-      "sectorMedianPE": 19.1,
+      "sectorMedianPE": 18.4,
       "sectorPeerCount": 3,
       "sector": "Basic Materials"
     },
@@ -5854,7 +5866,7 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 455.5,
-      "pcOI": 0.76,
+      "pcOI": 0.77,
       "pcVol": 1.05,
       "debitStrategy": false,
       "liquidity": {
@@ -5885,7 +5897,7 @@
             "oi": 850
           }
         ],
-        "expiryOI": 19726
+        "expiryOI": 19642
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.31,
@@ -6017,7 +6029,7 @@
             "oi": 2155
           }
         ],
-        "expiryOI": 30023
+        "expiryOI": 30015
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.19,
@@ -6067,8 +6079,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 179.0,
-      "sectorMedianPE": 8.1,
+      "peVsSectorPct": 175.6,
+      "sectorMedianPE": 8.2,
       "sectorPeerCount": 5,
       "sector": "Energy"
     },
@@ -6183,8 +6195,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 16.9,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": 16.1,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16,
       "sector": "Financial Services"
     },
@@ -6371,7 +6383,7 @@
             "oi": 925
           }
         ],
-        "expiryOI": 24228
+        "expiryOI": 24227
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.08,
@@ -6531,8 +6543,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -44.0,
-      "sectorMedianPE": 19.1,
+      "peVsSectorPct": -41.8,
+      "sectorMedianPE": 18.4,
       "sectorPeerCount": 3,
       "sector": "Basic Materials"
     },
@@ -6555,7 +6567,7 @@
       "ivRankLimited": false,
       "dailyReturn": 2.03,
       "roc": 6.9,
-      "score": 6.6,
+      "score": 7.2,
       "buy": false,
       "momentum": "bear",
       "ret3m": -22.9,
@@ -6646,9 +6658,9 @@
           "qty": 1
         }
       ],
-      "valuationLabel": "Cheap",
-      "peVsSectorPct": 0.0,
-      "sectorMedianPE": 19.1,
+      "valuationLabel": "Fair",
+      "peVsSectorPct": 3.8,
+      "sectorMedianPE": 18.4,
       "sectorPeerCount": 3,
       "sector": "Basic Materials"
     },
@@ -6688,7 +6700,7 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 934.0,
-      "pcOI": 1.5,
+      "pcOI": 1.51,
       "pcVol": 2.84,
       "debitStrategy": false,
       "liquidity": {
@@ -6719,7 +6731,7 @@
             "oi": 2388
           }
         ],
-        "expiryOI": 33099
+        "expiryOI": 32747
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.39,
@@ -6763,8 +6775,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 11.8,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": 10.9,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16,
       "sector": "Financial Services"
     },
@@ -6804,11 +6816,11 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 455.0,
-      "pcOI": 0.6,
+      "pcOI": 0.59,
       "pcVol": 0.2,
       "debitStrategy": false,
       "liquidity": {
-        "minOI": 712,
+        "minOI": 736,
         "worstSpreadPct": 147.8,
         "midPremium": 0.45,
         "fillPremium": 0.2,
@@ -6824,7 +6836,7 @@
             "action": "sell",
             "bid": 0.15,
             "ask": 1.0,
-            "oi": 712
+            "oi": 736
           },
           {
             "type": "call",
@@ -6832,10 +6844,10 @@
             "action": "buy",
             "bid": 0.05,
             "ask": 0.2,
-            "oi": 1322
+            "oi": 1289
           }
         ],
-        "expiryOI": 29757
+        "expiryOI": 29600
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.26,
@@ -6989,8 +7001,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -24.3,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": -24.8,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16,
       "sector": "Financial Services"
     },
@@ -7106,7 +7118,7 @@
       ],
       "valuationLabel": "Cheap",
       "peVsSectorPct": 0.0,
-      "sectorMedianPE": 8.1,
+      "sectorMedianPE": 8.2,
       "sectorPeerCount": 5,
       "sector": "Energy"
     },
@@ -7146,11 +7158,11 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 922.5,
-      "pcOI": 1.31,
-      "pcVol": 0.68,
+      "pcOI": 1.35,
+      "pcVol": 0.69,
       "debitStrategy": false,
       "liquidity": {
-        "minOI": 107,
+        "minOI": 110,
         "worstSpreadPct": 100.0,
         "midPremium": 0.77,
         "fillPremium": 0.54,
@@ -7166,7 +7178,7 @@
             "action": "sell",
             "bid": 0.75,
             "ask": 1.4,
-            "oi": 184
+            "oi": 191
           },
           {
             "type": "call",
@@ -7174,10 +7186,10 @@
             "action": "buy",
             "bid": 0.15,
             "ask": 0.45,
-            "oi": 107
+            "oi": 110
           }
         ],
-        "expiryOI": 8399
+        "expiryOI": 8434
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.06,
@@ -7221,8 +7233,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 25.7,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": 19.7,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16,
       "sector": "Financial Services"
     },
@@ -7325,8 +7337,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -23.5,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": -24.1,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16,
       "sector": "Financial Services"
     },
@@ -7400,9 +7412,15 @@
         "expiryOI": 55475
       },
       "potIsProfitProb": false,
-      "newsSentiment": -0.14,
+      "newsSentiment": -0.02,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "UBS Just Cut Its NuScale Target From $6 to $2.80",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/ubs-just-cut-its-nuscale-target-from-6-to-2-80?ref=yahoofinance&tlnk=yf-261212-84g5c47w",
+          "sentiment": -0.42
+        },
         {
           "title": "UBS Group (SWX:UBSG) Revamps Asia Pacific Asset Management Leadership",
           "publisher": "Simply Wall St.",
@@ -7414,12 +7432,6 @@
           "publisher": "MT Newswires",
           "link": "https://finance.yahoo.com/markets/stocks/articles/blackstone-apos-2027-fee-growth-180646933.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "Birkenstock's weaker US demand and reliance on one style prompt UBS downgrade",
-          "publisher": "Proactive",
-          "link": "https://www.proactiveinvestors.com/companies/news/1103432/birkenstock-s-weaker-us-demand-and-reliance-on-one-style-prompt-ubs-downgrade-1103432.html",
-          "sentiment": -0.78
         }
       ],
       "volRegime": "Fair",
@@ -7441,8 +7453,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 4.4,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": 3.6,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16,
       "sector": "Financial Services"
     },
@@ -7513,7 +7525,7 @@
             "oi": 320
           }
         ],
-        "expiryOI": 5207
+        "expiryOI": 5200
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.25,
@@ -7586,10 +7598,16 @@
       "pegRatio": 4.0,
       "dividendYield": 0.32,
       "marketCap": 4921323159552,
-      "score": 5.2,
-      "newsSentiment": 0.37,
-      "newsSentimentLabel": "Positive",
+      "score": 4.6,
+      "newsSentiment": 0.01,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027?",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/12/apple-is-up-29-this-year-is-it-a-buy-heading-into-2027/",
+          "sentiment": 0.0
+        },
         {
           "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
           "publisher": "Stocktwits",
@@ -7597,15 +7615,15 @@
           "sentiment": 0.74
         },
         {
-          "title": "Apple\u2019s Siri settlement isn\u2019t the only payout closing soon\u2014here are 6 more big ones you might qualify for",
-          "publisher": "Fortune",
-          "link": "https://finance.yahoo.com/small-business/articles/apple-siri-settlement-isn-t-185411263.html",
-          "sentiment": 0.0
+          "title": "Bad News: Memory Prices Are \u201cUp About 350% in a Year,\u201d per CNBC. Apple\u2019s CFO Pins Most of Its Margin Pressure on It",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/bad-news-memory-prices-are-up-about-350-in-a-year-per-cnbc-apples-cfo-pins-most-of-its-margin-pressure-on-it?ref=yahoofinance&tlnk=yf-261212-r3cmxr5q",
+          "sentiment": -0.69
         }
       ],
-      "valuationLabel": "Fair",
-      "peVsSectorPct": 14.4,
-      "sectorMedianPE": 33.0,
+      "valuationLabel": "Rich",
+      "peVsSectorPct": 16.0,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20
     },
     {
@@ -7648,8 +7666,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -30.2,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": -29.2,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20
     },
     {
@@ -7675,31 +7693,31 @@
       "dividendYield": 0.78,
       "marketCap": 3060719943680,
       "score": 2.8,
-      "newsSentiment": -0.17,
-      "newsSentimentLabel": "Negative",
+      "newsSentiment": 0.03,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
-          "title": "AI leaders are failing, and the build-out is slow, Nvidia's role in the AI game",
-          "publisher": "Yahoo Finance Video",
-          "link": "https://finance.yahoo.com/video/ai-leaders-are-failing-and-the-build-out-is-slow-nvidias-role-in-the-ai-game-184630606.html",
-          "sentiment": -0.51
+          "title": "My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn\u2019t Micron or Nvidia)",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/12/my-top-artificial-intelligence-ai-stock-to-buy-in-december-is-this-incredibly-cheap-infrastructure-provider-hint-it-isn-t-micron-or-nvidia/",
+          "sentiment": 0.6
         },
         {
-          "title": "Who has more influence: The 'Bank of Nvidia' or the Fed?",
-          "publisher": "Yahoo Finance Video",
-          "link": "https://finance.yahoo.com/video/who-has-more-influence-the-bank-of-nvidia-or-the-fed-181827150.html",
-          "sentiment": 0.0
+          "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2031",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/12/prediction-nvidia-stock-will-be-worth-this-much-by-the-end-of-2031/",
+          "sentiment": 0.23
         },
         {
-          "title": "Nvidia stock tests a 13-year floor at a valuation not seen since 2008",
-          "publisher": "Yahoo Finance",
-          "link": "https://finance.yahoo.com/markets/article/nvidia-stock-tests-a-13-year-floor-at-a-valuation-not-seen-since-2008-151522826.html",
-          "sentiment": 0.0
+          "title": "Harsh: \u201cBringing Jensen Back Was a Bad Idea,\u201d per Gil Luria. Nvidia\u2019s Board Owns That Call",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/harsh-bringing-jensen-back-was-a-bad-idea-per-gil-luria-nvidias-board-owns-that-call?ref=yahoofinance&tlnk=yf-261212-999vjxg6",
+          "sentiment": -0.75
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -58.4,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": -57.8,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20
     },
     {
@@ -7718,22 +7736,16 @@
       "chg6m": 21.4,
       "chg1y": 7.1,
       "volRatio": 1.34,
-      "peRatio": 23.1,
+      "peRatio": 23.5,
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
       "pegRatio": 1.41,
       "dividendYield": 0.31,
       "marketCap": 1757006921728,
-      "score": 7.5,
-      "newsSentiment": 0.43,
+      "score": 6.9,
+      "newsSentiment": 0.28,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
-        {
-          "title": "3 reasons Meta Muse is uniquely advantaged to win the AI agent race",
-          "publisher": "Yahoo Finance Video",
-          "link": "https://finance.yahoo.com/video/3-reasons-meta-muse-is-uniquely-advantaged-to-win-the-ai-agent-race-155948623.html",
-          "sentiment": 0.74
-        },
         {
           "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
           "publisher": "Investor's Business Daily",
@@ -7747,8 +7759,8 @@
           "sentiment": 0.03
         }
       ],
-      "valuationLabel": "Fair",
-      "peVsSectorPct": 29.1,
+      "valuationLabel": "Rich",
+      "peVsSectorPct": 31.3,
       "sectorMedianPE": 17.9,
       "sectorPeerCount": 3
     },
@@ -7775,9 +7787,21 @@
       "dividendYield": 0.33,
       "marketCap": 3255450992640,
       "score": 2.8,
-      "newsSentiment": 0.0,
+      "newsSentiment": 0.06,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Opinion: OpenAI, Anthropic and Google Have \u201ca Data Network Effect,\u201d per Nilay Patel. Alphabet\u2019s Lead Gets Harder to Catch",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/opinion-openai-anthropic-and-google-have-a-data-network-effect-per-nilay-patel-alphabets-lead-gets-harder-to-catch?ref=yahoofinance&tlnk=yf-261212-rccvxwg6",
+          "sentiment": 0.0
+        },
+        {
+          "title": "Alphabet Will \u201cDo Well if AI Decelerates\u201d Too, per Gil Luria. Its Negative Free Cash Flow Explains Why",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/alphabet-will-do-well-if-ai-decelerates-too-per-gil-luria-its-negative-free-cash-flow-explains-why?ref=yahoofinance&tlnk=yf-261212-h66j28jf",
+          "sentiment": 0.18
+        },
         {
           "title": "Opinion: 21x Earnings Would Put Alphabet Stock Back at $399. Its 5-Year Average Is 22x",
           "publisher": "TIKR",
@@ -7836,8 +7860,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": -6.6,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": -7.3,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16
     },
     {
@@ -7856,7 +7880,7 @@
       "chg6m": -46.8,
       "chg1y": -48.2,
       "volRatio": 0.79,
-      "peRatio": 15.3,
+      "peRatio": 15.2,
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "pegRatio": 2.42,
@@ -7886,8 +7910,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -53.6,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": -53.2,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20
     },
     {
@@ -7913,9 +7937,15 @@
       "dividendYield": 0.0,
       "marketCap": 2729127968768,
       "score": 5.9,
-      "newsSentiment": 0.25,
+      "newsSentiment": 0.31,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Amazon-backed X-energy is eager to build its first next-gen nuclear plant\u2014and it would go next to a Texas petrochemical complex",
+          "publisher": "Fortune",
+          "link": "https://finance.yahoo.com/energy/articles/amazon-backed-x-energy-eager-080700712.html",
+          "sentiment": 0.36
+        },
         {
           "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
           "publisher": "Stocktwits",
@@ -7927,12 +7957,6 @@
           "publisher": "TheStreet",
           "link": "https://www.thestreet.com/investing/amazons-5-dollar-delivery-warning",
           "sentiment": -0.15
-        },
-        {
-          "title": "Should Same Day Grocery Expansion Require Action From Amazon (AMZN) Investors?",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/same-day-grocery-expansion-require-231031023.html",
-          "sentiment": 0.18
         }
       ],
       "valuationLabel": "Cheap",
@@ -8037,9 +8061,15 @@
       "dividendYield": 0.0,
       "marketCap": 254140514304,
       "score": 3.4,
-      "newsSentiment": 0.32,
+      "newsSentiment": 0.56,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Why Netflix Could Be a Big Winner in 2027",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/12/why-netflix-could-be-a-big-winner-in-2027/",
+          "sentiment": 0.59
+        },
         {
           "title": "Netflix Reportedly Wins U.S. Rights To Men's 2030, 2034 World Cup",
           "publisher": "MediaPost",
@@ -8051,12 +8081,6 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-netflix-rises-after-winning-world-cup-streaming-rights/",
           "sentiment": 0.53
-        },
-        {
-          "title": "Netflix Stock Downgraded As Viewer Engagement Wanes",
-          "publisher": "Investor's Business Daily",
-          "link": "https://www.investors.com/news/technology/netflix-stock-downgraded-viewer-engagement-wanes/?src=A00220&yptr=yahoo",
-          "sentiment": -0.13
         }
       ],
       "valuationLabel": "Cheap",
@@ -8110,8 +8134,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 65.1,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": 67.4,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20
     },
     {
@@ -8160,8 +8184,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -65.4,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": -64.9,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20
     },
     {
@@ -8180,16 +8204,22 @@
       "chg6m": -0.6,
       "chg1y": -36.7,
       "volRatio": 1.25,
-      "peRatio": 14.7,
+      "peRatio": 14.4,
       "sector": "Technology",
       "industry": "Software - Application",
       "pegRatio": 0.37,
       "dividendYield": 1.07,
       "marketCap": 130981806080,
       "score": 3.8,
-      "newsSentiment": -0.03,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.21,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "\u201cCoupled to the Megatrend,\u201d Software Grows 40%; Decoupled, 10%, per a Top VC. Snowflake Is In, Salesforce Isn\u2019t",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/coupled-to-the-megatrend-software-grows-40-decoupled-10-per-a-top-vc-snowflake-is-in-salesforce-isnt?ref=yahoofinance&tlnk=yf-261212-hq5pw5mm",
+          "sentiment": 0.2
+        },
         {
           "title": "Salesforce Is Now the Cheapest Stock in Its Peer Group After a 21% Sell-Off",
           "publisher": "Barchart",
@@ -8201,17 +8231,11 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/coverage/better-buy/2026/12/11/arista-networks-vs-salesforce-which-tech-stock-is-a-better-buy-for-2027/",
           "sentiment": 0.44
-        },
-        {
-          "title": "Adobe Is \u201cthe Poster Child of AI Disruption\u201d as Software Sinks, per CNBC\u2019s Oliver Renick. Salesforce Wears the Same Label",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/adobe-is-the-poster-child-of-ai-disruption-as-software-sinks-per-cnbcs-oliver-renick-salesforce-wears-the-same-label?ref=yahoofinance&tlnk=yf-261211-hqq77xgh",
-          "sentiment": -0.54
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -55.4,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": -55.7,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20
     },
     {
@@ -8237,7 +8261,7 @@
       "dividendYield": 0.0,
       "marketCap": 238480031744,
       "score": 7.9,
-      "newsSentiment": 0.3,
+      "newsSentiment": 0.45,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
@@ -8251,17 +8275,11 @@
           "publisher": "Barchart",
           "link": "https://www.barchart.com/story/news/9249192/up-100-ytd-the-crowdstrike-stock-rally-continues-as-billionaire-bill-gates-warnings-of-cyberattacks-every-week-by-2027",
           "sentiment": 0.32
-        },
-        {
-          "title": "Thinking of Buying CrowdStrike Stock? Here's What Bulls and Bears Should Consider.",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/11/thinking-buying-crowdstrike-stock-what-bulls-bears-should-consider/",
-          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 5752.2,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": 5833.2,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20
     },
     {
@@ -8280,7 +8298,7 @@
       "chg6m": 40.5,
       "chg1y": -2.0,
       "volRatio": 0.8,
-      "peRatio": 118.3,
+      "peRatio": 120.7,
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "pegRatio": 1.25,
@@ -8310,8 +8328,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 259.0,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": 271.4,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20
     },
     {
@@ -8330,7 +8348,7 @@
       "chg6m": -21.5,
       "chg1y": null,
       "volRatio": 0.75,
-      "peRatio": 21.9,
+      "peRatio": 21.4,
       "sector": "Technology",
       "industry": "Semiconductors",
       "pegRatio": 0.63,
@@ -8348,8 +8366,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -33.5,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": -34.2,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20
     },
     {
@@ -8368,7 +8386,7 @@
       "chg6m": -23.7,
       "chg1y": 133.9,
       "volRatio": 1.47,
-      "peRatio": 12.4,
+      "peRatio": 12.7,
       "sector": "Technology",
       "industry": "Computer Hardware",
       "pegRatio": 0.54,
@@ -8398,8 +8416,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -62.4,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": -60.9,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20
     },
     {
@@ -8429,6 +8447,12 @@
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
+          "title": "Palo Alto\u2019s CEO Sees \u201c$1 Trillion Tech Debt\u201d Paid Down in the Next Few Years. Michael Burry Is Short. Who\u2019s Right?",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/palo-altos-ceo-sees-1-trillion-tech-debt-paid-down-in-the-next-few-years-michael-burry-is-short-whos-right?ref=yahoofinance&tlnk=yf-261212-35prf2x5",
+          "sentiment": 0.0
+        },
+        {
           "title": "Palo Alto Networks Heads These 3 Top Cybersecurity Stocks To Watch",
           "publisher": "Simply Wall St.",
           "link": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-heads-3-021213319.html",
@@ -8439,17 +8463,11 @@
           "publisher": "Simply Wall St.",
           "link": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-stock-201624908.html",
           "sentiment": -0.53
-        },
-        {
-          "title": "Fortinet Rises 3% as Palo Alto CEO Says Updating Cryptography Will Be \u201cLike a Y2K Event\u201d",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/fortinet-rises-3-as-palo-alto-ceo-says-updating-cryptography-will-be-like-a-y2k-event?ref=yahoofinance&tlnk=yf-261211-rjfgrfc5",
-          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 2241.7,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": 2274.2,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20
     },
     {
@@ -8468,7 +8486,7 @@
       "chg6m": -42.9,
       "chg1y": 16.2,
       "volRatio": 0.92,
-      "peRatio": 40.6,
+      "peRatio": 41.2,
       "sector": "Technology",
       "industry": "Electronic Components",
       "pegRatio": 2.21,
@@ -8498,8 +8516,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 23.2,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": 26.8,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20
     },
     {
@@ -8599,9 +8617,15 @@
       "dividendYield": 2.69,
       "marketCap": 345276809216,
       "score": 7.8,
-      "newsSentiment": 0.21,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": -0.03,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Opinion: Home Prices Could Fall \u201c30 to 50%\u201d in Places, per a Housing Analyst. Bad News for Home Depot",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/opinion-home-prices-could-fall-30-to-50-in-places-per-a-housing-analyst-bad-news-for-home-depot?ref=yahoofinance&tlnk=yf-261212-mx63gq69",
+          "sentiment": -0.54
+        },
         {
           "title": "Booking Holdings vs. Home Depot: Which Stock Is a Better Buy for 2027?",
           "publisher": "Motley Fool",
@@ -8613,12 +8637,6 @@
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-valuation-looks-expensive-150400394.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "How Many Shares of Lowe\u2019s or Home Depot Pay $1,000 a Month in Dividends?",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/how-many-shares-of-lowes-or-home-depot-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261210-ffhrphvv",
-          "sentiment": 0.2
         }
       ],
       "valuationLabel": "Fair",
@@ -8642,27 +8660,27 @@
       "chg6m": 10.1,
       "chg1y": 22.6,
       "volRatio": 0.95,
-      "peRatio": 51.2,
+      "peRatio": 50.5,
       "sector": "Consumer Defensive",
       "industry": "Discount Stores",
       "pegRatio": 4.02,
-      "dividendYield": 0.55,
-      "marketCap": 465505517568,
+      "dividendYield": 0.56,
+      "marketCap": 465493983232,
       "score": 7.4,
-      "newsSentiment": -0.35,
-      "newsSentimentLabel": "Negative",
+      "newsSentiment": 0.21,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
-          "title": "There's more than panic buying at Costco. Look at memberships.",
-          "publisher": "Yahoo Finance Video",
-          "link": "https://finance.yahoo.com/video/theres-more-than-panic-buying-at-costco-look-at-memberships-152455442.html",
-          "sentiment": -0.55
+          "title": "Costco Isn\u2019t Just Bulk Toilet Paper: 10 Weirdly Useful Things You Can Score",
+          "publisher": "The Penny Hoarder",
+          "link": "https://finance.yahoo.com/general/articles/10-strange-things-costco-membership-153205066.html",
+          "sentiment": 0.18
         },
         {
-          "title": "Fed tightening is the market's biggest concern, Costco sees panic buying, AI stocks hammered",
-          "publisher": "Yahoo Finance Video",
-          "link": "https://finance.yahoo.com/video/fed-tightening-is-the-markets-biggest-concern-costco-sees-panic-buying-ai-stocks-hammered-151218777.html",
-          "sentiment": -0.51
+          "title": "Costco Will Give \u201cthe Majority of Tariff Refunds Back to Members.\u201d Don\u2019t Count on a Profit Windfall",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/costco-will-give-the-majority-of-tariff-refunds-back-to-members-dont-count-on-a-profit-windfall?ref=yahoofinance&tlnk=yf-261212-g894xx8c",
+          "sentiment": 0.44
         },
         {
           "title": "Jim Cramer gives Costco investors blunt advice after $30 payout",
@@ -8672,7 +8690,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 239.1,
+      "peVsSectorPct": 234.4,
       "sectorMedianPE": 15.1,
       "sectorPeerCount": 4
     },
@@ -8710,8 +8728,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": -10.5,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": -9.2,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20
     },
     {
@@ -8730,7 +8748,7 @@
       "chg6m": -46.8,
       "chg1y": 76.6,
       "volRatio": 0.57,
-      "peRatio": 46.2,
+      "peRatio": 93.0,
       "sector": "Technology",
       "industry": "Semiconductors",
       "pegRatio": 16.89,
@@ -8760,8 +8778,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 40.2,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": 186.2,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20
     },
     {
@@ -8810,8 +8828,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -70.5,
-      "sectorMedianPE": 61.0,
+      "peVsSectorPct": -71.9,
+      "sectorMedianPE": 64.1,
       "sectorPeerCount": 4
     },
     {
@@ -8830,16 +8848,22 @@
       "chg6m": -12.3,
       "chg1y": -29.1,
       "volRatio": 1.62,
-      "peRatio": 36.4,
+      "peRatio": 35.5,
       "sector": "Technology",
       "industry": "Software - Application",
       "pegRatio": 0.76,
       "dividendYield": 0.0,
       "marketCap": 123269390336,
       "score": 2.6,
-      "newsSentiment": 0.18,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": -0.08,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Uber accused of inflating driver insurance costs in class-action lawsuit",
+          "publisher": "LA Times",
+          "link": "https://finance.yahoo.com/small-business/articles/uber-accused-inflating-driver-insurance-110000231.html",
+          "sentiment": -0.69
+        },
         {
           "title": "Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform",
           "publisher": "Stocktwits",
@@ -8851,17 +8875,11 @@
           "publisher": "Benzinga Private Markets",
           "link": "https://www.benzinga.com/markets/private-markets/26/12/64097427/openai-brings-in-former-uber-executive-to-help-shape-its-public-image-ahead-of-ipo?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
           "sentiment": 0.45
-        },
-        {
-          "title": "Uber (UBER) Stock May Be Trading At A Premium As Delivery Deal Expands",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/uber-uber-stock-may-trading-201623188.html",
-          "sentiment": 0.1
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 10.5,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": 9.2,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20
     },
     {
@@ -8880,7 +8898,7 @@
       "chg6m": -32.4,
       "chg1y": 85.2,
       "volRatio": 0.56,
-      "peRatio": 100.0,
+      "peRatio": 106.6,
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
       "pegRatio": 0.06,
@@ -8910,8 +8928,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 64.1,
-      "sectorMedianPE": 61.0,
+      "peVsSectorPct": 66.2,
+      "sectorMedianPE": 64.1,
       "sectorPeerCount": 4
     },
     {
@@ -8930,38 +8948,38 @@
       "chg6m": -7.9,
       "chg1y": -1.8,
       "volRatio": 1.84,
-      "peRatio": 44.5,
+      "peRatio": 37.7,
       "sector": "Technology",
       "industry": "Semiconductors",
       "pegRatio": 0.94,
       "dividendYield": 0.82,
       "marketCap": 1674589372416,
-      "score": 5.4,
-      "newsSentiment": 0.62,
+      "score": 6.0,
+      "newsSentiment": 0.54,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "\u201cLook Who\u2019s Laughing Now,\u201d Says Broadcom\u2019s Chip Chief. Custom Chips Now Give Broadcom Pricing Power",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/look-whos-laughing-now-says-broadcoms-chip-chief-custom-chips-now-give-broadcom-pricing-power?ref=yahoofinance&tlnk=yf-261212-23qvcmhj",
+          "sentiment": 0.49
+        },
+        {
+          "title": "\u201cProprietary Equals Lock-In, Which Equals Super Expensive,\u201d Says Broadcom. Warning for Nvidia\u2019s NVLink",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/proprietary-equals-lock-in-which-equals-super-expensive-says-broadcom-warning-for-nvidias-nvlink?ref=yahoofinance&tlnk=yf-261212-g4wqrjw5",
+          "sentiment": 0.27
+        },
         {
           "title": "Broadcom (AVGO) Shares Soar. Investors Cheer Over 3 Reasons",
           "publisher": "Insider Monkey",
           "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-shares-soar-investors-023705008.html",
           "sentiment": 0.87
-        },
-        {
-          "title": "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/",
-          "sentiment": 0.72
-        },
-        {
-          "title": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/",
-          "sentiment": 0.27
         }
       ],
-      "valuationLabel": "Rich",
-      "peVsSectorPct": 35.1,
-      "sectorMedianPE": 33.0,
+      "valuationLabel": "Fair",
+      "peVsSectorPct": 16.0,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20
     },
     {
@@ -9010,8 +9028,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 54.2,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": 56.3,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20
     },
     {
@@ -9037,31 +9055,31 @@
       "dividendYield": 0.0,
       "marketCap": 1965994803200,
       "score": 5.2,
-      "newsSentiment": -0.26,
+      "newsSentiment": -0.52,
       "newsSentimentLabel": "Negative",
       "newsHeadlines": [
+        {
+          "title": "After SpaceX-Tesla Merger Talks Fail, Musk\u2019s Biggest Fans Are Feeling Betrayed",
+          "publisher": "The Wall Street Journal",
+          "link": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a?siteid=yhoof2&yptr=yahoo",
+          "sentiment": -0.79
+        },
+        {
+          "title": "AST SpaceMobile Is Down 67% in 2026. Is It Time to Sell, or Load Up?",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/ast-spacemobile-is-down-67-in-2026-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261212-mwrf39w5",
+          "sentiment": 0.0
+        },
         {
           "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/11/elon-musk-broke-his-silence-on-the-failed-tesla-spacex-merger-with-a-9-word-joke-shareholders-of-both-stocks-shouldn-t-laugh-it-off/",
           "sentiment": -0.78
-        },
-        {
-          "title": "How Could SpaceX (SPCX) Change Air Travel With Real Time Launch Data?",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/technology/articles/could-spacex-spcx-change-air-031716052.html",
-          "sentiment": 0.0
-        },
-        {
-          "title": "SpaceX has AT&T, Verizon and T-Mobile on their toes again",
-          "publisher": "TheStreet",
-          "link": "https://www.thestreet.com/retail/spacex-has-att-verizon-t-mobile-on-their-toes",
-          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 889.7,
-      "sectorMedianPE": 61.0,
+      "peVsSectorPct": 840.3,
+      "sectorMedianPE": 64.1,
       "sectorPeerCount": 4
     },
     {
@@ -9087,26 +9105,26 @@
       "dividendYield": 0.0,
       "marketCap": 1380184621056,
       "score": 2.9,
-      "newsSentiment": -0.08,
+      "newsSentiment": 0.12,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "After SpaceX-Tesla Merger Talks Fail, Musk\u2019s Biggest Fans Are Feeling Betrayed",
+          "publisher": "The Wall Street Journal",
+          "link": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a?siteid=yhoof2&yptr=yahoo",
+          "sentiment": -0.79
+        },
+        {
+          "title": "Tesla Has \u201cRelatively Flat Revenues, Declining Free Cash Flow,\u201d per a Top VC. Optimus and Cybercab Have to Fix That",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/tesla-has-relatively-flat-revenues-declining-free-cash-flow-per-a-top-vc-optimus-and-cybercab-have-to-fix-that?ref=yahoofinance&tlnk=yf-261212-478f8pg2",
+          "sentiment": 0.62
+        },
         {
           "title": "Ross Gerber Praises Rivian\u2019s Anthropic Claude Integration, Takes a Swipe at Tesla: \u2018Love the Direction\u2019",
           "publisher": "Benzinga",
           "link": "https://finance.yahoo.com/technology/ai/articles/ross-gerber-praises-rivian-anthropic-043005349.html",
           "sentiment": 0.53
-        },
-        {
-          "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/11/elon-musk-broke-his-silence-on-the-failed-tesla-spacex-merger-with-a-9-word-joke-shareholders-of-both-stocks-shouldn-t-laugh-it-off/",
-          "sentiment": -0.78
-        },
-        {
-          "title": "Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform",
-          "publisher": "Stocktwits",
-          "link": "https://stocktwits.com/news-articles/markets/equity/zero-to-sixty-tesla-and-space-x-call-off-merger-rivian-unveils-uber-robotaxi-with-lost-item-cameras-and-lucid-details-sub-50-000-platform/cN5pybFR9zT",
-          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Rich",
@@ -9137,9 +9155,15 @@
       "dividendYield": 0.0,
       "marketCap": 290464759808,
       "score": 2.2,
-      "newsSentiment": -0.11,
+      "newsSentiment": 0.01,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Intel Stock Has Moved 7% or More in a Day 40 Times in 2026. Here's How Big a Position I Think Makes Sense.",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/12/intel-stock-has-moved-7-or-more-in-a-day-40-times-in-2026-here-s-how-big-a-position-i-think-makes-sense/",
+          "sentiment": 0.0
+        },
         {
           "title": "Intel (INTC) Stock Gets Fair Value Trim As Analysts Split On AI And PC Risks",
           "publisher": "Simply Wall St.",
@@ -9151,12 +9175,6 @@
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/11/jim-cramer-calls-intel-his-biggest-investing-mistake-of-2026/",
           "sentiment": -0.34
-        },
-        {
-          "title": "Intel Lost 16% in a Week. Citi Just Cut Its Target, but Still Sees 69% Upside",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/intel-lost-16-in-a-week-citi-just-cut-its-target-but-still-sees-69-upside?ref=yahoofinance&tlnk=yf-261211-fwq26p5v",
-          "sentiment": -0.37
         }
       ]
     },
@@ -9176,13 +9194,13 @@
       "chg6m": 9.2,
       "chg1y": 16.9,
       "volRatio": 1.67,
-      "peRatio": 12.5,
+      "peRatio": 12.7,
       "sector": "Financial Services",
       "industry": "Insurance - Property & Casualty",
       "pegRatio": 1.72,
       "dividendYield": 1.15,
       "marketCap": 136108089344,
-      "score": 5.4,
+      "score": 4.8,
       "newsSentiment": -0.09,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
@@ -9205,9 +9223,9 @@
           "sentiment": -0.27
         }
       ],
-      "valuationLabel": "Cheap",
-      "peVsSectorPct": -8.1,
-      "sectorMedianPE": 13.6,
+      "valuationLabel": "Fair",
+      "peVsSectorPct": -7.3,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16
     },
     {
@@ -9256,8 +9274,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 80.1,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": 78.8,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16
     },
     {
@@ -9306,8 +9324,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 85.3,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": 83.9,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16
     },
     {
@@ -9381,7 +9399,7 @@
       "industry": "Oil & Gas Integrated",
       "pegRatio": 0.15,
       "dividendYield": 3.38,
-      "marketCap": 259847847936,
+      "marketCap": 259755294720,
       "score": 4.4,
       "newsSentiment": 0.13,
       "newsSentimentLabel": "Neutral",
@@ -9406,8 +9424,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -1.2,
-      "sectorMedianPE": 8.1,
+      "peVsSectorPct": -2.4,
+      "sectorMedianPE": 8.2,
       "sectorPeerCount": 5
     },
     {
@@ -9522,32 +9540,38 @@
       "chg6m": 4.3,
       "chg1y": 12.3,
       "volRatio": 1.03,
-      "peRatio": 21.9,
+      "peRatio": 21.7,
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
       "pegRatio": 2.82,
       "dividendYield": 1.71,
       "marketCap": 100588068864,
       "score": 8.3,
-      "newsSentiment": 0.67,
+      "newsSentiment": 0.39,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
-          "title": "Can a New Abrams Tank Contract Strengthen General Dynamics' Growth?",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/abrams-tank-contract-strengthen-general-131100253.html",
-          "sentiment": 0.72
+          "title": "L3Harris, General Dynamics, Lockheed Martin Land Over $15B In Pentagon Deals, But Shares Remain Flat \u2013 A Look At This Week\u2019s Defense Contracts",
+          "publisher": "Stocktwits",
+          "link": "https://stocktwits.com/news-articles/markets/equity/l3-harris-general-dynamics-lockheed-martin-land-over-15-b-in-pentagon-deals-but-shares-remain-flat-a-look-at-this-week-s-defense-contracts/cN5qL6oR9z0",
+          "sentiment": 0.62
         },
         {
-          "title": "General Dynamics Corporation (GD)\u2019s Financial Performance Reflects Reasons Behind Hedge Funds\u2019 Interest",
-          "publisher": "Insider Monkey",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/general-dynamics-corporation-gd-financial-181928368.html",
-          "sentiment": 0.62
+          "title": "How Investors May Respond To General Dynamics Stock $5.354 Billion Abrams Contract",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-general-dynamics-081238253.html",
+          "sentiment": 0.27
+        },
+        {
+          "title": "What Does General Dynamics (GD) $5.35 Billion Abrams Contract Mean For Investors?",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/does-general-dynamics-gd-5-071215056.html",
+          "sentiment": 0.27
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -64.1,
-      "sectorMedianPE": 61.0,
+      "peVsSectorPct": -66.2,
+      "sectorMedianPE": 64.1,
       "sectorPeerCount": 4
     },
     {
@@ -9566,7 +9590,7 @@
       "chg6m": 19.6,
       "chg1y": -18.4,
       "volRatio": 0.7,
-      "peRatio": 24.6,
+      "peRatio": 24.0,
       "sector": "Technology",
       "industry": "Software - Application",
       "pegRatio": 3.51,
@@ -9584,8 +9608,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -25.3,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": -26.2,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20
     },
     {
@@ -9615,8 +9639,8 @@
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -54.3,
-      "sectorMedianPE": 8.1,
+      "peVsSectorPct": -54.9,
+      "sectorMedianPE": 8.2,
       "sectorPeerCount": 5
     },
     {
@@ -9635,7 +9659,7 @@
       "chg6m": -0.0,
       "chg1y": 24.3,
       "volRatio": 1.3,
-      "peRatio": 19.3,
+      "peRatio": 20.4,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
       "pegRatio": 0.02,
@@ -9659,8 +9683,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 138.3,
-      "sectorMedianPE": 8.1,
+      "peVsSectorPct": 148.8,
+      "sectorMedianPE": 8.2,
       "sectorPeerCount": 5
     },
     {
@@ -9717,7 +9741,7 @@
       "chg6m": 18.3,
       "chg1y": -20.3,
       "volRatio": 0.85,
-      "peRatio": 18.9,
+      "peRatio": 18.4,
       "sector": "Financial Services",
       "industry": "Banks - Regional",
       "pegRatio": 2.01,
@@ -9747,8 +9771,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 39.0,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": 34.3,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16
     },
     {
@@ -9770,7 +9794,7 @@
       "peRatio": 14.7,
       "sector": "Consumer Defensive",
       "industry": "Tobacco",
-      "pegRatio": 10.2,
+      "pegRatio": 9.9,
       "dividendYield": 5.8,
       "marketCap": 123537588224,
       "score": 4.0,
@@ -9817,12 +9841,12 @@
       "chg6m": 35.6,
       "chg1y": 24.6,
       "volRatio": 0.51,
-      "peRatio": 21.0,
+      "peRatio": 21.5,
       "sector": "Financial Services",
       "industry": "Banks - Regional",
       "pegRatio": 0.98,
       "dividendYield": 0.67,
-      "marketCap": 134320635904,
+      "marketCap": 134325592064,
       "score": 7.3,
       "newsSentiment": 0.1,
       "newsSentimentLabel": "Neutral",
@@ -9841,8 +9865,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 54.4,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": 56.9,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16
     },
     {
@@ -9861,38 +9885,38 @@
       "chg6m": -16.8,
       "chg1y": 29.2,
       "volRatio": 0.6,
-      "peRatio": 19.1,
+      "peRatio": 18.4,
       "sector": "Basic Materials",
       "industry": "Other Industrial Metals & Mining",
-      "pegRatio": 2.57,
+      "pegRatio": 2.49,
       "dividendYield": 5.36,
       "marketCap": 187891384320,
       "score": 2.3,
-      "newsSentiment": 0.41,
+      "newsSentiment": 0.26,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "BHP Group (ASX:BHP) Updates Pilbara Heritage Protections In Native Title Deal",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bhp-group-asx-bhp-updates-090910378.html",
+          "sentiment": 0.0
+        },
+        {
+          "title": "BHP Group (ASX:BHP) Could Be 17% Above Fair Value Following Vicu\u00f1a Approval",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bhp-group-asx-bhp-could-080957828.html",
+          "sentiment": 0.78
+        },
         {
           "title": "BHP selects Jacobs for Minerals Australia engineering work",
           "publisher": "Mining Technology",
           "link": "https://www.mining-technology.com/news/bhp-jacobs-minerals-australia-engineering-work/",
           "sentiment": 0.0
-        },
-        {
-          "title": "BHP awards engineering contract to Worley for Australian assets",
-          "publisher": "Mining Technology",
-          "link": "https://www.mining-technology.com/news/bhp-engineering-contract-worley-australian-assets/",
-          "sentiment": 0.57
-        },
-        {
-          "title": "BHP (ASX:BHP) Shares Look Fully Valued As Copper Spending Rises",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/bhp-asx-bhp-shares-look-171023246.html",
-          "sentiment": 0.66
         }
       ],
       "valuationLabel": "Fair",
       "peVsSectorPct": 0.0,
-      "sectorMedianPE": 19.1,
+      "sectorMedianPE": 18.4,
       "sectorPeerCount": 3
     },
     {
@@ -9985,8 +10009,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 179.0,
-      "sectorMedianPE": 8.1,
+      "peVsSectorPct": 175.6,
+      "sectorMedianPE": 8.2,
       "sectorPeerCount": 5
     },
     {
@@ -10035,8 +10059,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 16.9,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": 16.1,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16
     },
     {
@@ -10185,8 +10209,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -44.0,
-      "sectorMedianPE": 19.1,
+      "peVsSectorPct": -41.8,
+      "sectorMedianPE": 18.4,
       "sectorPeerCount": 3
     },
     {
@@ -10211,7 +10235,7 @@
       "pegRatio": 1.3,
       "dividendYield": 3.62,
       "marketCap": 122660913152,
-      "score": 2.8,
+      "score": 2.2,
       "newsSentiment": 0.2,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
@@ -10234,9 +10258,9 @@
           "sentiment": 0.0
         }
       ],
-      "valuationLabel": "Cheap",
-      "peVsSectorPct": 0.0,
-      "sectorMedianPE": 19.1,
+      "valuationLabel": "Fair",
+      "peVsSectorPct": 3.8,
+      "sectorMedianPE": 18.4,
       "sectorPeerCount": 3
     },
     {
@@ -10285,8 +10309,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 11.8,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": 10.9,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16
     },
     {
@@ -10308,7 +10332,7 @@
       "peRatio": 15.5,
       "sector": "Consumer Defensive",
       "industry": "Beverages - Brewers",
-      "pegRatio": 1.07,
+      "pegRatio": 1.05,
       "dividendYield": 2.12,
       "marketCap": 150382379008,
       "score": 2.8,
@@ -10354,7 +10378,7 @@
       "industry": "Banks - Diversified",
       "pegRatio": 0.48,
       "dividendYield": 2.55,
-      "marketCap": 267884331008,
+      "marketCap": 267868618752,
       "score": 3.1,
       "newsSentiment": 0.29,
       "newsSentimentLabel": "Positive",
@@ -10379,8 +10403,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -24.3,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": -24.8,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16
     },
     {
@@ -10399,7 +10423,7 @@
       "chg6m": -5.9,
       "chg1y": 29.2,
       "volRatio": 1.3,
-      "peRatio": 8.1,
+      "peRatio": 8.2,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
       "pegRatio": 0.44,
@@ -10430,7 +10454,7 @@
       ],
       "valuationLabel": "Cheap",
       "peVsSectorPct": 0.0,
-      "sectorMedianPE": 8.1,
+      "sectorMedianPE": 8.2,
       "sectorPeerCount": 5
     },
     {
@@ -10479,8 +10503,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -42.6,
-      "sectorMedianPE": 33.0,
+      "peVsSectorPct": -41.8,
+      "sectorMedianPE": 32.5,
       "sectorPeerCount": 20
     },
     {
@@ -10499,7 +10523,7 @@
       "chg6m": -9.6,
       "chg1y": 16.5,
       "volRatio": 1.43,
-      "peRatio": 17.1,
+      "peRatio": 16.4,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
       "pegRatio": 9.38,
@@ -10529,8 +10553,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 25.7,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": 19.7,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16
     },
     {
@@ -10567,8 +10591,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -23.5,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": -24.1,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16
     },
     {
@@ -10594,9 +10618,15 @@
       "dividendYield": 2.56,
       "marketCap": 130088886272,
       "score": 2.6,
-      "newsSentiment": -0.14,
+      "newsSentiment": -0.02,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "UBS Just Cut Its NuScale Target From $6 to $2.80",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/ubs-just-cut-its-nuscale-target-from-6-to-2-80?ref=yahoofinance&tlnk=yf-261212-84g5c47w",
+          "sentiment": -0.42
+        },
         {
           "title": "UBS Group (SWX:UBSG) Revamps Asia Pacific Asset Management Leadership",
           "publisher": "Simply Wall St.",
@@ -10608,17 +10638,11 @@
           "publisher": "MT Newswires",
           "link": "https://finance.yahoo.com/markets/stocks/articles/blackstone-apos-2027-fee-growth-180646933.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "Birkenstock's weaker US demand and reliance on one style prompt UBS downgrade",
-          "publisher": "Proactive",
-          "link": "https://www.proactiveinvestors.com/companies/news/1103432/birkenstock-s-weaker-us-demand-and-reliance-on-one-style-prompt-ubs-downgrade-1103432.html",
-          "sentiment": -0.78
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 4.4,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": 3.6,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16
     },
     {
@@ -10642,7 +10666,7 @@
       "industry": "Auto Manufacturers",
       "pegRatio": 1.06,
       "dividendYield": 2.99,
-      "marketCap": 245799813120,
+      "marketCap": 245733801984,
       "score": 9.1,
       "newsSentiment": 0.25,
       "newsSentimentLabel": "Positive",
@@ -10692,7 +10716,7 @@
       "industry": "Banks - Diversified",
       "pegRatio": 0.59,
       "dividendYield": 1.65,
-      "marketCap": 213830434816,
+      "marketCap": 213830352896,
       "score": 3.5,
       "newsSentiment": -0.11,
       "newsSentimentLabel": "Neutral",
@@ -10717,8 +10741,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -9.6,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": -10.2,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16
     },
     {
@@ -10767,8 +10791,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -11.8,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": -12.4,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16
     },
     {
@@ -10805,8 +10829,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -26.5,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": -27.0,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16
     },
     {
@@ -10825,7 +10849,7 @@
       "chg6m": -10.7,
       "chg1y": 14.3,
       "volRatio": 1.08,
-      "peRatio": 13.0,
+      "peRatio": 13.2,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
       "pegRatio": 0.63,
@@ -10855,8 +10879,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -4.4,
-      "sectorMedianPE": 13.6,
+      "peVsSectorPct": -3.6,
+      "sectorMedianPE": 13.7,
       "sectorPeerCount": 16
     }
   ],
@@ -10874,7 +10898,7 @@
     "costPerContract": 703.5
   },
   "market": {
-    "asOf": "2026-12-12T07:11:49.659504+00:00",
+    "asOf": "2026-12-12T12:19:46.003257+00:00",
     "gauges": [
       {
         "key": "qqq",
