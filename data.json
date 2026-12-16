@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:07:06.411166+00:00",
+  "generated_at": "2026-12-16T22:18:34.215260+00:00",
   "source": "yfinance (unofficial, free, EOD)",
   "trades": [
     {
@@ -866,11 +866,11 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 360.0,
-      "pcOI": 0.88,
+      "pcOI": 0.9,
       "pcVol": 0.34,
       "debitStrategy": true,
       "liquidity": {
-        "minOI": 1046,
+        "minOI": 1031,
         "worstSpreadPct": 11.4,
         "midPremium": 3.6,
         "fillPremium": 3.77,
@@ -886,7 +886,7 @@
             "action": "buy",
             "bid": 6.95,
             "ask": 7.25,
-            "oi": 1046
+            "oi": 1031
           },
           {
             "type": "put",
@@ -897,7 +897,7 @@
             "oi": 1747
           }
         ],
-        "expiryOI": 59668
+        "expiryOI": 58381
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.0,
@@ -941,8 +941,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -11.4,
-      "sectorMedianPE": 22.8,
+      "peVsSectorPct": -13.9,
+      "sectorMedianPE": 23.1,
       "sectorPeerCount": 3,
       "sector": "Consumer Cyclical"
     },
@@ -1538,7 +1538,7 @@
       "pcVol": 1.02,
       "debitStrategy": false,
       "liquidity": {
-        "minOI": 765,
+        "minOI": 669,
         "worstSpreadPct": 11.3,
         "midPremium": 1.13,
         "fillPremium": 1.06,
@@ -1554,7 +1554,7 @@
             "action": "sell",
             "bid": 1.84,
             "ask": 2.01,
-            "oi": 765
+            "oi": 669
           },
           {
             "type": "call",
@@ -1565,7 +1565,7 @@
             "oi": 1241
           }
         ],
-        "expiryOI": 207929
+        "expiryOI": 206150
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.02,
@@ -1650,11 +1650,11 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 415.0,
-      "pcOI": 0.99,
+      "pcOI": 0.97,
       "pcVol": 0.44,
       "debitStrategy": true,
       "liquidity": {
-        "minOI": 206,
+        "minOI": 177,
         "worstSpreadPct": 24.1,
         "midPremium": 4.15,
         "fillPremium": 5.1,
@@ -1678,10 +1678,10 @@
             "action": "sell",
             "bid": 6.5,
             "ask": 7.6,
-            "oi": 206
+            "oi": 177
           }
         ],
-        "expiryOI": 16105
+        "expiryOI": 15841
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.13,
@@ -1841,7 +1841,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 271.6,
+      "peVsSectorPct": 279.0,
       "sectorMedianPE": 32.4,
       "sectorPeerCount": 32,
       "sector": "Technology"
@@ -2054,7 +2054,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -59.0,
+      "peVsSectorPct": -58.0,
       "sectorMedianPE": 32.4,
       "sectorPeerCount": 32,
       "sector": "Technology"
@@ -2126,7 +2126,7 @@
             "oi": 1813
           }
         ],
-        "expiryOI": 186662
+        "expiryOI": 186614
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.22,
@@ -2286,7 +2286,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 29.9,
+      "peVsSectorPct": 31.8,
       "sectorMedianPE": 32.4,
       "sectorPeerCount": 32,
       "sector": "Technology"
@@ -2450,7 +2450,7 @@
             "oi": 21771
           }
         ],
-        "expiryOI": 2274261
+        "expiryOI": 2274222
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.0,
@@ -2622,7 +2622,7 @@
       ],
       "valuationLabel": "Fair",
       "peVsSectorPct": 0.0,
-      "sectorMedianPE": 22.8,
+      "sectorMedianPE": 23.1,
       "sectorPeerCount": 3,
       "sector": "Consumer Cyclical"
     },
@@ -2662,11 +2662,11 @@
       "breakevenHigh": 1073.45,
       "breakevenMovePct": null,
       "maxLoss": 655.0,
-      "pcOI": 1.25,
+      "pcOI": 1.2,
       "pcVol": 1.58,
       "debitStrategy": false,
       "liquidity": {
-        "minOI": 242,
+        "minOI": 260,
         "worstSpreadPct": 6.8,
         "midPremium": 3.45,
         "fillPremium": 3.1,
@@ -2682,7 +2682,7 @@
             "action": "sell",
             "bid": 8.4,
             "ask": 8.8,
-            "oi": 2566
+            "oi": 2609
           },
           {
             "type": "put",
@@ -2690,7 +2690,7 @@
             "action": "buy",
             "bid": 6.6,
             "ask": 6.95,
-            "oi": 777
+            "oi": 450
           },
           {
             "type": "call",
@@ -2698,7 +2698,7 @@
             "action": "sell",
             "bid": 5.85,
             "ask": 6.2,
-            "oi": 1161
+            "oi": 1136
           },
           {
             "type": "call",
@@ -2706,10 +2706,10 @@
             "action": "buy",
             "bid": 4.25,
             "ask": 4.55,
-            "oi": 242
+            "oi": 260
           }
         ],
-        "expiryOI": 96853
+        "expiryOI": 93317
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.13,
@@ -2765,8 +2765,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 1.8,
-      "sectorMedianPE": 45.4,
+      "peVsSectorPct": 12.7,
+      "sectorMedianPE": 43.3,
       "sectorPeerCount": 3,
       "sector": "Consumer Defensive"
     },
@@ -2985,7 +2985,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 52.5,
+      "peVsSectorPct": 207.1,
       "sectorMedianPE": 32.4,
       "sectorPeerCount": 32,
       "sector": "Technology"
@@ -3057,12 +3057,18 @@
             "oi": 531
           }
         ],
-        "expiryOI": 77555
+        "expiryOI": 77519
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.09,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.22,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Why GE Vernova Powered Higher Today, And Why The AI Infrastructure Market Remains in Growth Mode",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/16/why-ge-vernova-powered-higher-today-and-why-the-ai-infrastructure-market-remains-in-growth-mode/",
+          "sentiment": 0.38
+        },
         {
           "title": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today\u2019s Market",
           "publisher": "Barrons.com",
@@ -3074,12 +3080,6 @@
           "publisher": "Investor's Business Daily",
           "link": "https://www.investors.com/news/ai-infrastructure-stocks-power-up-ge-vernova-bloom-energy-caterpillar/?src=A00220&yptr=yahoo",
           "sentiment": 0.27
-        },
-        {
-          "title": "GE Vernova Doubles Its Dividend for the Second Time in 12 Months",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/16/ge-vernova-doubles-its-dividend-for-the-second-time-in-12-months/",
-          "sentiment": 0.0
         }
       ],
       "volRegime": "Cheap",
@@ -3101,8 +3101,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -69.2,
-      "sectorMedianPE": 65.3,
+      "peVsSectorPct": -70.8,
+      "sectorMedianPE": 69.0,
       "sectorPeerCount": 4,
       "sector": "Industrials"
     },
@@ -3217,7 +3217,7 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 8.3,
+      "peVsSectorPct": 5.9,
       "sectorMedianPE": 32.4,
       "sectorPeerCount": 32,
       "sector": "Technology"
@@ -3258,11 +3258,11 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 412.5,
-      "pcOI": 0.81,
+      "pcOI": 0.71,
       "pcVol": 0.23,
       "debitStrategy": true,
       "liquidity": {
-        "minOI": 347,
+        "minOI": 300,
         "worstSpreadPct": 5.7,
         "midPremium": 4.12,
         "fillPremium": 4.41,
@@ -3278,7 +3278,7 @@
             "action": "buy",
             "bid": 11.85,
             "ask": 12.55,
-            "oi": 347
+            "oi": 300
           },
           {
             "type": "put",
@@ -3289,7 +3289,7 @@
             "oi": 702
           }
         ],
-        "expiryOI": 19903
+        "expiryOI": 17706
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.57,
@@ -3333,8 +3333,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 67.1,
-      "sectorMedianPE": 65.3,
+      "peVsSectorPct": 68.8,
+      "sectorMedianPE": 69.0,
       "sectorPeerCount": 4,
       "sector": "Industrials"
     },
@@ -3374,7 +3374,7 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 335.0,
-      "pcOI": 0.72,
+      "pcOI": 0.71,
       "pcVol": 0.44,
       "debitStrategy": true,
       "liquidity": {
@@ -3405,7 +3405,7 @@
             "oi": 556
           }
         ],
-        "expiryOI": 18334
+        "expiryOI": 18136
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.78,
@@ -3443,7 +3443,7 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 19.4,
+      "peVsSectorPct": 18.8,
       "sectorMedianPE": 32.4,
       "sectorPeerCount": 32,
       "sector": "Technology"
@@ -3515,7 +3515,7 @@
             "oi": 3199
           }
         ],
-        "expiryOI": 116839
+        "expiryOI": 117060
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.45,
@@ -3600,11 +3600,11 @@
       "breakevenHigh": 162.93,
       "breakevenMovePct": null,
       "maxLoss": 707.5,
-      "pcOI": 1.38,
+      "pcOI": 1.4,
       "pcVol": 2.48,
       "debitStrategy": false,
       "liquidity": {
-        "minOI": 823,
+        "minOI": 693,
         "worstSpreadPct": 10.3,
         "midPremium": 2.92,
         "fillPremium": 2.74,
@@ -3636,7 +3636,7 @@
             "action": "sell",
             "bid": 3.0,
             "ask": 3.3,
-            "oi": 6762
+            "oi": 6736
           },
           {
             "type": "call",
@@ -3644,10 +3644,10 @@
             "action": "buy",
             "bid": 1.85,
             "ask": 2.05,
-            "oi": 823
+            "oi": 693
           }
         ],
-        "expiryOI": 579192
+        "expiryOI": 571376
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.08,
@@ -3986,8 +3986,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 839.4,
-      "sectorMedianPE": 65.3,
+      "peVsSectorPct": 789.6,
+      "sectorMedianPE": 69.0,
       "sectorPeerCount": 4,
       "sector": "Industrials"
     },
@@ -4058,7 +4058,7 @@
             "oi": 237
           }
         ],
-        "expiryOI": 46717
+        "expiryOI": 46493
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.22,
@@ -4218,8 +4218,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 1671.9,
-      "sectorMedianPE": 22.8,
+      "peVsSectorPct": 1648.9,
+      "sectorMedianPE": 23.1,
       "sectorPeerCount": 3,
       "sector": "Consumer Cyclical"
     },
@@ -4584,7 +4584,7 @@
       "breakevenHigh": 1453.03,
       "breakevenMovePct": null,
       "maxLoss": 2697.5,
-      "pcOI": 1.71,
+      "pcOI": 1.72,
       "pcVol": 1.48,
       "debitStrategy": false,
       "liquidity": {
@@ -4631,7 +4631,7 @@
             "oi": 497
           }
         ],
-        "expiryOI": 81455
+        "expiryOI": 81442
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.21,
@@ -4729,7 +4729,7 @@
       "breakevenMovePct": null,
       "maxLoss": 970.0,
       "pcOI": 1.3,
-      "pcVol": 0.5,
+      "pcVol": 0.51,
       "debitStrategy": true,
       "liquidity": {
         "minOI": 347,
@@ -4961,7 +4961,7 @@
       "breakevenMovePct": null,
       "maxLoss": 452.5,
       "pcOI": 1.21,
-      "pcVol": 0.83,
+      "pcVol": 0.84,
       "debitStrategy": true,
       "liquidity": {
         "minOI": 7203,
@@ -5180,7 +5180,7 @@
       ],
       "valuationLabel": "Fair",
       "peVsSectorPct": 0.0,
-      "sectorMedianPE": 45.4,
+      "sectorMedianPE": 43.3,
       "sectorPeerCount": 3,
       "sector": "Consumer Defensive"
     },
@@ -5264,10 +5264,10 @@
             "action": "buy",
             "bid": 3.0,
             "ask": 4.9,
-            "oi": 1307
+            "oi": 1306
           }
         ],
-        "expiryOI": 118579
+        "expiryOI": 118541
       },
       "potIsProfitProb": false,
       "newsSentiment": -0.1,
@@ -5484,7 +5484,7 @@
       "pcVol": 0.79,
       "debitStrategy": false,
       "liquidity": {
-        "minOI": 591,
+        "minOI": 532,
         "worstSpreadPct": 45.0,
         "midPremium": 4.9,
         "fillPremium": 2.8,
@@ -5500,7 +5500,7 @@
             "action": "sell",
             "bid": 9.3,
             "ask": 14.7,
-            "oi": 1296
+            "oi": 1290
           },
           {
             "type": "put",
@@ -5508,10 +5508,10 @@
             "action": "buy",
             "bid": 5.6,
             "ask": 8.6,
-            "oi": 591
+            "oi": 532
           }
         ],
-        "expiryOI": 89632
+        "expiryOI": 88794
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.22,
@@ -5596,11 +5596,11 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 1650.0,
-      "pcOI": 0.92,
+      "pcOI": 0.91,
       "pcVol": 1.63,
       "debitStrategy": true,
       "liquidity": {
-        "minOI": 401,
+        "minOI": 386,
         "worstSpreadPct": 11.7,
         "midPremium": 16.5,
         "fillPremium": 19.5,
@@ -5616,7 +5616,7 @@
             "action": "buy",
             "bid": 61.0,
             "ask": 67.4,
-            "oi": 478
+            "oi": 482
           },
           {
             "type": "put",
@@ -5624,10 +5624,10 @@
             "action": "sell",
             "bid": 44.9,
             "ask": 50.5,
-            "oi": 401
+            "oi": 386
           }
         ],
-        "expiryOI": 48050
+        "expiryOI": 47300
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.2,
@@ -6113,7 +6113,7 @@
             "oi": 5479
           }
         ],
-        "expiryOI": 265875
+        "expiryOI": 265700
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.32,
@@ -6472,7 +6472,7 @@
             "oi": 169
           }
         ],
-        "expiryOI": 15306
+        "expiryOI": 15298
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.19,
@@ -6600,7 +6600,7 @@
             "oi": 720
           }
         ],
-        "expiryOI": 94592
+        "expiryOI": 94589
       },
       "potIsProfitProb": true,
       "newsSentiment": -0.08,
@@ -6716,7 +6716,7 @@
             "oi": 790
           }
         ],
-        "expiryOI": 24526
+        "expiryOI": 23345
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.0,
@@ -6795,7 +6795,7 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 812.5,
-      "pcOI": 0.79,
+      "pcOI": 0.8,
       "pcVol": 0.91,
       "debitStrategy": true,
       "liquidity": {
@@ -6815,7 +6815,7 @@
             "action": "buy",
             "bid": 22.95,
             "ask": 27.15,
-            "oi": 2652
+            "oi": 2632
           },
           {
             "type": "put",
@@ -6826,7 +6826,7 @@
             "oi": 1354
           }
         ],
-        "expiryOI": 77578
+        "expiryOI": 76351
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.35,
@@ -6870,8 +6870,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -67.1,
-      "sectorMedianPE": 65.3,
+      "peVsSectorPct": -68.8,
+      "sectorMedianPE": 69.0,
       "sectorPeerCount": 4,
       "sector": "Industrials"
     },
@@ -6942,7 +6942,7 @@
             "oi": 885
           }
         ],
-        "expiryOI": 119574
+        "expiryOI": 119194
       },
       "potIsProfitProb": true,
       "newsSentiment": -0.11,
@@ -6986,7 +6986,7 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 9.0,
+      "peVsSectorPct": 9.3,
       "sectorMedianPE": 32.4,
       "sectorPeerCount": 32,
       "sector": "Technology"
@@ -7124,8 +7124,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -39.9,
-      "sectorMedianPE": 45.4,
+      "peVsSectorPct": -37.0,
+      "sectorMedianPE": 43.3,
       "sectorPeerCount": 3,
       "sector": "Consumer Defensive"
     },
@@ -7758,11 +7758,11 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 906.0,
-      "pcOI": 1.16,
+      "pcOI": 2.31,
       "pcVol": 0.85,
       "debitStrategy": false,
       "liquidity": {
-        "minOI": 195,
+        "minOI": 241,
         "worstSpreadPct": 70.4,
         "midPremium": 0.94,
         "fillPremium": 0.79,
@@ -7778,7 +7778,7 @@
             "action": "sell",
             "bid": 1.37,
             "ask": 1.59,
-            "oi": 195
+            "oi": 241
           },
           {
             "type": "call",
@@ -7786,10 +7786,10 @@
             "action": "buy",
             "bid": 0.35,
             "ask": 0.73,
-            "oi": 665
+            "oi": 628
           }
         ],
-        "expiryOI": 16729
+        "expiryOI": 24928
       },
       "potIsProfitProb": false,
       "newsSentiment": -0.16,
@@ -7944,7 +7944,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 188.6,
+      "peVsSectorPct": 251.5,
       "sectorMedianPE": 32.4,
       "sectorPeerCount": 32,
       "sector": "Technology"
@@ -7985,7 +7985,7 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 220.0,
-      "pcOI": 1.03,
+      "pcOI": 1.05,
       "pcVol": 1.09,
       "debitStrategy": true,
       "liquidity": {
@@ -8005,7 +8005,7 @@
             "action": "buy",
             "bid": 5.5,
             "ask": 5.75,
-            "oi": 9435
+            "oi": 9488
           },
           {
             "type": "put",
@@ -8016,7 +8016,7 @@
             "oi": 7894
           }
         ],
-        "expiryOI": 924750
+        "expiryOI": 929541
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.16,
@@ -8096,11 +8096,11 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 442.0,
-      "pcOI": 0.86,
+      "pcOI": 0.83,
       "pcVol": 1.32,
       "debitStrategy": true,
       "liquidity": {
-        "minOI": 1856,
+        "minOI": 1684,
         "worstSpreadPct": 54.4,
         "midPremium": 4.42,
         "fillPremium": 5.73,
@@ -8116,7 +8116,7 @@
             "action": "buy",
             "bid": 6.1,
             "ask": 9.5,
-            "oi": 2188
+            "oi": 2187
           },
           {
             "type": "put",
@@ -8124,10 +8124,10 @@
             "action": "sell",
             "bid": 2.46,
             "ask": 4.3,
-            "oi": 1856
+            "oi": 1684
           }
         ],
-        "expiryOI": 53626
+        "expiryOI": 52088
       },
       "potIsProfitProb": true,
       "newsSentiment": -0.15,
@@ -8243,7 +8243,7 @@
             "oi": 1760
           }
         ],
-        "expiryOI": 139848
+        "expiryOI": 139816
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.21,
@@ -8354,7 +8354,7 @@
             "oi": 1294
           }
         ],
-        "expiryOI": 136855
+        "expiryOI": 136814
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.04,
@@ -8754,7 +8754,7 @@
       "chg6m": 5.4,
       "chg1y": 13.1,
       "volRatio": 1.09,
-      "peRatio": 20.2,
+      "peRatio": 19.9,
       "sector": "Consumer Cyclical",
       "industry": "Internet Retail",
       "pegRatio": 0.55,
@@ -8784,8 +8784,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -11.4,
-      "sectorMedianPE": 22.8,
+      "peVsSectorPct": -13.9,
+      "sectorMedianPE": 23.1,
       "sectorPeerCount": 3
     },
     {
@@ -9128,7 +9128,7 @@
       "chg6m": 40.1,
       "chg1y": 3.2,
       "volRatio": 0.82,
-      "peRatio": 120.4,
+      "peRatio": 122.8,
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "pegRatio": 1.19,
@@ -9158,7 +9158,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 271.6,
+      "peVsSectorPct": 279.0,
       "sectorMedianPE": 32.4,
       "sectorPeerCount": 32
     },
@@ -9209,7 +9209,7 @@
       "chg6m": -22.8,
       "chg1y": 155.0,
       "volRatio": 0.71,
-      "peRatio": 13.3,
+      "peRatio": 13.6,
       "sector": "Technology",
       "industry": "Computer Hardware",
       "pegRatio": 0.47,
@@ -9239,7 +9239,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -59.0,
+      "peVsSectorPct": -58.0,
       "sectorMedianPE": 32.4,
       "sectorPeerCount": 32
     },
@@ -9309,7 +9309,7 @@
       "chg6m": -39.5,
       "chg1y": 24.6,
       "volRatio": 1.08,
-      "peRatio": 42.1,
+      "peRatio": 42.7,
       "sector": "Technology",
       "industry": "Electronic Components",
       "pegRatio": 2.07,
@@ -9339,7 +9339,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 29.9,
+      "peVsSectorPct": 31.8,
       "sectorMedianPE": 32.4,
       "sectorPeerCount": 32
     },
@@ -9420,7 +9420,7 @@
       "chg6m": 1.7,
       "chg1y": -5.3,
       "volRatio": 1.5,
-      "peRatio": 22.8,
+      "peRatio": 23.1,
       "sector": "Consumer Cyclical",
       "industry": "Home Improvement Retail",
       "pegRatio": 239.93,
@@ -9451,7 +9451,7 @@
       ],
       "valuationLabel": "Fair",
       "peVsSectorPct": 0.0,
-      "sectorMedianPE": 22.8,
+      "sectorMedianPE": 23.1,
       "sectorPeerCount": 3
     },
     {
@@ -9470,7 +9470,7 @@
       "chg6m": 8.2,
       "chg1y": 21.5,
       "volRatio": 0.95,
-      "peRatio": 46.2,
+      "peRatio": 48.8,
       "sector": "Consumer Defensive",
       "industry": "Discount Stores",
       "pegRatio": 3.5,
@@ -9500,8 +9500,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 1.8,
-      "sectorMedianPE": 45.4,
+      "peVsSectorPct": 12.7,
+      "sectorMedianPE": 43.3,
       "sectorPeerCount": 3
     },
     {
@@ -9570,7 +9570,7 @@
       "chg6m": -45.0,
       "chg1y": 95.1,
       "volRatio": 0.79,
-      "peRatio": 49.4,
+      "peRatio": 99.5,
       "sector": "Technology",
       "industry": "Semiconductors",
       "pegRatio": 16.97,
@@ -9588,7 +9588,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 52.5,
+      "peVsSectorPct": 207.1,
       "sectorMedianPE": 32.4,
       "sectorPeerCount": 32
     },
@@ -9615,9 +9615,15 @@
       "dividendYield": 0.28,
       "marketCap": 203025842176,
       "score": 3.4,
-      "newsSentiment": 0.09,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.22,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Why GE Vernova Powered Higher Today, And Why The AI Infrastructure Market Remains in Growth Mode",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/16/why-ge-vernova-powered-higher-today-and-why-the-ai-infrastructure-market-remains-in-growth-mode/",
+          "sentiment": 0.38
+        },
         {
           "title": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today\u2019s Market",
           "publisher": "Barrons.com",
@@ -9629,17 +9635,11 @@
           "publisher": "Investor's Business Daily",
           "link": "https://www.investors.com/news/ai-infrastructure-stocks-power-up-ge-vernova-bloom-energy-caterpillar/?src=A00220&yptr=yahoo",
           "sentiment": 0.27
-        },
-        {
-          "title": "GE Vernova Doubles Its Dividend for the Second Time in 12 Months",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/16/ge-vernova-doubles-its-dividend-for-the-second-time-in-12-months/",
-          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -69.2,
-      "sectorMedianPE": 65.3,
+      "peVsSectorPct": -70.8,
+      "sectorMedianPE": 69.0,
       "sectorPeerCount": 4
     },
     {
@@ -9658,7 +9658,7 @@
       "chg6m": -17.8,
       "chg1y": -26.3,
       "volRatio": 1.89,
-      "peRatio": 35.1,
+      "peRatio": 34.3,
       "sector": "Technology",
       "industry": "Software - Application",
       "pegRatio": 0.73,
@@ -9688,7 +9688,7 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 8.3,
+      "peVsSectorPct": 5.9,
       "sectorMedianPE": 32.4,
       "sectorPeerCount": 32
     },
@@ -9708,7 +9708,7 @@
       "chg6m": -32.6,
       "chg1y": 149.5,
       "volRatio": 0.71,
-      "peRatio": 109.1,
+      "peRatio": 116.4,
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
       "pegRatio": 0.05,
@@ -9738,8 +9738,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 67.1,
-      "sectorMedianPE": 65.3,
+      "peVsSectorPct": 68.8,
+      "sectorMedianPE": 69.0,
       "sectorPeerCount": 4
     },
     {
@@ -9758,7 +9758,7 @@
       "chg6m": -7.9,
       "chg1y": 11.5,
       "volRatio": 1.08,
-      "peRatio": 38.7,
+      "peRatio": 38.5,
       "sector": "Technology",
       "industry": "Semiconductors",
       "pegRatio": 0.85,
@@ -9782,7 +9782,7 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 19.4,
+      "peVsSectorPct": 18.8,
       "sectorMedianPE": 32.4,
       "sectorPeerCount": 32
     },
@@ -9932,8 +9932,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 839.4,
-      "sectorMedianPE": 65.3,
+      "peVsSectorPct": 789.6,
+      "sectorMedianPE": 69.0,
       "sectorPeerCount": 4
     },
     {
@@ -10032,8 +10032,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 1671.9,
-      "sectorMedianPE": 22.8,
+      "peVsSectorPct": 1648.9,
+      "sectorMedianPE": 23.1,
       "sectorPeerCount": 3
     },
     {
@@ -10418,7 +10418,7 @@
       "chg6m": 1.5,
       "chg1y": 4.1,
       "volRatio": 0.93,
-      "peRatio": 45.4,
+      "peRatio": 43.3,
       "sector": "Consumer Defensive",
       "industry": "Discount Stores",
       "pegRatio": 2.09,
@@ -10449,7 +10449,7 @@
       ],
       "valuationLabel": "Fair",
       "peVsSectorPct": 0.0,
-      "sectorMedianPE": 45.4,
+      "sectorMedianPE": 43.3,
       "sectorPeerCount": 3
     },
     {
@@ -11132,8 +11132,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -67.1,
-      "sectorMedianPE": 65.3,
+      "peVsSectorPct": -68.8,
+      "sectorMedianPE": 69.0,
       "sectorPeerCount": 4
     },
     {
@@ -11152,7 +11152,7 @@
       "chg6m": -40.8,
       "chg1y": 20.9,
       "volRatio": 0.79,
-      "peRatio": 35.3,
+      "peRatio": 35.4,
       "sector": "Technology",
       "industry": "Semiconductor Equipment & Materials",
       "pegRatio": 1.91,
@@ -11182,7 +11182,7 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 9.0,
+      "peVsSectorPct": 9.3,
       "sectorMedianPE": 32.4,
       "sectorPeerCount": 32
     },
@@ -11226,8 +11226,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -39.9,
-      "sectorMedianPE": 45.4,
+      "peVsSectorPct": -37.0,
+      "sectorMedianPE": 43.3,
       "sectorPeerCount": 3
     },
     {
@@ -11530,7 +11530,7 @@
       "chg6m": 85.4,
       "chg1y": 137.0,
       "volRatio": 0.68,
-      "peRatio": 93.5,
+      "peRatio": 113.9,
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "pegRatio": 1.04,
@@ -11560,7 +11560,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 188.6,
+      "peVsSectorPct": 251.5,
       "sectorMedianPE": 32.4,
       "sectorPeerCount": 32
     },
@@ -11767,7 +11767,7 @@
     "costPerContract": 657.0
   },
   "market": {
-    "asOf": "2026-12-16T22:07:06.411152+00:00",
+    "asOf": "2026-12-16T22:18:34.215248+00:00",
     "gauges": [
       {
         "key": "qqq",
