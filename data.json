@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:07:27.418958+00:00",
+  "generated_at": "2026-12-17T22:59:16.733117+00:00",
   "source": "yfinance (unofficial, free, EOD)",
   "trades": [
     {
@@ -176,26 +176,14 @@
         "expiryOI": 840578
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.14,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.64,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
           "title": "Why Microsoft could be the 'best cybersecurity company in the world'",
           "publisher": "Yahoo Finance Video",
           "link": "https://finance.yahoo.com/video/why-microsoft-could-be-the-best-cybersecurity-company-in-the-world-194827189.html",
           "sentiment": 0.64
-        },
-        {
-          "title": "Market Chatter: Microsoft Omits Copilot Paid Seat Count Amid Slowing Growth",
-          "publisher": "MT Newswires",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-microsoft-omits-copilot-181340287.html",
-          "sentiment": 0.38
-        },
-        {
-          "title": "Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/forget-oracle-iren-has-more-to-lose-if-microsoft-keeps-handing-back-gpus?ref=yahoofinance&tlnk=yf-261217-6ccpp6qf",
-          "sentiment": -0.6
         }
       ],
       "volRegime": "Fair",
@@ -296,6 +284,12 @@
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
+          "title": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
+          "publisher": "Yahoo Finance Video",
+          "link": "https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html",
+          "sentiment": 0.0
+        },
+        {
           "title": "Sen. Banks calls for Department of Justice to investigate Nvidia CEO Jensen Huang",
           "publisher": "Yahoo Finance",
           "link": "https://finance.yahoo.com/technology/article/sen-banks-calls-for-department-of-justice-to-investigate-nvidia-ceo-jensen-huang-181551756.html",
@@ -306,12 +300,6 @@
           "publisher": "Yahoo Finance Video",
           "link": "https://finance.yahoo.com/video/could-nvidia-be-dead-money-for-a-while-181234305.html",
           "sentiment": -0.65
-        },
-        {
-          "title": "Lutnick: Nvidia and AMD can't be let 'off the hook' over chip exports",
-          "publisher": "Yahoo Finance Video",
-          "link": "https://finance.yahoo.com/video/lutnick-nvidia-and-amd-cant-be-let-off-the-hook-over-chip-exports-172729963.html",
-          "sentiment": 0.0
         }
       ],
       "volRegime": "Cheap",
@@ -524,9 +512,15 @@
         "expiryOI": 467731
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.41,
+      "newsSentiment": 0.28,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Deepwater\u2019s Munster Shifts From \u2018Cautious To Cautiously Optimistic\u2019 On Alphabet As Google Clamps Down On Rival AI Agents",
+          "publisher": "Stocktwits",
+          "link": "https://stocktwits.com/news-articles/markets/equity/deepwater-s-munster-shifts-from-cautious-to-cautiously-optimistic-on-alphabet-as-google-clamps-down-on-rival-ai-agents/cNdcurFRa2x",
+          "sentiment": 0.0
+        },
         {
           "title": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today\u2019s Market",
           "publisher": "Barrons.com",
@@ -1816,7 +1810,7 @@
         "expiryOI": 11593
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.02,
+      "newsSentiment": 0.09,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
@@ -1826,16 +1820,16 @@
           "sentiment": -0.4
         },
         {
-          "title": "Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon",
-          "publisher": "TipRanks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sells-1-4m-190000698.html",
-          "sentiment": 0.18
+          "title": "63-Year-Olds Who Want to Retire Soon Have to Solve Their 2,600% Palantir Problem First",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/17/63-year-olds-who-want-to-retire-soon-have-to-solve-their-2600-palantir-problem-first/",
+          "sentiment": -0.15
         },
         {
-          "title": "Michael Burry Calls Palantir \u2018a Bubble Stock With a Cult Following\u2019 and Is Betting Against It. Shares Have Climbed 44% in Six Months",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/17/michael-burry-calls-palantir-a-bubble-stock-with-a-cult-following-and-is-betting-against-it-shares-have-climbed-44-in-six-months/",
-          "sentiment": 0.3
+          "title": "Palantir Soars 6% in AI Rally as Karp Says Sovereign AI Copycats\u2019 Products \u201cWill Never Work\u201d",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/palantir-soars-6-in-ai-rally-as-karp-says-sovereign-ai-copycats-products-will-never-work?ref=yahoofinance&tlnk=yf-261217-x958wj2w",
+          "sentiment": 0.83
         }
       ],
       "volRegime": "Cheap",
@@ -2042,9 +2036,15 @@
         "expiryOI": 17332
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.33,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": 0.11,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Dell Technologies (DELL) Senate Testimony Exposed AI Server Export Channels And Looming Indictments",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/technology/ai/articles/dell-technologies-dell-senate-testimony-221307684.html",
+          "sentiment": -0.2
+        },
         {
           "title": "The Call Dell Technologies (DELL) Bulls Got Right Before A 155% Rally",
           "publisher": "Simply Wall St.",
@@ -2056,12 +2056,6 @@
           "publisher": "GuruFocus.com",
           "link": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-stocks-jump-8-175210915.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "Broadcom vs. Dell Technologies: WhichTech Giant Is Seeing More Revenue Growth from AI?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/coverage/charts/2026/12/17/broadcom-vs-dell-technologies-whichtech-giant-is-seeing-more-revenue-growth-from-ai/",
-          "sentiment": 0.44
         }
       ],
       "volRegime": "Cheap",
@@ -2732,9 +2726,15 @@
         "expiryOI": 6553
       },
       "potIsProfitProb": true,
-      "newsSentiment": -0.42,
+      "newsSentiment": -0.21,
       "newsSentimentLabel": "Negative",
       "newsHeadlines": [
+        {
+          "title": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
+          "publisher": "Yahoo Finance Video",
+          "link": "https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html",
+          "sentiment": 0.0
+        },
         {
           "title": "Ex-Cisco CEO John Chambers Sees Up to 40% Odds of a 2027 Recession",
           "publisher": "24/7 Wall St.",
@@ -3356,7 +3356,7 @@
         "expiryOI": 497346
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.01,
+      "newsSentiment": -0.14,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
@@ -3370,12 +3370,6 @@
           "publisher": "Yahoo Finance",
           "link": "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "If You Buy Broadcom (AVGO) Stock Below $400 Per Share, Could It Make You a Millionaire?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/17/if-buy-broadcom-avgo-stock-below-usd400-per-share-make-you-millionaire/",
-          "sentiment": 0.3
         }
       ],
       "volRegime": "Cheap",
@@ -3604,8 +3598,8 @@
         "expiryOI": 571971
       },
       "potIsProfitProb": false,
-      "newsSentiment": -0.12,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.18,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
           "title": "Anthropic in talks to buy $17 billion in Nvidia chips",
@@ -3614,16 +3608,16 @@
           "sentiment": 0.0
         },
         {
-          "title": "Stock Market Today: Dow Rips 1,057 Points Higher; Anthropic Thrusts To New Highs (Live Coverage)",
+          "title": "For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100",
           "publisher": "Investor's Business Daily",
-          "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-howard-lutnick-micron-stock-mu-earnings/?src=A00220&yptr=yahoo",
+          "link": "https://www.investors.com/news/sp-500-nasdaq-anthropic-coreweave-cheniere-energy-roivant/?src=A00220&yptr=yahoo",
           "sentiment": 0.0
         },
         {
-          "title": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile",
-          "publisher": "Barrons.com",
-          "link": "https://www.barrons.com/articles/anthropic-ai-chips-nvidia-3e5439bb?siteid=yhoof2&yptr=yahoo",
-          "sentiment": -0.36
+          "title": "Anthropic\u2019s stuffed animal-loving Daniela Amodei becomes America\u2019s richest self-made woman",
+          "publisher": "NY Post",
+          "link": "https://nypost.com/2026/12/17/business/anthropics-stuffed-animal-loving-daniela-amodei-becomes-americas-richest-self-made-woman/",
+          "sentiment": 0.53
         }
       ],
       "volRegime": "Unknown",
@@ -3887,8 +3881,8 @@
         "expiryOI": 23136
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.08,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.21,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
           "title": "Lutnick: Nvidia and AMD can't be let 'off the hook' over chip exports",
@@ -3897,16 +3891,16 @@
           "sentiment": 0.0
         },
         {
+          "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/17/cloudflare-just-delivered-great-news-for-intel-amd-and-arm/",
+          "sentiment": 0.62
+        },
+        {
           "title": "NVDA vs AMD: valuation comparison after NVDA\u2019s 37% pullback",
           "publisher": "Investing.com",
           "link": "https://finance.yahoo.com/markets/stocks/articles/nvda-vs-amd-valuation-comparison-201528625.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "Advanced Micro Devices (AMD) Stock Still Looks Undervalued Despite Its 235% Run",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-stock-201025102.html",
-          "sentiment": 0.25
         }
       ],
       "volRegime": "Cheap",
@@ -4031,8 +4025,8 @@
         "expiryOI": 23371
       },
       "potIsProfitProb": false,
-      "newsSentiment": -0.15,
-      "newsSentimentLabel": "Negative",
+      "newsSentiment": -0.01,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
           "title": "Tesla faces Robotaxi setback with crash in Round Rock, Texas",
@@ -4041,16 +4035,16 @@
           "sentiment": -0.4
         },
         {
+          "title": "Elon Musk says owning a Tesla, or any car, will soon be optional",
+          "publisher": "TheStreet",
+          "link": "https://www.thestreet.com/investing/stocks/elon-musk-says-owning-a-tesla-or-any-car-will-soon-be-optional",
+          "sentiment": 0.0
+        },
+        {
           "title": "Musk Promises 2027 \u201cWill Be Even Wilder.\u201d Tesla\u2019s Robotaxi Now Has to Show Up in Its Revenue",
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/musk-promises-2027-will-be-even-wilder-teslas-robotaxi-now-has-to-show-up-in-its-revenue?ref=yahoofinance&tlnk=yf-261217-mcfgjvmj",
           "sentiment": 0.38
-        },
-        {
-          "title": "Stellantis Plans to Idle North American Production Plants. Should Tesla, Rivian, or Lucid Investors Worry?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/17/stellantis-plans-to-idle-north-american-production-plants-should-tesla-rivian-or-lucid-investors-worry/",
-          "sentiment": -0.44
         }
       ],
       "volRegime": "Cheap",
@@ -4159,9 +4153,15 @@
         "expiryOI": 999359
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.41,
+      "newsSentiment": 0.28,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Deepwater\u2019s Munster Shifts From \u2018Cautious To Cautiously Optimistic\u2019 On Alphabet As Google Clamps Down On Rival AI Agents",
+          "publisher": "Stocktwits",
+          "link": "https://stocktwits.com/news-articles/markets/equity/deepwater-s-munster-shifts-from-cautious-to-cautiously-optimistic-on-alphabet-as-google-clamps-down-on-rival-ai-agents/cNdcurFRa2x",
+          "sentiment": 0.0
+        },
         {
           "title": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today\u2019s Market",
           "publisher": "Barrons.com",
@@ -4273,16 +4273,16 @@
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
+          "title": "What Is Driving Sandisk (SNDK) Higher On Renewed US China Chip Talks?",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/driving-sandisk-sndk-higher-renewed-221153229.html",
+          "sentiment": 0.0
+        },
+        {
           "title": "SanDisk Rises 6% Despite Wells Fargo Slashing Its Price Target to $100 From $163, as Memory Stocks Rally Ahead of Micron\u2019s Report",
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/17/sandisk-rises-6-despite-wells-fargo-slashing-its-price-target-to-100-from-163-as-memory-stocks-rally-ahead-of-microns-report/",
           "sentiment": 0.55
-        },
-        {
-          "title": "Cloud AI Needs \u201can Increasing Amount\u201d of NAND \u201cas Models Get Bigger,\u201d Says Sandisk\u2019s CEO. Every Bigger Model Grows Sandisk",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/cloud-ai-needs-an-increasing-amount-of-nand-as-models-get-bigger-says-sandisks-ceo-every-bigger-model-grows-sandisk?ref=yahoofinance&tlnk=yf-261217-pwxgrhwc",
-          "sentiment": 0.0
         }
       ],
       "volRegime": "Cheap",
@@ -4379,9 +4379,15 @@
         "expiryOI": 1655690
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.27,
+      "newsSentiment": 0.3,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/17/cloudflare-just-delivered-great-news-for-intel-amd-and-arm/",
+          "sentiment": 0.62
+        },
         {
           "title": "Intel picks Bechtel for EPC role on $20B Arizona semiconductor fab project",
           "publisher": "Construction Dive",
@@ -4393,12 +4399,6 @@
           "publisher": "Simply Wall St.",
           "link": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-could-33-210945856.html",
           "sentiment": -0.19
-        },
-        {
-          "title": "Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here\u2019s Why Wall Street Isn\u2019t Convinced",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/17/intel-is-up-49-this-year-but-has-only-14-buy-ratings-heres-why-wall-street-isnt-convinced/",
-          "sentiment": 0.55
         }
       ],
       "volRegime": "Cheap",
@@ -4617,9 +4617,15 @@
         "expiryOI": 81971
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.58,
+      "newsSentiment": 0.36,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "2 Weight-Loss Drug Stocks to Buy That Aren't Eli Lilly or Novo Nordisk",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/17/2-weight-loss-drug-stocks-to-buy-that-arent-eli-lilly-or-novo-nordisk/",
+          "sentiment": 0.0
+        },
         {
           "title": "Eli Lilly Is Trying to Disrupt Its Own Business. Here's Why That's Great News for Investors",
           "publisher": "Motley Fool",
@@ -4631,12 +4637,6 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/coverage/charts/2026/12/17/eli-lilly-vs-pfizer-which-pharma-giant-is-seeing-the-better-revenue-trend/",
           "sentiment": 0.44
-        },
-        {
-          "title": "LLY Secures EU Approval for Foundayo in Obesity and Type 2 Diabetes",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/healthcare/articles/lly-secures-eu-approval-foundayo-110800491.html",
-          "sentiment": 0.66
         }
       ],
       "volRegime": "Rich",
@@ -6143,9 +6143,15 @@
         "expiryOI": 259329
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.02,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.35,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Better Dividend Stock for Retirees: Qualcomm vs. Cummins",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-qualcomm-vs-cummins?ref=yahoofinancedividend&tlnk=yf-261217-6pxr5ppv",
+          "sentiment": 0.44
+        },
         {
           "title": "Qualcomm Climbs 6% as Chip Rally Extends on Trump\u2019s Reported Offer to Export More Chips to China",
           "publisher": "TIKR",
@@ -6157,12 +6163,6 @@
           "publisher": "Trefis",
           "link": "https://www.trefis.com/stock/qcom/articles/635925/what-is-driving-qualcomm-stock/2026-12-17",
           "sentiment": 0.0
-        },
-        {
-          "title": "Qualcomm Is Caught Between Patent Cash and a Smartphone Slump. Buy, Sell, or Hold the Stock?",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/17/qualcomm-is-caught-between-patent-cash-and-a-smartphone-slump-buy-sell-or-hold-the-stock/",
-          "sentiment": -0.54
         }
       ],
       "volRegime": "Cheap",
@@ -6271,9 +6271,15 @@
         "expiryOI": 5058
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.29,
+      "newsSentiment": 0.19,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Exxon Mobil Holdings (XOM) Ascends But Remains Behind Market: Some Facts to Note",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/exxon-mobil-holdings-xom-ascends-214504966.html",
+          "sentiment": 0.0
+        },
         {
           "title": "ExxonMobil Stocks Rise 1.9% After $13.85 Billion Papua LNG Gets Final Approval",
           "publisher": "GuruFocus.com",
@@ -6285,12 +6291,6 @@
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/17/exxon-mobils-20-billion-buyback-plan-could-face-more-pressure-than-its-dividend-as-oil-prices-fall/",
           "sentiment": 0.08
-        },
-        {
-          "title": "What Is Drawing Fresh Attention To ExxonMobil Holdings (XOM)?",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/energy/articles/drawing-fresh-attention-exxonmobil-holdings-160857202.html",
-          "sentiment": 0.32
         }
       ],
       "volRegime": "Fair",
@@ -6398,9 +6398,15 @@
         "expiryOI": 15374
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.15,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.29,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Coinbase Global vs. Mastercard: Which Financal Stock Has a Better Revenue Trend?",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/coverage/charts/2026/12/17/coinbase-global-vs-mastercard-which-financal-stock-has-a-better-revenue-trend/",
+          "sentiment": 0.44
+        },
         {
           "title": "Mastercard Is 22% of Bilionaire Chuck Akre\u2019s $4.4 Billion Portfolio After a 12% Trim",
           "publisher": "24/7 Wall St.",
@@ -6412,12 +6418,6 @@
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-payment-stock-161500958.html",
           "sentiment": 0.44
-        },
-        {
-          "title": "What Is Mastercard Building That Could Lift The Stock?",
-          "publisher": "Trefis",
-          "link": "https://www.trefis.com/stock/ma/articles/635768/what-is-mastercard-building-that-could-lift-the-stock/2026-12-17",
-          "sentiment": 0.0
         }
       ],
       "volRegime": "Rich",
@@ -6636,9 +6636,15 @@
         "expiryOI": 94876
       },
       "potIsProfitProb": true,
-      "newsSentiment": -0.03,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": -0.21,
+      "newsSentimentLabel": "Negative",
       "newsHeadlines": [
+        {
+          "title": "Goldman Sachs (GS) Increases Yet Falls Behind Market: What Investors Need to Know",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-gs-increases-yet-214503974.html",
+          "sentiment": 0.0
+        },
         {
           "title": "Cleveland-Cliffs Insiders Load Up on Battered Stock as Goldman Bets on a Comeback",
           "publisher": "Barrons.com",
@@ -6650,12 +6656,6 @@
           "publisher": "TheStreet",
           "link": "https://www.thestreet.com/investing/goldman-sachs-sees-twist-in-oil-supply-amid-hormuz-crisis",
           "sentiment": -0.62
-        },
-        {
-          "title": "Why Goldman Sachs Remains Bullish on SanDisk Corporation (SNDK)",
-          "publisher": "Insider Monkey",
-          "link": "https://finance.yahoo.com/technology/ai/articles/why-goldman-sachs-remains-bullish-172311493.html",
-          "sentiment": 0.54
         }
       ],
       "volRegime": "Fair",
@@ -7100,9 +7100,15 @@
         "expiryOI": 140276
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.22,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": 0.13,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Shopify (SHOP) Stock Sinks As Market Gains: What You Should Know",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-stock-sinks-market-214504226.html",
+          "sentiment": -0.27
+        },
         {
           "title": "Shopify is Overvalued at 11.37X P/S: Buy, Sell or Hold the Stock?",
           "publisher": "Zacks",
@@ -7114,12 +7120,6 @@
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/the-first-black-friday-in-the-agentic-era-shopify-just-gained-14-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261217-2vxcf63r",
           "sentiment": 0.67
-        },
-        {
-          "title": "Cathie Wood\u2019s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP",
-          "publisher": "Stocktwits",
-          "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-absi-stock-for-a-second-day-offloads-nvda-amzn-meta-pltr-shop/cNdcRjmRacO",
-          "sentiment": 0.0
         }
       ],
       "volRegime": "Cheap",
@@ -7245,12 +7245,6 @@
           "title": "Investors Heavily Search CocaCola Company (The) (KO): Here is What You Need to Know",
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-cocacola-company-130004792.html",
-          "sentiment": 0.0
-        },
-        {
-          "title": "What Could Send Coca-Cola Stock Higher?",
-          "publisher": "Trefis",
-          "link": "https://www.trefis.com/stock/ko/articles/635777/what-could-send-coca-cola-stock-higher/2026-12-17",
           "sentiment": 0.0
         }
       ],
@@ -7842,9 +7836,15 @@
         "expiryOI": 24930
       },
       "potIsProfitProb": true,
-      "newsSentiment": -0.13,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.32,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Coinbase Global vs. Mastercard: Which Financal Stock Has a Better Revenue Trend?",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/coverage/charts/2026/12/17/coinbase-global-vs-mastercard-which-financal-stock-has-a-better-revenue-trend/",
+          "sentiment": 0.44
+        },
         {
           "title": "Coinbase lists 57 stock perpetual futures for US traders, adds seven abroad",
           "publisher": "Cryptonews",
@@ -7856,12 +7856,6 @@
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/crypto/articles/robinhood-seeks-bank-charter-gain-121900140.html",
           "sentiment": 0.53
-        },
-        {
-          "title": "Coinbase Sinks 19% in a Week to a 52-Week Low as Bitcoin Slides. Dead Money, or Due for a Bounce?",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/coinbase-sinks-19-in-a-week-to-a-52-week-low-as-bitcoin-slides-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261217-29rv3q68",
-          "sentiment": -0.91
         }
       ],
       "volRegime": "Fair",
@@ -8511,26 +8505,14 @@
       "dividendYield": 0.93,
       "marketCap": 3261584637952,
       "score": 4.7,
-      "newsSentiment": 0.14,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.64,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
           "title": "Why Microsoft could be the 'best cybersecurity company in the world'",
           "publisher": "Yahoo Finance Video",
           "link": "https://finance.yahoo.com/video/why-microsoft-could-be-the-best-cybersecurity-company-in-the-world-194827189.html",
           "sentiment": 0.64
-        },
-        {
-          "title": "Market Chatter: Microsoft Omits Copilot Paid Seat Count Amid Slowing Growth",
-          "publisher": "MT Newswires",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-microsoft-omits-copilot-181340287.html",
-          "sentiment": 0.38
-        },
-        {
-          "title": "Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/forget-oracle-iren-has-more-to-lose-if-microsoft-keeps-handing-back-gpus?ref=yahoofinance&tlnk=yf-261217-6ccpp6qf",
-          "sentiment": -0.6
         }
       ],
       "valuationLabel": "Cheap",
@@ -8565,6 +8547,12 @@
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
+          "title": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
+          "publisher": "Yahoo Finance Video",
+          "link": "https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html",
+          "sentiment": 0.0
+        },
+        {
           "title": "Sen. Banks calls for Department of Justice to investigate Nvidia CEO Jensen Huang",
           "publisher": "Yahoo Finance",
           "link": "https://finance.yahoo.com/technology/article/sen-banks-calls-for-department-of-justice-to-investigate-nvidia-ceo-jensen-huang-181551756.html",
@@ -8575,12 +8563,6 @@
           "publisher": "Yahoo Finance Video",
           "link": "https://finance.yahoo.com/video/could-nvidia-be-dead-money-for-a-while-181234305.html",
           "sentiment": -0.65
-        },
-        {
-          "title": "Lutnick: Nvidia and AMD can't be let 'off the hook' over chip exports",
-          "publisher": "Yahoo Finance Video",
-          "link": "https://finance.yahoo.com/video/lutnick-nvidia-and-amd-cant-be-let-off-the-hook-over-chip-exports-172729963.html",
-          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Cheap",
@@ -8661,9 +8643,15 @@
       "dividendYield": 0.34,
       "marketCap": 3384415354880,
       "score": 3.4,
-      "newsSentiment": 0.41,
+      "newsSentiment": 0.28,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Deepwater\u2019s Munster Shifts From \u2018Cautious To Cautiously Optimistic\u2019 On Alphabet As Google Clamps Down On Rival AI Agents",
+          "publisher": "Stocktwits",
+          "link": "https://stocktwits.com/news-articles/markets/equity/deepwater-s-munster-shifts-from-cautious-to-cautiously-optimistic-on-alphabet-as-google-clamps-down-on-rival-ai-agents/cNdcurFRa2x",
+          "sentiment": 0.0
+        },
         {
           "title": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today\u2019s Market",
           "publisher": "Barrons.com",
@@ -9173,7 +9161,7 @@
       "dividendYield": 0.0,
       "marketCap": 469370142720,
       "score": 7.9,
-      "newsSentiment": 0.02,
+      "newsSentiment": 0.09,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
@@ -9183,16 +9171,16 @@
           "sentiment": -0.4
         },
         {
-          "title": "Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon",
-          "publisher": "TipRanks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sells-1-4m-190000698.html",
-          "sentiment": 0.18
+          "title": "63-Year-Olds Who Want to Retire Soon Have to Solve Their 2,600% Palantir Problem First",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/17/63-year-olds-who-want-to-retire-soon-have-to-solve-their-2600-palantir-problem-first/",
+          "sentiment": -0.15
         },
         {
-          "title": "Michael Burry Calls Palantir \u2018a Bubble Stock With a Cult Following\u2019 and Is Betting Against It. Shares Have Climbed 44% in Six Months",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/17/michael-burry-calls-palantir-a-bubble-stock-with-a-cult-following-and-is-betting-against-it-shares-have-climbed-44-in-six-months/",
-          "sentiment": 0.3
+          "title": "Palantir Soars 6% in AI Rally as Karp Says Sovereign AI Copycats\u2019 Products \u201cWill Never Work\u201d",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/palantir-soars-6-in-ai-rally-as-karp-says-sovereign-ai-copycats-products-will-never-work?ref=yahoofinance&tlnk=yf-261217-x958wj2w",
+          "sentiment": 0.83
         }
       ],
       "valuationLabel": "Rich",
@@ -9267,9 +9255,15 @@
       "dividendYield": 0.78,
       "marketCap": 218086621184,
       "score": 3.8,
-      "newsSentiment": 0.33,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": 0.11,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Dell Technologies (DELL) Senate Testimony Exposed AI Server Export Channels And Looming Indictments",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/technology/ai/articles/dell-technologies-dell-senate-testimony-221307684.html",
+          "sentiment": -0.2
+        },
         {
           "title": "The Call Dell Technologies (DELL) Bulls Got Right Before A 155% Rally",
           "publisher": "Simply Wall St.",
@@ -9281,12 +9275,6 @@
           "publisher": "GuruFocus.com",
           "link": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-stocks-jump-8-175210915.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "Broadcom vs. Dell Technologies: WhichTech Giant Is Seeing More Revenue Growth from AI?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/coverage/charts/2026/12/17/broadcom-vs-dell-technologies-whichtech-giant-is-seeing-more-revenue-growth-from-ai/",
-          "sentiment": 0.44
         }
       ],
       "valuationLabel": "Cheap",
@@ -9585,9 +9573,15 @@
       "dividendYield": 1.4,
       "marketCap": 493673349120,
       "score": 7.1,
-      "newsSentiment": -0.42,
+      "newsSentiment": -0.21,
       "newsSentimentLabel": "Negative",
       "newsHeadlines": [
+        {
+          "title": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
+          "publisher": "Yahoo Finance Video",
+          "link": "https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html",
+          "sentiment": 0.0
+        },
         {
           "title": "Ex-Cisco CEO John Chambers Sees Up to 40% Odds of a 2027 Recession",
           "publisher": "24/7 Wall St.",
@@ -9823,7 +9817,7 @@
       "dividendYield": 0.8,
       "marketCap": 1857180663808,
       "score": 6.5,
-      "newsSentiment": 0.01,
+      "newsSentiment": -0.14,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
@@ -9837,12 +9831,6 @@
           "publisher": "Yahoo Finance",
           "link": "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "If You Buy Broadcom (AVGO) Stock Below $400 Per Share, Could It Make You a Millionaire?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/17/if-buy-broadcom-avgo-stock-below-usd400-per-share-make-you-millionaire/",
-          "sentiment": 0.3
         }
       ],
       "valuationLabel": "Fair",
@@ -10023,8 +10011,8 @@
       "dividendYield": 0.0,
       "marketCap": 839416152064,
       "score": 3.0,
-      "newsSentiment": 0.08,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.21,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
           "title": "Lutnick: Nvidia and AMD can't be let 'off the hook' over chip exports",
@@ -10033,16 +10021,16 @@
           "sentiment": 0.0
         },
         {
+          "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/17/cloudflare-just-delivered-great-news-for-intel-amd-and-arm/",
+          "sentiment": 0.62
+        },
+        {
           "title": "NVDA vs AMD: valuation comparison after NVDA\u2019s 37% pullback",
           "publisher": "Investing.com",
           "link": "https://finance.yahoo.com/markets/stocks/articles/nvda-vs-amd-valuation-comparison-201528625.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "Advanced Micro Devices (AMD) Stock Still Looks Undervalued Despite Its 235% Run",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-stock-201025102.html",
-          "sentiment": 0.25
         }
       ],
       "valuationLabel": "Rich",
@@ -10073,8 +10061,8 @@
       "dividendYield": 0.0,
       "marketCap": 1486355562496,
       "score": 3.0,
-      "newsSentiment": -0.15,
-      "newsSentimentLabel": "Negative",
+      "newsSentiment": -0.01,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
           "title": "Tesla faces Robotaxi setback with crash in Round Rock, Texas",
@@ -10083,16 +10071,16 @@
           "sentiment": -0.4
         },
         {
+          "title": "Elon Musk says owning a Tesla, or any car, will soon be optional",
+          "publisher": "TheStreet",
+          "link": "https://www.thestreet.com/investing/stocks/elon-musk-says-owning-a-tesla-or-any-car-will-soon-be-optional",
+          "sentiment": 0.0
+        },
+        {
           "title": "Musk Promises 2027 \u201cWill Be Even Wilder.\u201d Tesla\u2019s Robotaxi Now Has to Show Up in Its Revenue",
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/musk-promises-2027-will-be-even-wilder-teslas-robotaxi-now-has-to-show-up-in-its-revenue?ref=yahoofinance&tlnk=yf-261217-mcfgjvmj",
           "sentiment": 0.38
-        },
-        {
-          "title": "Stellantis Plans to Idle North American Production Plants. Should Tesla, Rivian, or Lucid Investors Worry?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/17/stellantis-plans-to-idle-north-american-production-plants-should-tesla-rivian-or-lucid-investors-worry/",
-          "sentiment": -0.44
         }
       ],
       "valuationLabel": "Rich",
@@ -10123,9 +10111,15 @@
       "dividendYield": 0.33,
       "marketCap": 3441336516608,
       "score": 3.4,
-      "newsSentiment": 0.41,
+      "newsSentiment": 0.28,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Deepwater\u2019s Munster Shifts From \u2018Cautious To Cautiously Optimistic\u2019 On Alphabet As Google Clamps Down On Rival AI Agents",
+          "publisher": "Stocktwits",
+          "link": "https://stocktwits.com/news-articles/markets/equity/deepwater-s-munster-shifts-from-cautious-to-cautiously-optimistic-on-alphabet-as-google-clamps-down-on-rival-ai-agents/cNdcurFRa2x",
+          "sentiment": 0.0
+        },
         {
           "title": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today\u2019s Market",
           "publisher": "Barrons.com",
@@ -10171,16 +10165,16 @@
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
+          "title": "What Is Driving Sandisk (SNDK) Higher On Renewed US China Chip Talks?",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/driving-sandisk-sndk-higher-renewed-221153229.html",
+          "sentiment": 0.0
+        },
+        {
           "title": "SanDisk Rises 6% Despite Wells Fargo Slashing Its Price Target to $100 From $163, as Memory Stocks Rally Ahead of Micron\u2019s Report",
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/17/sandisk-rises-6-despite-wells-fargo-slashing-its-price-target-to-100-from-163-as-memory-stocks-rally-ahead-of-microns-report/",
           "sentiment": 0.55
-        },
-        {
-          "title": "Cloud AI Needs \u201can Increasing Amount\u201d of NAND \u201cas Models Get Bigger,\u201d Says Sandisk\u2019s CEO. Every Bigger Model Grows Sandisk",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/cloud-ai-needs-an-increasing-amount-of-nand-as-models-get-bigger-says-sandisks-ceo-every-bigger-model-grows-sandisk?ref=yahoofinance&tlnk=yf-261217-pwxgrhwc",
-          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Cheap",
@@ -10211,9 +10205,15 @@
       "dividendYield": 0.0,
       "marketCap": 311405838336,
       "score": 2.8,
-      "newsSentiment": 0.27,
+      "newsSentiment": 0.3,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/17/cloudflare-just-delivered-great-news-for-intel-amd-and-arm/",
+          "sentiment": 0.62
+        },
         {
           "title": "Intel picks Bechtel for EPC role on $20B Arizona semiconductor fab project",
           "publisher": "Construction Dive",
@@ -10225,12 +10225,6 @@
           "publisher": "Simply Wall St.",
           "link": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-could-33-210945856.html",
           "sentiment": -0.19
-        },
-        {
-          "title": "Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here\u2019s Why Wall Street Isn\u2019t Convinced",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/17/intel-is-up-49-this-year-but-has-only-14-buy-ratings-heres-why-wall-street-isnt-convinced/",
-          "sentiment": 0.55
         }
       ]
     },
@@ -10303,9 +10297,15 @@
       "dividendYield": 0.6,
       "marketCap": 1180237168640,
       "score": 5.4,
-      "newsSentiment": 0.58,
+      "newsSentiment": 0.36,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "2 Weight-Loss Drug Stocks to Buy That Aren't Eli Lilly or Novo Nordisk",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/17/2-weight-loss-drug-stocks-to-buy-that-arent-eli-lilly-or-novo-nordisk/",
+          "sentiment": 0.0
+        },
         {
           "title": "Eli Lilly Is Trying to Disrupt Its Own Business. Here's Why That's Great News for Investors",
           "publisher": "Motley Fool",
@@ -10317,12 +10317,6 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/coverage/charts/2026/12/17/eli-lilly-vs-pfizer-which-pharma-giant-is-seeing-the-better-revenue-trend/",
           "sentiment": 0.44
-        },
-        {
-          "title": "LLY Secures EU Approval for Foundayo in Obesity and Type 2 Diabetes",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/healthcare/articles/lly-secures-eu-approval-foundayo-110800491.html",
-          "sentiment": 0.66
         }
       ],
       "valuationLabel": "Fair",
@@ -10941,9 +10935,15 @@
       "dividendYield": 2.34,
       "marketCap": 179770687488,
       "score": 3.4,
-      "newsSentiment": 0.02,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.35,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Better Dividend Stock for Retirees: Qualcomm vs. Cummins",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-qualcomm-vs-cummins?ref=yahoofinancedividend&tlnk=yf-261217-6pxr5ppv",
+          "sentiment": 0.44
+        },
         {
           "title": "Qualcomm Climbs 6% as Chip Rally Extends on Trump\u2019s Reported Offer to Export More Chips to China",
           "publisher": "TIKR",
@@ -10955,12 +10955,6 @@
           "publisher": "Trefis",
           "link": "https://www.trefis.com/stock/qcom/articles/635925/what-is-driving-qualcomm-stock/2026-12-17",
           "sentiment": 0.0
-        },
-        {
-          "title": "Qualcomm Is Caught Between Patent Cash and a Smartphone Slump. Buy, Sell, or Hold the Stock?",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/17/qualcomm-is-caught-between-patent-cash-and-a-smartphone-slump-buy-sell-or-hold-the-stock/",
-          "sentiment": -0.54
         }
       ],
       "valuationLabel": "Cheap",
@@ -10991,9 +10985,15 @@
       "dividendYield": 2.91,
       "marketCap": 612413669376,
       "score": 3.8,
-      "newsSentiment": 0.29,
+      "newsSentiment": 0.19,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Exxon Mobil Holdings (XOM) Ascends But Remains Behind Market: Some Facts to Note",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/exxon-mobil-holdings-xom-ascends-214504966.html",
+          "sentiment": 0.0
+        },
         {
           "title": "ExxonMobil Stocks Rise 1.9% After $13.85 Billion Papua LNG Gets Final Approval",
           "publisher": "GuruFocus.com",
@@ -11005,12 +11005,6 @@
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/17/exxon-mobils-20-billion-buyback-plan-could-face-more-pressure-than-its-dividend-as-oil-prices-fall/",
           "sentiment": 0.08
-        },
-        {
-          "title": "What Is Drawing Fresh Attention To ExxonMobil Holdings (XOM)?",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/energy/articles/drawing-fresh-attention-exxonmobil-holdings-160857202.html",
-          "sentiment": 0.32
         }
       ]
     },
@@ -11037,9 +11031,15 @@
       "dividendYield": 0.62,
       "marketCap": 562579439616,
       "score": 5.5,
-      "newsSentiment": 0.15,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.29,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Coinbase Global vs. Mastercard: Which Financal Stock Has a Better Revenue Trend?",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/coverage/charts/2026/12/17/coinbase-global-vs-mastercard-which-financal-stock-has-a-better-revenue-trend/",
+          "sentiment": 0.44
+        },
         {
           "title": "Mastercard Is 22% of Bilionaire Chuck Akre\u2019s $4.4 Billion Portfolio After a 12% Trim",
           "publisher": "24/7 Wall St.",
@@ -11051,12 +11051,6 @@
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-payment-stock-161500958.html",
           "sentiment": 0.44
-        },
-        {
-          "title": "What Is Mastercard Building That Could Lift The Stock?",
-          "publisher": "Trefis",
-          "link": "https://www.trefis.com/stock/ma/articles/635768/what-is-mastercard-building-that-could-lift-the-stock/2026-12-17",
-          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Rich",
@@ -11131,9 +11125,15 @@
       "dividendYield": 2.52,
       "marketCap": 234932862976,
       "score": 3.4,
-      "newsSentiment": -0.03,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": -0.21,
+      "newsSentimentLabel": "Negative",
       "newsHeadlines": [
+        {
+          "title": "Goldman Sachs (GS) Increases Yet Falls Behind Market: What Investors Need to Know",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-gs-increases-yet-214503974.html",
+          "sentiment": 0.0
+        },
         {
           "title": "Cleveland-Cliffs Insiders Load Up on Battered Stock as Goldman Bets on a Comeback",
           "publisher": "Barrons.com",
@@ -11145,12 +11145,6 @@
           "publisher": "TheStreet",
           "link": "https://www.thestreet.com/investing/goldman-sachs-sees-twist-in-oil-supply-amid-hormuz-crisis",
           "sentiment": -0.62
-        },
-        {
-          "title": "Why Goldman Sachs Remains Bullish on SanDisk Corporation (SNDK)",
-          "publisher": "Insider Monkey",
-          "link": "https://finance.yahoo.com/technology/ai/articles/why-goldman-sachs-remains-bullish-172311493.html",
-          "sentiment": 0.54
         }
       ],
       "valuationLabel": "Cheap",
@@ -11331,9 +11325,15 @@
       "dividendYield": 0.0,
       "marketCap": 214373171200,
       "score": 7.9,
-      "newsSentiment": 0.22,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": 0.13,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Shopify (SHOP) Stock Sinks As Market Gains: What You Should Know",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-stock-sinks-market-214504226.html",
+          "sentiment": -0.27
+        },
         {
           "title": "Shopify is Overvalued at 11.37X P/S: Buy, Sell or Hold the Stock?",
           "publisher": "Zacks",
@@ -11345,12 +11345,6 @@
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/the-first-black-friday-in-the-agentic-era-shopify-just-gained-14-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261217-2vxcf63r",
           "sentiment": 0.67
-        },
-        {
-          "title": "Cathie Wood\u2019s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP",
-          "publisher": "Stocktwits",
-          "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-absi-stock-for-a-second-day-offloads-nvda-amzn-meta-pltr-shop/cNdcRjmRacO",
-          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Rich",
@@ -11394,12 +11388,6 @@
           "title": "Investors Heavily Search CocaCola Company (The) (KO): Here is What You Need to Know",
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-cocacola-company-130004792.html",
-          "sentiment": 0.0
-        },
-        {
-          "title": "What Could Send Coca-Cola Stock Higher?",
-          "publisher": "Trefis",
-          "link": "https://www.trefis.com/stock/ko/articles/635777/what-could-send-coca-cola-stock-higher/2026-12-17",
           "sentiment": 0.0
         }
       ],
@@ -11623,9 +11611,15 @@
       "dividendYield": 0.0,
       "marketCap": 24588580864,
       "score": 2.2,
-      "newsSentiment": -0.13,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.32,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Coinbase Global vs. Mastercard: Which Financal Stock Has a Better Revenue Trend?",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/coverage/charts/2026/12/17/coinbase-global-vs-mastercard-which-financal-stock-has-a-better-revenue-trend/",
+          "sentiment": 0.44
+        },
         {
           "title": "Coinbase lists 57 stock perpetual futures for US traders, adds seven abroad",
           "publisher": "Cryptonews",
@@ -11637,12 +11631,6 @@
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/crypto/articles/robinhood-seeks-bank-charter-gain-121900140.html",
           "sentiment": 0.53
-        },
-        {
-          "title": "Coinbase Sinks 19% in a Week to a 52-Week Low as Bitcoin Slides. Dead Money, or Due for a Bounce?",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/coinbase-sinks-19-in-a-week-to-a-52-week-low-as-bitcoin-slides-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261217-29rv3q68",
-          "sentiment": -0.91
         }
       ]
     },
@@ -11899,7 +11887,7 @@
     "costPerContract": 648.0
   },
   "market": {
-    "asOf": "2026-12-17T22:07:27.418944+00:00",
+    "asOf": "2026-12-17T22:59:16.733106+00:00",
     "gauges": [
       {
         "key": "qqq",
