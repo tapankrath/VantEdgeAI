@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:07:27.462309+00:00",
+  "generated_at": "2026-12-25T17:07:06.458904+00:00",
   "source": "yfinance (unofficial, free, EOD)",
   "trades": [
     {
@@ -216,26 +216,26 @@
         "expiryOI": 9971
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.25,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": 0.02,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
-          "title": "Azure Acceleration Strengthens Microsoft Corp.\u2019s (MSFT) Performance",
-          "publisher": "Insider Monkey",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/azure-acceleration-strengthens-microsoft-corp-145045677.html",
-          "sentiment": 0.46
+          "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h",
+          "sentiment": 0.0
         },
         {
-          "title": "6% of Households Pay for AI, PNC Says. That\u2019s \u201cDoubling Every 11 Months.\u201d Alphabet and Microsoft Have Room to Sell",
+          "title": "Satya Nadella: Cyber Defense Will Be \u201ca Permanent Tax on the World.\u201d Who Collects: Microsoft or Palo Alto?",
           "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/6-of-households-pay-for-ai-pnc-says-thats-doubling-every-11-months-alphabet-and-microsoft-have-room-to-sell?ref=yahoofinance&tlnk=yf-261225-3xpmfwhw",
-          "sentiment": -0.1
+          "link": "https://www.tikr.com/blog/satya-nadella-cyber-tax-microsoft-vs-palo-alto?ref=yahoofinance&tlnk=yf-261225-h9353r85",
+          "sentiment": 0.13
         },
         {
-          "title": "Opinion: OpenAI May \u201cHave to Accept the Valuation of $700 Billion\u201d Instead of $1.25 Trillion. Microsoft\u2019s Stake Shrinks With It",
+          "title": "Sam Altman: OpenAI Has \u201cSubstantially Slowed\u201d Its Capability Gains. That\u2019s a Problem for Microsoft",
           "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/opinion-openai-may-have-to-accept-the-valuation-of-700-billion-instead-of-1-25-trillion-microsofts-stake-shrinks-with-it?ref=yahoofinance&tlnk=yf-261225-2p3q2vrc",
-          "sentiment": 0.38
+          "link": "https://www.tikr.com/blog/openai-slowdown-microsoft-stock?ref=yahoofinance&tlnk=yf-261225-hc35wqcm",
+          "sentiment": -0.08
         }
       ],
       "volRegime": "Fair",
@@ -332,20 +332,20 @@
         "expiryOI": 4278565
       },
       "potIsProfitProb": true,
-      "newsSentiment": -0.09,
+      "newsSentiment": 0.0,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
-          "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/spacex-s-reported-usd250-billion-nvidia-chip-deal-has-a-hidden-risk-investors-shouldn-t-ignore/",
-          "sentiment": 0.44
+          "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/were-essentially-going-to-be-renting-the-product-says-jensen-huang-nvidia-is-up-15-in-a-week-heres-what-it-means-for-a-65-year-old-with-150000-in-nvda/",
+          "sentiment": 0.0
         },
         {
-          "title": "Nvidia\u2019s Worst Quarter Since 2022 Could End in a Bull Market",
+          "title": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
           "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/25/nvidias-worst-quarter-since-2022-could-end-in-a-bull-market/",
-          "sentiment": -0.62
+          "link": "https://247wallst.com/investing/2026/12/25/10000-in-amd-became-22460-in-2026-the-same-in-nvidia-is-7600/",
+          "sentiment": 0.0
         }
       ],
       "volRegime": "Cheap",
@@ -600,6 +600,12 @@
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
+          "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h",
+          "sentiment": 0.0
+        },
+        {
           "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
@@ -610,12 +616,6 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/",
           "sentiment": 0.56
-        },
-        {
-          "title": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/25/buy-alphabet-stock-and-you-get-364-billion-of-spacex-and-anthropic-thrown-in/",
-          "sentiment": 0.0
         }
       ],
       "volRegime": "Cheap",
@@ -1337,9 +1337,15 @@
         "expiryOI": 348496
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.12,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.26,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/",
+          "sentiment": 0.44
+        },
         {
           "title": "ServiceNow, Inc. (NOW) Is a Trending Stock: Facts to Know Before Betting on It",
           "publisher": "Zacks",
@@ -1351,12 +1357,6 @@
           "publisher": "Insider Monkey",
           "link": "https://finance.yahoo.com/technology/ai/articles/servicenow-now-outperformed-ai-contract-163735543.html",
           "sentiment": 0.34
-        },
-        {
-          "title": "ServiceNow Lost Half Its Value, Not Its Customers",
-          "publisher": "Trefis",
-          "link": "https://www.trefis.com/stock/now/articles/638405/servicenow-lost-half-its-value-not-its-customers/2026-12-24",
-          "sentiment": 0.03
         }
       ],
       "volRegime": "Fair",
@@ -1801,26 +1801,26 @@
         "expiryOI": 12493
       },
       "potIsProfitProb": true,
-      "newsSentiment": -0.02,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.36,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/",
+          "sentiment": 0.44
+        },
+        {
+          "title": "PD or PLTR: Which Is the Better Value Stock Right Now?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/pd-pltr-better-value-stock-154003746.html",
+          "sentiment": 0.65
+        },
         {
           "title": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He\u2019s Up $55 Million",
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/25/peter-thiel-bought-122-million-of-palantir-stock-5-weeks-ago-hes-up-55-million/",
           "sentiment": 0.0
-        },
-        {
-          "title": "Palantir\u2019s Cult Premium vs. Western Digital\u2019s 69.2% Margin\u2014One of These Multiples Is Fiction",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/25/palantirs-cult-premium-vs-western-digitals-69-2-margin-one-of-these-multiples-is-fiction/",
-          "sentiment": 0.0
-        },
-        {
-          "title": "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/technology/ai/articles/palantir-pltr-backs-customer-specific-070837429.html",
-          "sentiment": -0.05
         }
       ],
       "volRegime": "Cheap",
@@ -2171,9 +2171,15 @@
         "expiryOI": 198286
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.33,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": 0.15,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Satya Nadella: Cyber Defense Will Be \u201ca Permanent Tax on the World.\u201d Who Collects: Microsoft or Palo Alto?",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/satya-nadella-cyber-tax-microsoft-vs-palo-alto?ref=yahoofinance&tlnk=yf-261225-h9353r85",
+          "sentiment": 0.13
+        },
         {
           "title": "Wall Street Bulls Look Optimistic About Palo Alto (PANW): Should You Buy?",
           "publisher": "Zacks",
@@ -2185,12 +2191,6 @@
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/25/palo-alto-stock-closes-above-500-for-the-first-time-up-172-in-2026-buy-or-sell/",
           "sentiment": 0.0
-        },
-        {
-          "title": "Palo Alto Networks (PANW) Stock Gets Fair Value Bump On AI Security Demand",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-stock-231505075.html",
-          "sentiment": 0.68
         }
       ],
       "volRegime": "Cheap",
@@ -3464,26 +3464,20 @@
         "expiryOI": 24555
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.04,
+      "newsSentiment": 0.02,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/broadcom-just-gained-32-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261225-9r4r34w9",
+          "sentiment": 0.67
+        },
         {
           "title": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/25/the-brutal-choice-between-intel-and-broadcom-burn-20b-in-concrete-or-print-45-3b-in-cash/",
           "sentiment": -0.62
-        },
-        {
-          "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/michael-burry-just-bought-broadcom-stock-and-got-out-of-nvidia-here-s-what-i-think-about-broadcom/",
-          "sentiment": 0.0
-        },
-        {
-          "title": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet",
-          "publisher": "Stocktwits",
-          "link": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt",
-          "sentiment": 0.74
         }
       ],
       "volRegime": "Cheap",
@@ -3979,9 +3973,15 @@
         "expiryOI": 37017
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.44,
+      "newsSentiment": 0.36,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "So Your Kid Owns SpaceX Stock in a Trump Account. Now What?",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/25/so-your-kid-owns-spacex-stock-in-a-trump-account-what-now/",
+          "sentiment": 0.0
+        },
         {
           "title": "AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon\u2019s Satellite Pick Really That Good?",
           "publisher": "TIKR",
@@ -3993,12 +3993,6 @@
           "publisher": "TheStreet",
           "link": "https://www.thestreet.com/investing/stocks/morgan-stanley-keeps-target-after-spacex-stock-milestone",
           "sentiment": 0.6
-        },
-        {
-          "title": "SpaceX Has Been Public for 6 Months. Here's What a $1,000 IPO Investment Is Worth Now -- and What Comes Next.",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/spacex-public-6-months-what-1000-ipo-investment-worth-now-what-comes-next/",
-          "sentiment": 0.23
         }
       ],
       "volRegime": "Fair",
@@ -4095,9 +4089,15 @@
         "expiryOI": 65996
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.03,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.2,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/gm-is-about-to-beat-tesla-stock-two-years-in-a-row-for-the-first-time-since-its-2010-ipo/",
+          "sentiment": 0.61
+        },
         {
           "title": "Tesla Has a 2027 SpaceX Shot\u2014Dan Ives Explains the Math",
           "publisher": "24/7 Wall St.",
@@ -4109,12 +4109,6 @@
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/tesla-has-not-assumed-product-liability-for-privately-owned-cybercabs-per-jim-chanos-so-who-pays-when-one-crashes?ref=yahoofinance&tlnk=yf-261225-mww66473",
           "sentiment": 0.0
-        },
-        {
-          "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/",
-          "sentiment": 0.08
         }
       ],
       "volRegime": "Cheap",
@@ -4231,6 +4225,12 @@
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
+          "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h",
+          "sentiment": 0.0
+        },
+        {
           "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
@@ -4241,12 +4241,6 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/",
           "sentiment": 0.56
-        },
-        {
-          "title": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/25/buy-alphabet-stock-and-you-get-364-billion-of-spacex-and-anthropic-thrown-in/",
-          "sentiment": 0.0
         }
       ],
       "volRegime": "Cheap",
@@ -6190,26 +6184,26 @@
       "dividendYield": 0.84,
       "marketCap": 3465285206016,
       "score": 5.6,
-      "newsSentiment": 0.25,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": 0.02,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
-          "title": "Azure Acceleration Strengthens Microsoft Corp.\u2019s (MSFT) Performance",
-          "publisher": "Insider Monkey",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/azure-acceleration-strengthens-microsoft-corp-145045677.html",
-          "sentiment": 0.46
+          "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h",
+          "sentiment": 0.0
         },
         {
-          "title": "6% of Households Pay for AI, PNC Says. That\u2019s \u201cDoubling Every 11 Months.\u201d Alphabet and Microsoft Have Room to Sell",
+          "title": "Satya Nadella: Cyber Defense Will Be \u201ca Permanent Tax on the World.\u201d Who Collects: Microsoft or Palo Alto?",
           "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/6-of-households-pay-for-ai-pnc-says-thats-doubling-every-11-months-alphabet-and-microsoft-have-room-to-sell?ref=yahoofinance&tlnk=yf-261225-3xpmfwhw",
-          "sentiment": -0.1
+          "link": "https://www.tikr.com/blog/satya-nadella-cyber-tax-microsoft-vs-palo-alto?ref=yahoofinance&tlnk=yf-261225-h9353r85",
+          "sentiment": 0.13
         },
         {
-          "title": "Opinion: OpenAI May \u201cHave to Accept the Valuation of $700 Billion\u201d Instead of $1.25 Trillion. Microsoft\u2019s Stake Shrinks With It",
+          "title": "Sam Altman: OpenAI Has \u201cSubstantially Slowed\u201d Its Capability Gains. That\u2019s a Problem for Microsoft",
           "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/opinion-openai-may-have-to-accept-the-valuation-of-700-billion-instead-of-1-25-trillion-microsofts-stake-shrinks-with-it?ref=yahoofinance&tlnk=yf-261225-2p3q2vrc",
-          "sentiment": 0.38
+          "link": "https://www.tikr.com/blog/openai-slowdown-microsoft-stock?ref=yahoofinance&tlnk=yf-261225-hc35wqcm",
+          "sentiment": -0.08
         }
       ],
       "valuationLabel": "Cheap",
@@ -6240,20 +6234,20 @@
       "dividendYield": 0.71,
       "marketCap": 3403919917056,
       "score": 3.4,
-      "newsSentiment": -0.09,
+      "newsSentiment": 0.0,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
-          "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/spacex-s-reported-usd250-billion-nvidia-chip-deal-has-a-hidden-risk-investors-shouldn-t-ignore/",
-          "sentiment": 0.44
+          "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/were-essentially-going-to-be-renting-the-product-says-jensen-huang-nvidia-is-up-15-in-a-week-heres-what-it-means-for-a-65-year-old-with-150000-in-nvda/",
+          "sentiment": 0.0
         },
         {
-          "title": "Nvidia\u2019s Worst Quarter Since 2022 Could End in a Bull Market",
+          "title": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
           "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/25/nvidias-worst-quarter-since-2022-could-end-in-a-bull-market/",
-          "sentiment": -0.62
+          "link": "https://247wallst.com/investing/2026/12/25/10000-in-amd-became-22460-in-2026-the-same-in-nvidia-is-7600/",
+          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Cheap",
@@ -6332,6 +6326,12 @@
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
+          "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h",
+          "sentiment": 0.0
+        },
+        {
           "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
@@ -6342,12 +6342,6 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/",
           "sentiment": 0.56
-        },
-        {
-          "title": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/25/buy-alphabet-stock-and-you-get-364-billion-of-spacex-and-anthropic-thrown-in/",
-          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Cheap",
@@ -6646,9 +6640,15 @@
       "dividendYield": 0.0,
       "marketCap": 83303219200,
       "score": 1.6,
-      "newsSentiment": 0.12,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.26,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/",
+          "sentiment": 0.44
+        },
         {
           "title": "ServiceNow, Inc. (NOW) Is a Trending Stock: Facts to Know Before Betting on It",
           "publisher": "Zacks",
@@ -6660,12 +6660,6 @@
           "publisher": "Insider Monkey",
           "link": "https://finance.yahoo.com/technology/ai/articles/servicenow-now-outperformed-ai-contract-163735543.html",
           "sentiment": 0.34
-        },
-        {
-          "title": "ServiceNow Lost Half Its Value, Not Its Customers",
-          "publisher": "Trefis",
-          "link": "https://www.trefis.com/stock/now/articles/638405/servicenow-lost-half-its-value-not-its-customers/2026-12-24",
-          "sentiment": 0.03
         }
       ],
       "valuationLabel": "Rich",
@@ -6846,26 +6840,26 @@
       "dividendYield": 0.0,
       "marketCap": 501561032704,
       "score": 7.3,
-      "newsSentiment": -0.02,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.36,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/",
+          "sentiment": 0.44
+        },
+        {
+          "title": "PD or PLTR: Which Is the Better Value Stock Right Now?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/pd-pltr-better-value-stock-154003746.html",
+          "sentiment": 0.65
+        },
         {
           "title": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He\u2019s Up $55 Million",
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/25/peter-thiel-bought-122-million-of-palantir-stock-5-weeks-ago-hes-up-55-million/",
           "sentiment": 0.0
-        },
-        {
-          "title": "Palantir\u2019s Cult Premium vs. Western Digital\u2019s 69.2% Margin\u2014One of These Multiples Is Fiction",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/25/palantirs-cult-premium-vs-western-digitals-69-2-margin-one-of-these-multiples-is-fiction/",
-          "sentiment": 0.0
-        },
-        {
-          "title": "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/technology/ai/articles/palantir-pltr-backs-customer-specific-070837429.html",
-          "sentiment": -0.05
         }
       ],
       "valuationLabel": "Rich",
@@ -6990,9 +6984,15 @@
       "dividendYield": 0.0,
       "marketCap": 411279949824,
       "score": 7.3,
-      "newsSentiment": 0.33,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": 0.15,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Satya Nadella: Cyber Defense Will Be \u201ca Permanent Tax on the World.\u201d Who Collects: Microsoft or Palo Alto?",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/satya-nadella-cyber-tax-microsoft-vs-palo-alto?ref=yahoofinance&tlnk=yf-261225-h9353r85",
+          "sentiment": 0.13
+        },
         {
           "title": "Wall Street Bulls Look Optimistic About Palo Alto (PANW): Should You Buy?",
           "publisher": "Zacks",
@@ -7004,12 +7004,6 @@
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/25/palo-alto-stock-closes-above-500-for-the-first-time-up-172-in-2026-buy-or-sell/",
           "sentiment": 0.0
-        },
-        {
-          "title": "Palo Alto Networks (PANW) Stock Gets Fair Value Bump On AI Security Demand",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-stock-231505075.html",
-          "sentiment": 0.68
         }
       ],
       "valuationLabel": "Rich",
@@ -7507,26 +7501,20 @@
       "dividendYield": 0.72,
       "marketCap": 1905840619520,
       "score": 7.3,
-      "newsSentiment": 0.04,
+      "newsSentiment": 0.02,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/broadcom-just-gained-32-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261225-9r4r34w9",
+          "sentiment": 0.67
+        },
         {
           "title": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/25/the-brutal-choice-between-intel-and-broadcom-burn-20b-in-concrete-or-print-45-3b-in-cash/",
           "sentiment": -0.62
-        },
-        {
-          "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/michael-burry-just-bought-broadcom-stock-and-got-out-of-nvidia-here-s-what-i-think-about-broadcom/",
-          "sentiment": 0.0
-        },
-        {
-          "title": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet",
-          "publisher": "Stocktwits",
-          "link": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt",
-          "sentiment": 0.74
         }
       ],
       "valuationLabel": "Fair",
@@ -7657,9 +7645,15 @@
       "dividendYield": 0.0,
       "marketCap": 2107102068736,
       "score": 6.9,
-      "newsSentiment": 0.44,
+      "newsSentiment": 0.36,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "So Your Kid Owns SpaceX Stock in a Trump Account. Now What?",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/25/so-your-kid-owns-spacex-stock-in-a-trump-account-what-now/",
+          "sentiment": 0.0
+        },
         {
           "title": "AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon\u2019s Satellite Pick Really That Good?",
           "publisher": "TIKR",
@@ -7671,12 +7665,6 @@
           "publisher": "TheStreet",
           "link": "https://www.thestreet.com/investing/stocks/morgan-stanley-keeps-target-after-spacex-stock-milestone",
           "sentiment": 0.6
-        },
-        {
-          "title": "SpaceX Has Been Public for 6 Months. Here's What a $1,000 IPO Investment Is Worth Now -- and What Comes Next.",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/spacex-public-6-months-what-1000-ipo-investment-worth-now-what-comes-next/",
-          "sentiment": 0.23
         }
       ],
       "valuationLabel": "Rich",
@@ -7707,9 +7695,15 @@
       "dividendYield": 0.0,
       "marketCap": 1555489226752,
       "score": 7.0,
-      "newsSentiment": 0.03,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.2,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/gm-is-about-to-beat-tesla-stock-two-years-in-a-row-for-the-first-time-since-its-2010-ipo/",
+          "sentiment": 0.61
+        },
         {
           "title": "Tesla Has a 2027 SpaceX Shot\u2014Dan Ives Explains the Math",
           "publisher": "24/7 Wall St.",
@@ -7721,12 +7715,6 @@
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/tesla-has-not-assumed-product-liability-for-privately-owned-cybercabs-per-jim-chanos-so-who-pays-when-one-crashes?ref=yahoofinance&tlnk=yf-261225-mww66473",
           "sentiment": 0.0
-        },
-        {
-          "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/",
-          "sentiment": 0.08
         }
       ],
       "valuationLabel": "Rich",
@@ -7761,6 +7749,12 @@
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
+          "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h",
+          "sentiment": 0.0
+        },
+        {
           "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
@@ -7771,12 +7765,6 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/",
           "sentiment": 0.56
-        },
-        {
-          "title": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/25/buy-alphabet-stock-and-you-get-364-billion-of-spacex-and-anthropic-thrown-in/",
-          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Cheap",
@@ -9689,7 +9677,7 @@
     "costPerContract": 446.0
   },
   "market": {
-    "asOf": "2026-12-25T16:07:27.462297+00:00",
+    "asOf": "2026-12-25T17:07:06.458888+00:00",
     "gauges": [
       {
         "key": "qqq",
