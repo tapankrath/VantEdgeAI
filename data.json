@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:07:06.458904+00:00",
+  "generated_at": "2026-12-25T18:07:20.451989+00:00",
   "source": "yfinance (unofficial, free, EOD)",
   "trades": [
     {
@@ -759,9 +759,9 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -16.6,
-      "sectorMedianPE": 15.7,
-      "sectorPeerCount": 14,
+      "peVsSectorPct": -10.3,
+      "sectorMedianPE": 14.6,
+      "sectorPeerCount": 15,
       "sector": "Financial Services"
     },
     {
@@ -850,9 +850,15 @@
         "expiryOI": 12066
       },
       "potIsProfitProb": false,
-      "newsSentiment": -0.18,
+      "newsSentiment": -0.32,
       "newsSentimentLabel": "Negative",
       "newsHeadlines": [
+        {
+          "title": "Oracle Is Down 38% This Year While Michael Burry Issues a \u2018Could Fail\u2019 Warning. What Would It Take to Get ORCL Stock Back to $150?",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/oracle-is-down-38-this-year-while-michael-burry-issues-a-could-fail-warning-what-would-it-take-to-get-orcl-stock-back-to-150/",
+          "sentiment": -0.42
+        },
         {
           "title": "Oracle employees who earned $1M+ in 2025 are leaving as OpenAI deal risks mount",
           "publisher": "Moneywise",
@@ -864,12 +870,6 @@
           "publisher": "Simply Wall St.",
           "link": "https://finance.yahoo.com/technology/ai/articles/ai-spending-risks-change-oracle-131042981.html",
           "sentiment": -0.27
-        },
-        {
-          "title": "Here is What to Know Beyond Why Oracle Corporation (ORCL) is a Trending Stock",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-oracle-corporation-130003229.html",
-          "sentiment": 0.0
         }
       ],
       "volRegime": "Cheap",
@@ -2676,6 +2676,12 @@
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
+          "title": "Robinhood CEO Says a $1 Trillion IPO Would Need to Hit $1 Quadrillion to Match The Home Depot's 1,000x Return",
+          "publisher": "Benzinga",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/robinhood-ceo-says-1-trillion-163005255.html",
+          "sentiment": 0.0
+        },
+        {
           "title": "Home Depot vs. Lowe's: Which Dividend Stock Is the Better Buy for the Next Decade?",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/home-depot-vs-lowes-which-dividend-stock-better-buy-for-next-decade/",
@@ -2685,12 +2691,6 @@
           "title": "Opinion: Mortgage Rates Will \u201cStay Above 7% in 2027.\u201d Home Depot\u2019s Housing Rebound Will Have to Wait",
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/opinion-mortgage-rates-will-stay-above-7-in-2027-home-depots-housing-rebound-will-have-to-wait?ref=yahoofinance&tlnk=yf-261225-4x8qx5vv",
-          "sentiment": 0.0
-        },
-        {
-          "title": "Here is What to Know Beyond Why The Home Depot, Inc. (HD) is a Trending Stock",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-home-depot-130006965.html",
           "sentiment": 0.0
         }
       ],
@@ -3336,9 +3336,15 @@
         "expiryOI": 8383
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.63,
+      "newsSentiment": 0.52,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Bloom Energy Is Up 144% This Year as Jefferies Calls SpaceX a Key Power Catalyst. Can BE Stock Hit $250 in 2027?",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/bloom-energy-is-up-144-this-year-as-jefferies-calls-spacex-a-key-power-catalyst-can-be-stock-hit-250-in-2027/",
+          "sentiment": 0.27
+        },
         {
           "title": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet",
           "publisher": "Stocktwits",
@@ -3350,12 +3356,6 @@
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-dips-while-220002243.html",
           "sentiment": 0.54
-        },
-        {
-          "title": "Bloom Energy vs. Plug Power: Which Fuel Cell Stock Is the Better Buy for 2027?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/23/bloom-energy-vs-plug-power-which-fuel-cell-stock-is-the-better-buy-for-2027/",
-          "sentiment": 0.61
         }
       ],
       "volRegime": "Cheap",
@@ -3464,9 +3464,15 @@
         "expiryOI": 24555
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.02,
+      "newsSentiment": 0.14,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Buy Broadcom at $398: Why Michael Burry\u2019s Value Math Matters More Than Today\u2019s Multiple",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/buy-broadcom-at-398-why-michael-burrys-value-math-matters-more-than-todays-multiple/",
+          "sentiment": 0.36
+        },
         {
           "title": "Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?",
           "publisher": "TIKR",
@@ -3710,6 +3716,12 @@
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
+          "title": "Investor: Sandisk Is Now His \u201cTop Pick and Largest Position\u201d After Selling Anthropic. Its $88.9 Billion of Contracts Explain Why",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/investor-sandisk-is-now-his-top-pick-and-largest-position-after-selling-anthropic-its-88-9-billion-of-contracts-explain-why?ref=yahoofinance&tlnk=yf-261225-45pw395m",
+          "sentiment": 0.0
+        },
+        {
           "title": "Anthropic\u2019s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/anthropic-s-revenue-grew-1-200-in-nine-months-but-so-did-a-usd104-billion-loss-is-its-stock-worth-buying-for-2027/",
@@ -3719,12 +3731,6 @@
           "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
-          "sentiment": 0.0
-        },
-        {
-          "title": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/25/buy-alphabet-stock-and-you-get-364-billion-of-spacex-and-anthropic-thrown-in/",
           "sentiment": 0.0
         }
       ],
@@ -3973,26 +3979,26 @@
         "expiryOI": 37017
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.36,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": -0.01,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Rocket Lab Closed Early and Still Bleeds\u2014Why I Can\u2019t Stop Buying a SpaceX Rival at Fire-Sale Prices",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/rocket-lab-closed-early-and-still-bleeds-why-i-cant-stop-buying-a-spacex-rival-at-fire-sale-prices/",
+          "sentiment": -0.3
+        },
+        {
+          "title": "Bloom Energy Is Up 144% This Year as Jefferies Calls SpaceX a Key Power Catalyst. Can BE Stock Hit $250 in 2027?",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/bloom-energy-is-up-144-this-year-as-jefferies-calls-spacex-a-key-power-catalyst-can-be-stock-hit-250-in-2027/",
+          "sentiment": 0.27
+        },
         {
           "title": "So Your Kid Owns SpaceX Stock in a Trump Account. Now What?",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/so-your-kid-owns-spacex-stock-in-a-trump-account-what-now/",
           "sentiment": 0.0
-        },
-        {
-          "title": "AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon\u2019s Satellite Pick Really That Good?",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/ast-spacemobile-is-up-18-in-a-month-is-att-t-mobile-and-verizons-satellite-pick-really-that-good?ref=yahoofinance&tlnk=yf-261225-w946r67m",
-          "sentiment": 0.49
-        },
-        {
-          "title": "Morgan Stanley drops strong verdict on SpaceX stock after milestone",
-          "publisher": "TheStreet",
-          "link": "https://www.thestreet.com/investing/stocks/morgan-stanley-keeps-target-after-spacex-stock-milestone",
-          "sentiment": 0.6
         }
       ],
       "volRegime": "Fair",
@@ -4089,9 +4095,15 @@
         "expiryOI": 65996
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.2,
+      "newsSentiment": 0.37,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "\u2018Tesla FSD Is Mindblowing,\u2019 Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/",
+          "sentiment": 0.49
+        },
         {
           "title": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
           "publisher": "24/7 Wall St.",
@@ -4102,12 +4114,6 @@
           "title": "Tesla Has a 2027 SpaceX Shot\u2014Dan Ives Explains the Math",
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/25/tesla-has-a-2027-spacex-shot-dan-ives-explains-the-math/",
-          "sentiment": 0.0
-        },
-        {
-          "title": "Tesla \u201cHas Not Assumed Product Liability\u201d for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/tesla-has-not-assumed-product-liability-for-privately-owned-cybercabs-per-jim-chanos-so-who-pays-when-one-crashes?ref=yahoofinance&tlnk=yf-261225-mww66473",
           "sentiment": 0.0
         }
       ],
@@ -4278,116 +4284,6 @@
       "sectorMedianPE": 17.1,
       "sectorPeerCount": 4,
       "sector": "Communication Services"
-    },
-    {
-      "sym": "CME",
-      "strat": "Bull Put Spread",
-      "side": "bull",
-      "isETF": false,
-      "spot": 321.96,
-      "spotPriceStale": false,
-      "strike": "$280/260",
-      "hedge": null,
-      "exp": "Jan 21",
-      "dte": 392,
-      "backExp": null,
-      "backExpDate": null,
-      "pot": 39,
-      "ap": 21.0,
-      "ivr": 8,
-      "ivRankLimited": false,
-      "dailyReturn": 1.15,
-      "roc": 22.5,
-      "score": 3.7,
-      "buy": true,
-      "momentum": "bull",
-      "ret3m": 22.2,
-      "sell": false,
-      "ema": false,
-      "earningsSoon": true,
-      "daysToEarnings": 40,
-      "marginOfSafety": true,
-      "delta": -0.19,
-      "iv": 24.7,
-      "premium": 4.5,
-      "breakeven": 275.5,
-      "breakevenLow": null,
-      "breakevenHigh": null,
-      "breakevenMovePct": null,
-      "maxLoss": 1550.0,
-      "pcOI": 0.65,
-      "pcVol": 0.33,
-      "debitStrategy": false,
-      "liquidity": {
-        "minOI": 272,
-        "worstSpreadPct": 8.1,
-        "midPremium": 4.5,
-        "fillPremium": 4.05,
-        "weakLeg": {
-          "type": "put",
-          "strike": 260.0,
-          "action": "buy"
-        },
-        "legQuotes": [
-          {
-            "type": "put",
-            "strike": 280.0,
-            "action": "sell",
-            "bid": 13.0,
-            "ask": 14.1,
-            "oi": 275
-          },
-          {
-            "type": "put",
-            "strike": 260.0,
-            "action": "buy",
-            "bid": 8.7,
-            "ask": 9.4,
-            "oi": 272
-          }
-        ],
-        "expiryOI": 5645
-      },
-      "potIsProfitProb": false,
-      "newsSentiment": 0.38,
-      "newsSentimentLabel": "Positive",
-      "newsHeadlines": [
-        {
-          "title": "CME Group (CME), What Is Behind The Fresh Attention?",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/options/articles/cme-group-cme-behind-fresh-180941433.html",
-          "sentiment": 0.32
-        },
-        {
-          "title": "CME vs. PayPal: Which Stock Is a Better Buy for 2027?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/23/cme-vs-paypal-which-stock-is-a-better-buy-for-2027/",
-          "sentiment": 0.44
-        }
-      ],
-      "volRegime": "Rich",
-      "ivRvRatio": 1.45,
-      "realizedVol": 17.0,
-      "expDate": "2028-01-21",
-      "legs": [
-        {
-          "type": "put",
-          "strike": 280.0,
-          "action": "sell",
-          "qty": 1
-        },
-        {
-          "type": "put",
-          "strike": 260.0,
-          "action": "buy",
-          "qty": 1
-        }
-      ],
-      "valuationLabel": "Rich",
-      "peVsSectorPct": 64.3,
-      "sectorMedianPE": 15.7,
-      "sectorPeerCount": 14,
-      "sector": "Financial Services"
     },
     {
       "sym": "PDD",
@@ -4802,9 +4698,15 @@
         "expiryOI": 6549
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.36,
+      "newsSentiment": 0.18,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Shell (SHEL) Is Up 1.16% in One Week: What You Should Know",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/shell-shel-1-16-one-160001239.html",
+          "sentiment": 0.0
+        },
         {
           "title": "Shell Completes $1.6B Sprng Energy Exit, Refines Power Strategy",
           "publisher": "Zacks",
@@ -4816,12 +4718,6 @@
           "publisher": "Rigzone.com",
           "link": "https://finance.yahoo.com/energy/articles/shell-exit-silicon-ranch-completes-174923550.html",
           "sentiment": 0.27
-        },
-        {
-          "title": "European Equities Gain as Oil Prices Fall; Shell, Chevron, China Firms Sign Gas Deal With Kazakhstan",
-          "publisher": "MT Newswires",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/european-equities-gain-oil-prices-171842034.html",
-          "sentiment": 0.53
         }
       ],
       "volRegime": "Cheap",
@@ -4845,7 +4741,7 @@
       "valuationLabel": "Cheap",
       "peVsSectorPct": 0.0,
       "sectorMedianPE": 8.5,
-      "sectorPeerCount": 6,
+      "sectorPeerCount": 5,
       "sector": "Energy"
     },
     {
@@ -5202,7 +5098,7 @@
       "valuationLabel": "Cheap",
       "peVsSectorPct": -54.1,
       "sectorMedianPE": 8.5,
-      "sectorPeerCount": 6,
+      "sectorPeerCount": 5,
       "sector": "Energy"
     },
     {
@@ -5318,7 +5214,7 @@
       "valuationLabel": "Rich",
       "peVsSectorPct": 50.6,
       "sectorMedianPE": 8.5,
-      "sectorPeerCount": 6,
+      "sectorPeerCount": 5,
       "sector": "Energy"
     },
     {
@@ -5542,9 +5438,9 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 1.9,
-      "sectorMedianPE": 15.7,
-      "sectorPeerCount": 14,
+      "peVsSectorPct": 9.6,
+      "sectorMedianPE": 14.6,
+      "sectorPeerCount": 15,
       "sector": "Financial Services"
     },
     {
@@ -5878,9 +5774,9 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -35.0,
-      "sectorMedianPE": 15.7,
-      "sectorPeerCount": 14,
+      "peVsSectorPct": -30.1,
+      "sectorMedianPE": 14.6,
+      "sectorPeerCount": 15,
       "sector": "Financial Services"
     },
     {
@@ -5990,7 +5886,7 @@
       "valuationLabel": "Cheap",
       "peVsSectorPct": 0.0,
       "sectorMedianPE": 8.5,
-      "sectorPeerCount": 6,
+      "sectorPeerCount": 5,
       "sector": "Energy"
     },
     {
@@ -6104,9 +6000,9 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": -7.0,
-      "sectorMedianPE": 15.7,
-      "sectorPeerCount": 14,
+      "peVsSectorPct": 0.0,
+      "sectorMedianPE": 14.6,
+      "sectorPeerCount": 15,
       "sector": "Financial Services"
     }
   ],
@@ -6389,9 +6285,9 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -16.6,
-      "sectorMedianPE": 15.7,
-      "sectorPeerCount": 14
+      "peVsSectorPct": -10.3,
+      "sectorMedianPE": 14.6,
+      "sectorPeerCount": 15
     },
     {
       "sym": "ORCL",
@@ -6416,9 +6312,15 @@
       "dividendYield": 1.67,
       "marketCap": 376859230208,
       "score": 6.0,
-      "newsSentiment": -0.18,
+      "newsSentiment": -0.32,
       "newsSentimentLabel": "Negative",
       "newsHeadlines": [
+        {
+          "title": "Oracle Is Down 38% This Year While Michael Burry Issues a \u2018Could Fail\u2019 Warning. What Would It Take to Get ORCL Stock Back to $150?",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/oracle-is-down-38-this-year-while-michael-burry-issues-a-could-fail-warning-what-would-it-take-to-get-orcl-stock-back-to-150/",
+          "sentiment": -0.42
+        },
         {
           "title": "Oracle employees who earned $1M+ in 2025 are leaving as OpenAI deal risks mount",
           "publisher": "Moneywise",
@@ -6430,12 +6332,6 @@
           "publisher": "Simply Wall St.",
           "link": "https://finance.yahoo.com/technology/ai/articles/ai-spending-risks-change-oracle-131042981.html",
           "sentiment": -0.27
-        },
-        {
-          "title": "Here is What to Know Beyond Why Oracle Corporation (ORCL) is a Trending Stock",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-oracle-corporation-130003229.html",
-          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Cheap",
@@ -7155,6 +7051,12 @@
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
+          "title": "Robinhood CEO Says a $1 Trillion IPO Would Need to Hit $1 Quadrillion to Match The Home Depot's 1,000x Return",
+          "publisher": "Benzinga",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/robinhood-ceo-says-1-trillion-163005255.html",
+          "sentiment": 0.0
+        },
+        {
           "title": "Home Depot vs. Lowe's: Which Dividend Stock Is the Better Buy for the Next Decade?",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/home-depot-vs-lowes-which-dividend-stock-better-buy-for-next-decade/",
@@ -7164,12 +7066,6 @@
           "title": "Opinion: Mortgage Rates Will \u201cStay Above 7% in 2027.\u201d Home Depot\u2019s Housing Rebound Will Have to Wait",
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/opinion-mortgage-rates-will-stay-above-7-in-2027-home-depots-housing-rebound-will-have-to-wait?ref=yahoofinance&tlnk=yf-261225-4x8qx5vv",
-          "sentiment": 0.0
-        },
-        {
-          "title": "Here is What to Know Beyond Why The Home Depot, Inc. (HD) is a Trending Stock",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-home-depot-130006965.html",
           "sentiment": 0.0
         }
       ],
@@ -7451,9 +7347,15 @@
       "dividendYield": 0.0,
       "marketCap": 62803394560,
       "score": 4.9,
-      "newsSentiment": 0.63,
+      "newsSentiment": 0.52,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Bloom Energy Is Up 144% This Year as Jefferies Calls SpaceX a Key Power Catalyst. Can BE Stock Hit $250 in 2027?",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/bloom-energy-is-up-144-this-year-as-jefferies-calls-spacex-a-key-power-catalyst-can-be-stock-hit-250-in-2027/",
+          "sentiment": 0.27
+        },
         {
           "title": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet",
           "publisher": "Stocktwits",
@@ -7465,12 +7367,6 @@
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-dips-while-220002243.html",
           "sentiment": 0.54
-        },
-        {
-          "title": "Bloom Energy vs. Plug Power: Which Fuel Cell Stock Is the Better Buy for 2027?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/23/bloom-energy-vs-plug-power-which-fuel-cell-stock-is-the-better-buy-for-2027/",
-          "sentiment": 0.61
         }
       ],
       "valuationLabel": "Rich",
@@ -7501,9 +7397,15 @@
       "dividendYield": 0.72,
       "marketCap": 1905840619520,
       "score": 7.3,
-      "newsSentiment": 0.02,
+      "newsSentiment": 0.14,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Buy Broadcom at $398: Why Michael Burry\u2019s Value Math Matters More Than Today\u2019s Multiple",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/buy-broadcom-at-398-why-michael-burrys-value-math-matters-more-than-todays-multiple/",
+          "sentiment": 0.36
+        },
         {
           "title": "Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?",
           "publisher": "TIKR",
@@ -7645,26 +7547,26 @@
       "dividendYield": 0.0,
       "marketCap": 2107102068736,
       "score": 6.9,
-      "newsSentiment": 0.36,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": -0.01,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Rocket Lab Closed Early and Still Bleeds\u2014Why I Can\u2019t Stop Buying a SpaceX Rival at Fire-Sale Prices",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/rocket-lab-closed-early-and-still-bleeds-why-i-cant-stop-buying-a-spacex-rival-at-fire-sale-prices/",
+          "sentiment": -0.3
+        },
+        {
+          "title": "Bloom Energy Is Up 144% This Year as Jefferies Calls SpaceX a Key Power Catalyst. Can BE Stock Hit $250 in 2027?",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/bloom-energy-is-up-144-this-year-as-jefferies-calls-spacex-a-key-power-catalyst-can-be-stock-hit-250-in-2027/",
+          "sentiment": 0.27
+        },
         {
           "title": "So Your Kid Owns SpaceX Stock in a Trump Account. Now What?",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/so-your-kid-owns-spacex-stock-in-a-trump-account-what-now/",
           "sentiment": 0.0
-        },
-        {
-          "title": "AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon\u2019s Satellite Pick Really That Good?",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/ast-spacemobile-is-up-18-in-a-month-is-att-t-mobile-and-verizons-satellite-pick-really-that-good?ref=yahoofinance&tlnk=yf-261225-w946r67m",
-          "sentiment": 0.49
-        },
-        {
-          "title": "Morgan Stanley drops strong verdict on SpaceX stock after milestone",
-          "publisher": "TheStreet",
-          "link": "https://www.thestreet.com/investing/stocks/morgan-stanley-keeps-target-after-spacex-stock-milestone",
-          "sentiment": 0.6
         }
       ],
       "valuationLabel": "Rich",
@@ -7695,9 +7597,15 @@
       "dividendYield": 0.0,
       "marketCap": 1555489226752,
       "score": 7.0,
-      "newsSentiment": 0.2,
+      "newsSentiment": 0.37,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "\u2018Tesla FSD Is Mindblowing,\u2019 Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/",
+          "sentiment": 0.49
+        },
         {
           "title": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
           "publisher": "24/7 Wall St.",
@@ -7708,12 +7616,6 @@
           "title": "Tesla Has a 2027 SpaceX Shot\u2014Dan Ives Explains the Math",
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/25/tesla-has-a-2027-spacex-shot-dan-ives-explains-the-math/",
-          "sentiment": 0.0
-        },
-        {
-          "title": "Tesla \u201cHas Not Assumed Product Liability\u201d for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/tesla-has-not-assumed-product-liability-for-privately-owned-cybercabs-per-jim-chanos-so-who-pays-when-one-crashes?ref=yahoofinance&tlnk=yf-261225-mww66473",
           "sentiment": 0.0
         }
       ],
@@ -7819,50 +7721,6 @@
       ]
     },
     {
-      "sym": "CME",
-      "isETF": false,
-      "price": 321.96,
-      "priceStale": false,
-      "high52wk": 323.17,
-      "low52wk": 216.41,
-      "pctFromHigh": -0.4,
-      "pctFromLow": 48.8,
-      "trend": "Strong Uptrend",
-      "rsi": 61.9,
-      "chg1m": 4.5,
-      "chg3m": 22.2,
-      "chg6m": 47.0,
-      "chg1y": 20.8,
-      "volRatio": 0.21,
-      "peRatio": 25.8,
-      "sector": "Financial Services",
-      "industry": "Financial Data & Stock Exchanges",
-      "pegRatio": 2.12,
-      "dividendYield": 1.62,
-      "marketCap": 115240394752,
-      "score": 7.9,
-      "newsSentiment": 0.38,
-      "newsSentimentLabel": "Positive",
-      "newsHeadlines": [
-        {
-          "title": "CME Group (CME), What Is Behind The Fresh Attention?",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/options/articles/cme-group-cme-behind-fresh-180941433.html",
-          "sentiment": 0.32
-        },
-        {
-          "title": "CME vs. PayPal: Which Stock Is a Better Buy for 2027?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/23/cme-vs-paypal-which-stock-is-a-better-buy-for-2027/",
-          "sentiment": 0.44
-        }
-      ],
-      "valuationLabel": "Rich",
-      "peVsSectorPct": 64.3,
-      "sectorMedianPE": 15.7,
-      "sectorPeerCount": 14
-    },
-    {
       "sym": "MAR",
       "isETF": false,
       "price": 403.45,
@@ -7963,106 +7821,6 @@
       "sectorPeerCount": 6
     },
     {
-      "sym": "PH",
-      "isETF": false,
-      "price": 955.7,
-      "priceStale": false,
-      "high52wk": 1095.44,
-      "low52wk": 811.67,
-      "pctFromHigh": -12.8,
-      "pctFromLow": 17.7,
-      "trend": "Uptrend",
-      "rsi": 55.8,
-      "chg1m": 5.5,
-      "chg3m": -2.1,
-      "chg6m": -1.0,
-      "chg1y": 8.5,
-      "volRatio": 0.23,
-      "peRatio": 32.8,
-      "sector": "Industrials",
-      "industry": "Specialty Industrial Machinery",
-      "pegRatio": 2.15,
-      "dividendYield": 0.84,
-      "marketCap": 120510701568,
-      "score": 6.3,
-      "newsSentiment": 0.39,
-      "newsSentimentLabel": "Positive",
-      "newsHeadlines": [
-        {
-          "title": "Zacks.com featured highlights include Parker-Hannifin, TE Connectivity, Arista Networks, Host Hotels & Resorts and United Rentals",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-parker-075500817.html",
-          "sentiment": 0.42
-        },
-        {
-          "title": "Can Parker-Hannifin Sustain Growth as Aerospace Demand Surges?",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/parker-hannifin-sustain-growth-aerospace-164200563.html",
-          "sentiment": 0.73
-        },
-        {
-          "title": "Parker-Hannifin's $12 Billion Bet on Growth Comes With a Big Test: Debt Reduction",
-          "publisher": "MarketBeat",
-          "link": "https://www.marketbeat.com/articles/parker-hannifins-12-billion-bet-on-growth-comes-with-a-big-test-debt-reduction/?utm_source=yahoofinance&utm_medium=yahoofinance",
-          "sentiment": 0.03
-        }
-      ],
-      "valuationLabel": "Fair",
-      "peVsSectorPct": 0.0,
-      "sectorMedianPE": 32.8,
-      "sectorPeerCount": 5
-    },
-    {
-      "sym": "CB",
-      "isETF": false,
-      "price": 362.98,
-      "priceStale": false,
-      "high52wk": 383.19,
-      "low52wk": 292.57,
-      "pctFromHigh": -5.3,
-      "pctFromLow": 24.1,
-      "trend": "Downtrend",
-      "rsi": 50.3,
-      "chg1m": -3.0,
-      "chg3m": 9.2,
-      "chg6m": 6.9,
-      "chg1y": 17.2,
-      "volRatio": 0.21,
-      "peRatio": 12.7,
-      "sector": "Financial Services",
-      "industry": "Insurance - Property & Casualty",
-      "pegRatio": 1.65,
-      "dividendYield": 1.12,
-      "marketCap": 138687119360,
-      "score": 6.0,
-      "newsSentiment": -0.11,
-      "newsSentimentLabel": "Neutral",
-      "newsHeadlines": [
-        {
-          "title": "Here is What to Know Beyond Why Chubb Limited (CB) is a Trending Stock",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-chubb-limited-130005619.html",
-          "sentiment": -0.23
-        },
-        {
-          "title": "CB's Proposed ASSA Deal to Expand Overseas General Insurance Business",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cbs-proposed-assa-deal-expand-134300743.html",
-          "sentiment": 0.32
-        },
-        {
-          "title": "Raymond James lifts Hartford and Kemper, cuts Chubb in 2027 insurance outlook",
-          "publisher": "Investing.com",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/raymond-james-lifts-hartford-kemper-131317795.html",
-          "sentiment": -0.42
-        }
-      ],
-      "valuationLabel": "Cheap",
-      "peVsSectorPct": -19.1,
-      "sectorMedianPE": 15.7,
-      "sectorPeerCount": 14
-    },
-    {
       "sym": "MO",
       "isETF": false,
       "price": 77.42,
@@ -8113,6 +7871,106 @@
       "sectorPeerCount": 5
     },
     {
+      "sym": "CB",
+      "isETF": false,
+      "price": 362.98,
+      "priceStale": false,
+      "high52wk": 383.19,
+      "low52wk": 292.57,
+      "pctFromHigh": -5.3,
+      "pctFromLow": 24.1,
+      "trend": "Downtrend",
+      "rsi": 50.3,
+      "chg1m": -3.0,
+      "chg3m": 9.2,
+      "chg6m": 6.9,
+      "chg1y": 17.2,
+      "volRatio": 0.21,
+      "peRatio": 12.7,
+      "sector": "Financial Services",
+      "industry": "Insurance - Property & Casualty",
+      "pegRatio": 1.65,
+      "dividendYield": 1.12,
+      "marketCap": 138687119360,
+      "score": 6.0,
+      "newsSentiment": -0.11,
+      "newsSentimentLabel": "Neutral",
+      "newsHeadlines": [
+        {
+          "title": "Here is What to Know Beyond Why Chubb Limited (CB) is a Trending Stock",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-chubb-limited-130005619.html",
+          "sentiment": -0.23
+        },
+        {
+          "title": "CB's Proposed ASSA Deal to Expand Overseas General Insurance Business",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/cbs-proposed-assa-deal-expand-134300743.html",
+          "sentiment": 0.32
+        },
+        {
+          "title": "Raymond James lifts Hartford and Kemper, cuts Chubb in 2027 insurance outlook",
+          "publisher": "Investing.com",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/raymond-james-lifts-hartford-kemper-131317795.html",
+          "sentiment": -0.42
+        }
+      ],
+      "valuationLabel": "Cheap",
+      "peVsSectorPct": -13.0,
+      "sectorMedianPE": 14.6,
+      "sectorPeerCount": 15
+    },
+    {
+      "sym": "PH",
+      "isETF": false,
+      "price": 955.7,
+      "priceStale": false,
+      "high52wk": 1095.44,
+      "low52wk": 811.67,
+      "pctFromHigh": -12.8,
+      "pctFromLow": 17.7,
+      "trend": "Uptrend",
+      "rsi": 55.8,
+      "chg1m": 5.5,
+      "chg3m": -2.1,
+      "chg6m": -1.0,
+      "chg1y": 8.5,
+      "volRatio": 0.23,
+      "peRatio": 32.8,
+      "sector": "Industrials",
+      "industry": "Specialty Industrial Machinery",
+      "pegRatio": 2.15,
+      "dividendYield": 0.84,
+      "marketCap": 120510701568,
+      "score": 6.3,
+      "newsSentiment": 0.39,
+      "newsSentimentLabel": "Positive",
+      "newsHeadlines": [
+        {
+          "title": "Zacks.com featured highlights include Parker-Hannifin, TE Connectivity, Arista Networks, Host Hotels & Resorts and United Rentals",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-parker-075500817.html",
+          "sentiment": 0.42
+        },
+        {
+          "title": "Can Parker-Hannifin Sustain Growth as Aerospace Demand Surges?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/parker-hannifin-sustain-growth-aerospace-164200563.html",
+          "sentiment": 0.73
+        },
+        {
+          "title": "Parker-Hannifin's $12 Billion Bet on Growth Comes With a Big Test: Debt Reduction",
+          "publisher": "MarketBeat",
+          "link": "https://www.marketbeat.com/articles/parker-hannifins-12-billion-bet-on-growth-comes-with-a-big-test-debt-reduction/?utm_source=yahoofinance&utm_medium=yahoofinance",
+          "sentiment": 0.03
+        }
+      ],
+      "valuationLabel": "Fair",
+      "peVsSectorPct": 0.0,
+      "sectorMedianPE": 32.8,
+      "sectorPeerCount": 5
+    },
+    {
       "sym": "PGR",
       "isETF": false,
       "price": 230.46,
@@ -8158,9 +8016,9 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -26.1,
-      "sectorMedianPE": 15.7,
-      "sectorPeerCount": 14
+      "peVsSectorPct": -20.5,
+      "sectorMedianPE": 14.6,
+      "sectorPeerCount": 15
     },
     {
       "sym": "ICE",
@@ -8208,9 +8066,9 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 58.0,
-      "sectorMedianPE": 15.7,
-      "sectorPeerCount": 14
+      "peVsSectorPct": 69.9,
+      "sectorMedianPE": 14.6,
+      "sectorPeerCount": 15
     },
     {
       "sym": "DUK",
@@ -8327,9 +8185,15 @@
       "dividendYield": 3.19,
       "marketCap": 274647138304,
       "score": 8.1,
-      "newsSentiment": 0.36,
+      "newsSentiment": 0.18,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Shell (SHEL) Is Up 1.16% in One Week: What You Should Know",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/shell-shel-1-16-one-160001239.html",
+          "sentiment": 0.0
+        },
         {
           "title": "Shell Completes $1.6B Sprng Energy Exit, Refines Power Strategy",
           "publisher": "Zacks",
@@ -8341,18 +8205,12 @@
           "publisher": "Rigzone.com",
           "link": "https://finance.yahoo.com/energy/articles/shell-exit-silicon-ranch-completes-174923550.html",
           "sentiment": 0.27
-        },
-        {
-          "title": "European Equities Gain as Oil Prices Fall; Shell, Chevron, China Firms Sign Gas Deal With Kazakhstan",
-          "publisher": "MT Newswires",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/european-equities-gain-oil-prices-171842034.html",
-          "sentiment": 0.53
         }
       ],
       "valuationLabel": "Cheap",
       "peVsSectorPct": 0.0,
       "sectorMedianPE": 8.5,
-      "sectorPeerCount": 6
+      "sectorPeerCount": 5
     },
     {
       "sym": "MRSH",
@@ -8400,9 +8258,9 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 65.0,
-      "sectorMedianPE": 15.7,
-      "sectorPeerCount": 14
+      "peVsSectorPct": 77.4,
+      "sectorMedianPE": 14.6,
+      "sectorPeerCount": 15
     },
     {
       "sym": "GD",
@@ -8633,7 +8491,7 @@
       "valuationLabel": "Cheap",
       "peVsSectorPct": -54.1,
       "sectorMedianPE": 8.5,
-      "sectorPeerCount": 6
+      "sectorPeerCount": 5
     },
     {
       "sym": "BP",
@@ -8683,7 +8541,7 @@
       "valuationLabel": "Rich",
       "peVsSectorPct": 50.6,
       "sectorMedianPE": 8.5,
-      "sectorPeerCount": 6
+      "sectorPeerCount": 5
     },
     {
       "sym": "NVS",
@@ -8754,7 +8612,7 @@
       "peRatio": 15.1,
       "sector": "Consumer Defensive",
       "industry": "Tobacco",
-      "pegRatio": 9.65,
+      "pegRatio": 10.01,
       "dividendYield": 5.66,
       "marketCap": 126592942080,
       "score": 3.8,
@@ -8795,7 +8653,7 @@
       "pegRatio": 1.98,
       "dividendYield": 1.45,
       "marketCap": 144894443520,
-      "score": 8.0,
+      "score": 7.4,
       "newsSentiment": 0.13,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
@@ -8818,10 +8676,10 @@
           "sentiment": 0.0
         }
       ],
-      "valuationLabel": "Fair",
-      "peVsSectorPct": 15.9,
-      "sectorMedianPE": 15.7,
-      "sectorPeerCount": 14
+      "valuationLabel": "Rich",
+      "peVsSectorPct": 24.7,
+      "sectorMedianPE": 14.6,
+      "sectorPeerCount": 15
     },
     {
       "sym": "BHP",
@@ -8842,7 +8700,7 @@
       "peRatio": 19.6,
       "sector": "Basic Materials",
       "industry": "Other Industrial Metals & Mining",
-      "pegRatio": 2.55,
+      "pegRatio": 2.57,
       "dividendYield": 5.19,
       "marketCap": 193762197504,
       "score": 6.2,
@@ -8907,9 +8765,9 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 34.4,
-      "sectorMedianPE": 15.7,
-      "sectorPeerCount": 14
+      "peVsSectorPct": 44.5,
+      "sectorMedianPE": 14.6,
+      "sectorPeerCount": 15
     },
     {
       "sym": "UL",
@@ -8962,50 +8820,6 @@
       "sectorPeerCount": 5
     },
     {
-      "sym": "ENB",
-      "isETF": false,
-      "price": 49.29,
-      "priceStale": false,
-      "high52wk": 56.84,
-      "low52wk": 42.67,
-      "pctFromHigh": -13.3,
-      "pctFromLow": 15.5,
-      "trend": "Strong Uptrend",
-      "rsi": 63.1,
-      "chg1m": 6.6,
-      "chg3m": 7.0,
-      "chg6m": -9.9,
-      "chg1y": 9.4,
-      "volRatio": 0.39,
-      "peRatio": 23.7,
-      "sector": "Energy",
-      "industry": "Oil & Gas Midstream",
-      "pegRatio": 84.81,
-      "dividendYield": 5.65,
-      "marketCap": 109965991936,
-      "score": 6.3,
-      "newsSentiment": 0.15,
-      "newsSentimentLabel": "Neutral",
-      "newsHeadlines": [
-        {
-          "title": "Enbridge (TSX:ENB) Stock Looks Reasonable Following 2027 Debt And Growth Plans",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/enbridge-tsx-enb-stock-looks-001254451.html",
-          "sentiment": 0.03
-        },
-        {
-          "title": "Enbridge (TSX:ENB) Completes Medium Term Note Exchange Through Westcoast Energy",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/energy/articles/enbridge-tsx-enb-completes-medium-231340788.html",
-          "sentiment": 0.27
-        }
-      ],
-      "valuationLabel": "Rich",
-      "peVsSectorPct": 178.8,
-      "sectorMedianPE": 8.5,
-      "sectorPeerCount": 6
-    },
-    {
       "sym": "SNY",
       "isETF": false,
       "price": 54.19,
@@ -9056,6 +8870,50 @@
       "sectorPeerCount": 4
     },
     {
+      "sym": "ENB",
+      "isETF": false,
+      "price": 49.29,
+      "priceStale": false,
+      "high52wk": 56.84,
+      "low52wk": 42.67,
+      "pctFromHigh": -13.3,
+      "pctFromLow": 15.5,
+      "trend": "Strong Uptrend",
+      "rsi": 63.1,
+      "chg1m": 6.6,
+      "chg3m": 7.0,
+      "chg6m": -9.9,
+      "chg1y": 9.4,
+      "volRatio": 0.39,
+      "peRatio": 23.7,
+      "sector": "Energy",
+      "industry": "Oil & Gas Midstream",
+      "pegRatio": 84.81,
+      "dividendYield": 5.65,
+      "marketCap": 109965991936,
+      "score": 6.3,
+      "newsSentiment": 0.15,
+      "newsSentimentLabel": "Neutral",
+      "newsHeadlines": [
+        {
+          "title": "Enbridge (TSX:ENB) Stock Looks Reasonable Following 2027 Debt And Growth Plans",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/enbridge-tsx-enb-stock-looks-001254451.html",
+          "sentiment": 0.03
+        },
+        {
+          "title": "Enbridge (TSX:ENB) Completes Medium Term Note Exchange Through Westcoast Energy",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/energy/articles/enbridge-tsx-enb-completes-medium-231340788.html",
+          "sentiment": 0.27
+        }
+      ],
+      "valuationLabel": "Rich",
+      "peVsSectorPct": 178.8,
+      "sectorMedianPE": 8.5,
+      "sectorPeerCount": 5
+    },
+    {
       "sym": "RY",
       "isETF": false,
       "price": 183.25,
@@ -9095,9 +8953,9 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 1.9,
-      "sectorMedianPE": 15.7,
-      "sectorPeerCount": 14
+      "peVsSectorPct": 9.6,
+      "sectorMedianPE": 14.6,
+      "sectorPeerCount": 15
     },
     {
       "sym": "RIO",
@@ -9245,9 +9103,9 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": -1.9,
-      "sectorMedianPE": 15.7,
-      "sectorPeerCount": 14
+      "peVsSectorPct": 5.5,
+      "sectorMedianPE": 14.6,
+      "sectorPeerCount": 15
     },
     {
       "sym": "BUD",
@@ -9268,7 +9126,7 @@
       "peRatio": 15.3,
       "sector": "Consumer Defensive",
       "industry": "Beverages - Brewers",
-      "pegRatio": 1.02,
+      "pegRatio": 1.03,
       "dividendYield": 2.15,
       "marketCap": 148610170880,
       "score": 3.3,
@@ -9286,37 +9144,6 @@
       "peVsSectorPct": 0.0,
       "sectorMedianPE": 15.3,
       "sectorPeerCount": 5
-    },
-    {
-      "sym": "PBR-A",
-      "isETF": false,
-      "price": 14.57,
-      "priceStale": false,
-      "high52wk": 22.47,
-      "low52wk": 9.81,
-      "pctFromHigh": -35.2,
-      "pctFromLow": 48.5,
-      "trend": "Uptrend",
-      "rsi": 53.1,
-      "chg1m": 12.4,
-      "chg3m": -16.7,
-      "chg6m": 8.5,
-      "chg1y": 47.1,
-      "volRatio": 0.18,
-      "peRatio": 3.5,
-      "sector": "Energy",
-      "industry": "Oil & Gas Integrated",
-      "pegRatio": 2.5,
-      "dividendYield": 14.29,
-      "marketCap": 99753705472,
-      "score": 7.5,
-      "newsSentiment": 0.0,
-      "newsSentimentLabel": "Neutral",
-      "newsHeadlines": [],
-      "valuationLabel": "Cheap",
-      "peVsSectorPct": -58.8,
-      "sectorMedianPE": 8.5,
-      "sectorPeerCount": 6
     },
     {
       "sym": "HSBC",
@@ -9364,9 +9191,9 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -35.0,
-      "sectorMedianPE": 15.7,
-      "sectorPeerCount": 14
+      "peVsSectorPct": -30.1,
+      "sectorMedianPE": 14.6,
+      "sectorPeerCount": 15
     },
     {
       "sym": "TTE",
@@ -9410,7 +9237,7 @@
       "valuationLabel": "Cheap",
       "peVsSectorPct": 0.0,
       "sectorMedianPE": 8.5,
-      "sectorPeerCount": 6
+      "sectorPeerCount": 5
     },
     {
       "sym": "SONY",
@@ -9508,9 +9335,9 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 3.8,
-      "sectorMedianPE": 15.7,
-      "sectorPeerCount": 14
+      "peVsSectorPct": 11.6,
+      "sectorMedianPE": 14.6,
+      "sectorPeerCount": 15
     },
     {
       "sym": "SAN",
@@ -9558,9 +9385,9 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -30.6,
-      "sectorMedianPE": 15.7,
-      "sectorPeerCount": 14
+      "peVsSectorPct": -25.3,
+      "sectorMedianPE": 14.6,
+      "sectorPeerCount": 15
     },
     {
       "sym": "UBS",
@@ -9608,9 +9435,9 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": -7.0,
-      "sectorMedianPE": 15.7,
-      "sectorPeerCount": 14
+      "peVsSectorPct": 0.0,
+      "sectorMedianPE": 14.6,
+      "sectorPeerCount": 15
     },
     {
       "sym": "TM",
@@ -9661,6 +9488,100 @@
       "peVsSectorPct": -55.4,
       "sectorMedianPE": 22.6,
       "sectorPeerCount": 6
+    },
+    {
+      "sym": "MUFG",
+      "isETF": false,
+      "price": 19.04,
+      "priceStale": false,
+      "high52wk": 24.26,
+      "low52wk": 15.75,
+      "pctFromHigh": -21.5,
+      "pctFromLow": 20.9,
+      "trend": "Strong Downtrend",
+      "rsi": 42.1,
+      "chg1m": -2.2,
+      "chg3m": -18.9,
+      "chg6m": -5.6,
+      "chg1y": 19.8,
+      "volRatio": 0.26,
+      "peRatio": 12.3,
+      "sector": "Financial Services",
+      "industry": "Banks - Diversified",
+      "pegRatio": 0.56,
+      "dividendYield": 3.14,
+      "marketCap": 214055206912,
+      "score": 3.5,
+      "newsSentiment": 0.1,
+      "newsSentimentLabel": "Neutral",
+      "newsHeadlines": [
+        {
+          "title": "Japan's MUFG, SMBC rebuild their Indonesian banks as the deposit race tightens",
+          "publisher": "IntelliNews",
+          "link": "http://www.intellinews.com/japans-mufg-smbc-rebuild-their-indonesian-banks-as-the-deposit-race-tightens/",
+          "sentiment": 0.0
+        },
+        {
+          "title": "Mitsubishi UFJ (MUFG) is a Top Dividend Stock Right Now: Should You Buy?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mitsubishi-ufj-mufg-top-dividend-154503976.html",
+          "sentiment": 0.2
+        }
+      ],
+      "valuationLabel": "Cheap",
+      "peVsSectorPct": -15.8,
+      "sectorMedianPE": 14.6,
+      "sectorPeerCount": 15
+    },
+    {
+      "sym": "MFG",
+      "isETF": false,
+      "price": 9.37,
+      "priceStale": false,
+      "high52wk": 11.49,
+      "low52wk": 7.28,
+      "pctFromHigh": -18.5,
+      "pctFromLow": 28.7,
+      "trend": "Strong Downtrend",
+      "rsi": 48.5,
+      "chg1m": -0.3,
+      "chg3m": -15.4,
+      "chg6m": -3.5,
+      "chg1y": 28.0,
+      "volRatio": 0.36,
+      "peRatio": 12.3,
+      "sector": "Financial Services",
+      "industry": "Banks - Regional",
+      "pegRatio": 0.66,
+      "dividendYield": 2.65,
+      "marketCap": 112909877248,
+      "score": 4.3,
+      "newsSentiment": 0.06,
+      "newsSentimentLabel": "Neutral",
+      "newsHeadlines": [
+        {
+          "title": "Japan's Mizuho reportedly plans fund to pass buyout debt to savers",
+          "publisher": "IntelliNews",
+          "link": "http://www.intellinews.com/japans-mizuho-reportedly-plans-fund-to-pass-buyout-debt-to-savers/",
+          "sentiment": -0.36
+        },
+        {
+          "title": "Mizuho eyes POWL structure to expand U.S. share sales in Japan, Bloomberg reports",
+          "publisher": "Investing.com",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-eyes-powl-structure-expand-165015090.html",
+          "sentiment": 0.54
+        },
+        {
+          "title": "Datadog Is Still Down 31% From Its High: Why Mizuho Sees 37% Upside",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/datadog-is-still-down-31-from-its-high-why-mizuho-sees-37-upside?ref=yahoofinance&tlnk=yf-261218-vj5wffm7",
+          "sentiment": 0.0
+        }
+      ],
+      "valuationLabel": "Cheap",
+      "peVsSectorPct": -15.8,
+      "sectorMedianPE": 14.6,
+      "sectorPeerCount": 15
     }
   ],
   "hedge": {
@@ -9677,7 +9598,7 @@
     "costPerContract": 446.0
   },
   "market": {
-    "asOf": "2026-12-25T17:07:06.458888+00:00",
+    "asOf": "2026-12-25T18:07:20.451973+00:00",
     "gauges": [
       {
         "key": "qqq",
@@ -9718,7 +9639,7 @@
     ]
   },
   "universe": {
-    "generated_at": "2026-12-24T17:31:40.207144+00:00",
+    "generated_at": "2026-12-25T17:29:22.594815+00:00",
     "size": 50,
     "criteria": {
       "min_market_cap": 100000000000,
@@ -9728,7 +9649,7 @@
         "NYQ"
       ],
       "ranked_by": "avg daily dollar volume (3-month)",
-      "candidates_above_min_cap": 165,
+      "candidates_above_min_cap": 163,
       "min_expiry_open_interest": 20000,
       "options_gate": "applied",
       "momentum_pool_min_market_cap": 20000000000
