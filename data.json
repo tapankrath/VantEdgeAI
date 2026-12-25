@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:07:20.451989+00:00",
+  "generated_at": "2026-12-25T19:07:38.546898+00:00",
   "source": "yfinance (unofficial, free, EOD)",
   "trades": [
     {
@@ -332,9 +332,15 @@
         "expiryOI": 4278565
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.0,
+      "newsSentiment": 0.1,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/",
+          "sentiment": 0.3
+        },
         {
           "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
           "publisher": "24/7 Wall St.",
@@ -596,9 +602,15 @@
         "expiryOI": 473052
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.19,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": -0.03,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/25/forget-alphabet-berkshire-hathaway-s-biggest-ai-opportunity-might-be-hiding-in-plain-sight/",
+          "sentiment": -0.08
+        },
         {
           "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
           "publisher": "TIKR",
@@ -610,12 +622,6 @@
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
           "sentiment": 0.0
-        },
-        {
-          "title": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/",
-          "sentiment": 0.56
         }
       ],
       "volRegime": "Cheap",
@@ -1019,8 +1025,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -2.0,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": -2.4,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6,
       "sector": "Consumer Cyclical"
     },
@@ -1091,7 +1097,7 @@
             "oi": 1855
           }
         ],
-        "expiryOI": 720700
+        "expiryOI": 720698
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.0,
@@ -1206,7 +1212,7 @@
             "oi": 9870
           }
         ],
-        "expiryOI": 1915156
+        "expiryOI": 1913999
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.0,
@@ -1842,7 +1848,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 286.7,
+      "peVsSectorPct": 294.6,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21,
       "sector": "Technology"
@@ -2043,9 +2049,15 @@
         "expiryOI": 181012
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.49,
+      "newsSentiment": 0.36,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/",
+          "sentiment": 0.3
+        },
         {
           "title": "Dell Is Up 25% in a Month and Super Micro Is Up 22%: Take Profits, or Hold On?",
           "publisher": "TIKR",
@@ -2057,12 +2069,6 @@
           "publisher": "GuruFocus.com",
           "link": "https://finance.yahoo.com/technology/ai/articles/dell-stock-rises-132-billion-191231347.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "Super Micro Rises 1%, Dell Up 2% as U.S. and China Extend Trade Truce Six Months",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/super-micro-rises-1-dell-up-2-as-u-s-and-china-extend-trade-truce-six-months?ref=yahoofinance&tlnk=yf-261224-v8r64qr7",
-          "sentiment": 0.68
         }
       ],
       "volRegime": "Cheap",
@@ -2096,7 +2102,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -55.9,
+      "peVsSectorPct": -56.5,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21,
       "sector": "Technology"
@@ -2137,7 +2143,7 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 640.0,
-      "pcOI": 1.18,
+      "pcOI": 1.19,
       "pcVol": 0.88,
       "debitStrategy": true,
       "liquidity": {
@@ -2168,7 +2174,7 @@
             "oi": 897
           }
         ],
-        "expiryOI": 198286
+        "expiryOI": 198238
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.15,
@@ -2284,7 +2290,7 @@
             "oi": 1227
           }
         ],
-        "expiryOI": 126627
+        "expiryOI": 126617
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.16,
@@ -2328,7 +2334,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 22.9,
+      "peVsSectorPct": 22.6,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21,
       "sector": "Technology"
@@ -2676,12 +2682,6 @@
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
-          "title": "Robinhood CEO Says a $1 Trillion IPO Would Need to Hit $1 Quadrillion to Match The Home Depot's 1,000x Return",
-          "publisher": "Benzinga",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/robinhood-ceo-says-1-trillion-163005255.html",
-          "sentiment": 0.0
-        },
-        {
           "title": "Home Depot vs. Lowe's: Which Dividend Stock Is the Better Buy for the Next Decade?",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/home-depot-vs-lowes-which-dividend-stock-better-buy-for-next-decade/",
@@ -2691,6 +2691,12 @@
           "title": "Opinion: Mortgage Rates Will \u201cStay Above 7% in 2027.\u201d Home Depot\u2019s Housing Rebound Will Have to Wait",
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/opinion-mortgage-rates-will-stay-above-7-in-2027-home-depots-housing-rebound-will-have-to-wait?ref=yahoofinance&tlnk=yf-261225-4x8qx5vv",
+          "sentiment": 0.0
+        },
+        {
+          "title": "Here is What to Know Beyond Why The Home Depot, Inc. (HD) is a Trending Stock",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-home-depot-130006965.html",
           "sentiment": 0.0
         }
       ],
@@ -2725,8 +2731,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 2.0,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": 2.4,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6,
       "sector": "Consumer Cyclical"
     },
@@ -2800,26 +2806,26 @@
         "expiryOI": 148058
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.12,
+      "newsSentiment": 0.11,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/",
+          "sentiment": 0.3
+        },
+        {
+          "title": "Cisco (CSCO) Commits CAD 9 Million To Agentic AI Research Consortium",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/technology/ai/articles/cisco-csco-commits-cad-9-180626002.html",
+          "sentiment": 0.03
+        },
         {
           "title": "If You Invested $1000 in Cisco Systems 10 Years Ago, This Is How Much You'd Have Now",
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/stocks/articles/invested-1000-cisco-systems-10-123002517.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "Cisco Systems (CSCO) Rises Higher Than Market: Key Facts",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-rises-higher-214504806.html",
-          "sentiment": 0.0
-        },
-        {
-          "title": "Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/24/cisco-stock-has-surged-73-in-2026-but-its-dividend-grew-just-2-4/",
-          "sentiment": 0.36
         }
       ],
       "volRegime": "Fair",
@@ -3073,7 +3079,7 @@
             "oi": 148
           }
         ],
-        "expiryOI": 90460
+        "expiryOI": 90447
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.09,
@@ -3245,7 +3251,7 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 5.1,
+      "peVsSectorPct": 2.5,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21,
       "sector": "Technology"
@@ -3287,7 +3293,7 @@
       "breakevenMovePct": null,
       "maxLoss": 685.0,
       "pcOI": 0.71,
-      "pcVol": 0.47,
+      "pcVol": 0.46,
       "debitStrategy": false,
       "liquidity": {
         "minOI": 192,
@@ -3580,9 +3586,15 @@
         "expiryOI": 40772
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.22,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": 0.08,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Arista Networks (ANET) Just Gave Investors Something To Think About",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-just-gave-180643989.html",
+          "sentiment": 0.0
+        },
         {
           "title": "If You Invested $1000 in Arista Networks a Decade Ago, This is How Much It'd Be Worth Now",
           "publisher": "Zacks",
@@ -3594,12 +3606,6 @@
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/stocks/articles/brokers-suggest-investing-arista-networks-133003975.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "Arista Networks vs. IBM: Which Stock Is a Better Buy for 2027?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/23/arista-networks-vs-ibm-which-stock-is-a-better-buy-for-2027/",
-          "sentiment": 0.44
         }
       ],
       "volRegime": "Fair",
@@ -3621,7 +3627,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 72.6,
+      "peVsSectorPct": 77.7,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21,
       "sector": "Technology"
@@ -3716,12 +3722,6 @@
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
-          "title": "Investor: Sandisk Is Now His \u201cTop Pick and Largest Position\u201d After Selling Anthropic. Its $88.9 Billion of Contracts Explain Why",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/investor-sandisk-is-now-his-top-pick-and-largest-position-after-selling-anthropic-its-88-9-billion-of-contracts-explain-why?ref=yahoofinance&tlnk=yf-261225-45pw395m",
-          "sentiment": 0.0
-        },
-        {
           "title": "Anthropic\u2019s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/anthropic-s-revenue-grew-1-200-in-nine-months-but-so-did-a-usd104-billion-loss-is-its-stock-worth-buying-for-2027/",
@@ -3731,6 +3731,12 @@
           "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
+          "sentiment": 0.0
+        },
+        {
+          "title": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/buy-alphabet-stock-and-you-get-364-billion-of-spacex-and-anthropic-thrown-in/",
           "sentiment": 0.0
         }
       ],
@@ -3848,11 +3854,11 @@
             "oi": 2819
           }
         ],
-        "expiryOI": 795110
+        "expiryOI": 795095
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.25,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": 0.14,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
           "title": "Micron Now Holds a 9.6% Stake in Wolfspeed After Its $600 Million Deal. Memory Profits Are Buying Into Silicon Carbide",
@@ -3865,12 +3871,6 @@
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/cathie-wood-ai-faces-chip-shortages-that-could-persist-not-the-telecom-bubbles-glut-microns-bears-should-listen?ref=yahoofinance&tlnk=yf-261225-wj528wf5",
           "sentiment": -0.15
-        },
-        {
-          "title": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027.",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/nvidia-and-micron-can-t-make-ai-chips-without-these-2-growth-stocks-here-s-why-they-could-soar-in-2027/",
-          "sentiment": 0.46
         }
       ],
       "volRegime": "Cheap",
@@ -4020,7 +4020,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 1871.0,
+      "peVsSectorPct": 1956.7,
       "sectorMedianPE": 32.8,
       "sectorPeerCount": 5,
       "sector": "Industrials"
@@ -4136,8 +4136,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 1830.2,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": 1800.7,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6,
       "sector": "Consumer Cyclical"
     },
@@ -4227,9 +4227,15 @@
         "expiryOI": 21551
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.19,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": -0.03,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/25/forget-alphabet-berkshire-hathaway-s-biggest-ai-opportunity-might-be-hiding-in-plain-sight/",
+          "sentiment": -0.08
+        },
         {
           "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
           "publisher": "TIKR",
@@ -4241,12 +4247,6 @@
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
           "sentiment": 0.0
-        },
-        {
-          "title": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/",
-          "sentiment": 0.56
         }
       ],
       "volRegime": "Cheap",
@@ -4396,8 +4396,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -56.3,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": -56.5,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6,
       "sector": "Consumer Cyclical"
     },
@@ -4698,15 +4698,9 @@
         "expiryOI": 6549
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.18,
+      "newsSentiment": 0.36,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
-        {
-          "title": "Shell (SHEL) Is Up 1.16% in One Week: What You Should Know",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/shell-shel-1-16-one-160001239.html",
-          "sentiment": 0.0
-        },
         {
           "title": "Shell Completes $1.6B Sprng Energy Exit, Refines Power Strategy",
           "publisher": "Zacks",
@@ -4718,6 +4712,12 @@
           "publisher": "Rigzone.com",
           "link": "https://finance.yahoo.com/energy/articles/shell-exit-silicon-ranch-completes-174923550.html",
           "sentiment": 0.27
+        },
+        {
+          "title": "European Equities Gain as Oil Prices Fall; Shell, Chevron, China Firms Sign Gas Deal With Kazakhstan",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/european-equities-gain-oil-prices-171842034.html",
+          "sentiment": 0.53
         }
       ],
       "volRegime": "Cheap",
@@ -4883,8 +4883,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -61.5,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": -61.8,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4,
       "sector": "Healthcare"
     },
@@ -5138,7 +5138,7 @@
       "breakevenMovePct": null,
       "maxLoss": 69.5,
       "pcOI": 0.45,
-      "pcVol": 0.73,
+      "pcVol": 0.75,
       "debitStrategy": true,
       "liquidity": {
         "minOI": 172,
@@ -5328,8 +5328,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 3.8,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": 3.6,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4,
       "sector": "Healthcare"
     },
@@ -5884,7 +5884,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": 0.0,
+      "peVsSectorPct": -1.2,
       "sectorMedianPE": 8.5,
       "sectorPeerCount": 5,
       "sector": "Energy"
@@ -5956,7 +5956,7 @@
             "oi": 1514
           }
         ],
-        "expiryOI": 19549
+        "expiryOI": 19499
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.13,
@@ -6130,9 +6130,15 @@
       "dividendYield": 0.71,
       "marketCap": 3403919917056,
       "score": 3.4,
-      "newsSentiment": 0.0,
+      "newsSentiment": 0.1,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/",
+          "sentiment": 0.3
+        },
         {
           "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
           "publisher": "24/7 Wall St.",
@@ -6218,9 +6224,15 @@
       "dividendYield": 0.3,
       "marketCap": 3555424731136,
       "score": 6.2,
-      "newsSentiment": 0.19,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": -0.03,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/25/forget-alphabet-berkshire-hathaway-s-biggest-ai-opportunity-might-be-hiding-in-plain-sight/",
+          "sentiment": -0.08
+        },
         {
           "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
           "publisher": "TIKR",
@@ -6232,12 +6244,6 @@
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
           "sentiment": 0.0
-        },
-        {
-          "title": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/",
-          "sentiment": 0.56
         }
       ],
       "valuationLabel": "Cheap",
@@ -6385,8 +6391,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -2.0,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": -2.4,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6
     },
     {
@@ -6729,7 +6735,7 @@
       "chg6m": 84.3,
       "chg1y": 10.3,
       "volRatio": 0.39,
-      "peRatio": 136.9,
+      "peRatio": 139.7,
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "pegRatio": 1.41,
@@ -6759,7 +6765,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 286.7,
+      "peVsSectorPct": 294.6,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21
     },
@@ -6823,16 +6829,22 @@
       "chg6m": -7.2,
       "chg1y": 189.1,
       "volRatio": 0.32,
-      "peRatio": 15.6,
+      "peRatio": 15.4,
       "sector": "Technology",
       "industry": "Computer Hardware",
       "pegRatio": 0.58,
       "dividendYield": 0.68,
       "marketCap": 230526074880,
       "score": 6.6,
-      "newsSentiment": 0.49,
+      "newsSentiment": 0.36,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/",
+          "sentiment": 0.3
+        },
         {
           "title": "Dell Is Up 25% in a Month and Super Micro Is Up 22%: Take Profits, or Hold On?",
           "publisher": "TIKR",
@@ -6844,16 +6856,10 @@
           "publisher": "GuruFocus.com",
           "link": "https://finance.yahoo.com/technology/ai/articles/dell-stock-rises-132-billion-191231347.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "Super Micro Rises 1%, Dell Up 2% as U.S. and China Extend Trade Truce Six Months",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/super-micro-rises-1-dell-up-2-as-u-s-and-china-extend-trade-truce-six-months?ref=yahoofinance&tlnk=yf-261224-v8r64qr7",
-          "sentiment": 0.68
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -55.9,
+      "peVsSectorPct": -56.5,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21
     },
@@ -6923,7 +6929,7 @@
       "chg6m": -51.3,
       "chg1y": 20.5,
       "volRatio": 0.29,
-      "peRatio": 43.5,
+      "peRatio": 43.4,
       "sector": "Technology",
       "industry": "Electronic Components",
       "pegRatio": 2.21,
@@ -6953,7 +6959,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 22.9,
+      "peVsSectorPct": 22.6,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21
     },
@@ -7040,7 +7046,7 @@
       "chg6m": -3.4,
       "chg1y": -2.3,
       "volRatio": 0.23,
-      "peRatio": 23.1,
+      "peRatio": 23.3,
       "sector": "Consumer Cyclical",
       "industry": "Home Improvement Retail",
       "pegRatio": 234.83,
@@ -7050,12 +7056,6 @@
       "newsSentiment": 0.15,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
-        {
-          "title": "Robinhood CEO Says a $1 Trillion IPO Would Need to Hit $1 Quadrillion to Match The Home Depot's 1,000x Return",
-          "publisher": "Benzinga",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/robinhood-ceo-says-1-trillion-163005255.html",
-          "sentiment": 0.0
-        },
         {
           "title": "Home Depot vs. Lowe's: Which Dividend Stock Is the Better Buy for the Next Decade?",
           "publisher": "Motley Fool",
@@ -7067,11 +7067,17 @@
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/opinion-mortgage-rates-will-stay-above-7-in-2027-home-depots-housing-rebound-will-have-to-wait?ref=yahoofinance&tlnk=yf-261225-4x8qx5vv",
           "sentiment": 0.0
+        },
+        {
+          "title": "Here is What to Know Beyond Why The Home Depot, Inc. (HD) is a Trending Stock",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-home-depot-130006965.html",
+          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 2.0,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": 2.4,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6
     },
     {
@@ -7090,7 +7096,7 @@
       "chg6m": 13.9,
       "chg1y": 24.5,
       "volRatio": 0.31,
-      "peRatio": 47.0,
+      "peRatio": 48.0,
       "sector": "Consumer Defensive",
       "industry": "Discount Stores",
       "pegRatio": 3.55,
@@ -7120,7 +7126,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 207.2,
+      "peVsSectorPct": 213.7,
       "sectorMedianPE": 15.3,
       "sectorPeerCount": 5
     },
@@ -7147,26 +7153,26 @@
       "dividendYield": 1.26,
       "marketCap": 525252362240,
       "score": 7.7,
-      "newsSentiment": 0.12,
+      "newsSentiment": 0.11,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/",
+          "sentiment": 0.3
+        },
+        {
+          "title": "Cisco (CSCO) Commits CAD 9 Million To Agentic AI Research Consortium",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/technology/ai/articles/cisco-csco-commits-cad-9-180626002.html",
+          "sentiment": 0.03
+        },
         {
           "title": "If You Invested $1000 in Cisco Systems 10 Years Ago, This Is How Much You'd Have Now",
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/stocks/articles/invested-1000-cisco-systems-10-123002517.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "Cisco Systems (CSCO) Rises Higher Than Market: Key Facts",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-rises-higher-214504806.html",
-          "sentiment": 0.0
-        },
-        {
-          "title": "Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/24/cisco-stock-has-surged-73-in-2026-but-its-dividend-grew-just-2-4/",
-          "sentiment": 0.36
         }
       ],
       "valuationLabel": "Fair",
@@ -7290,7 +7296,7 @@
       "chg6m": -19.1,
       "chg1y": -24.1,
       "volRatio": 0.32,
-      "peRatio": 37.2,
+      "peRatio": 36.3,
       "sector": "Technology",
       "industry": "Software - Application",
       "pegRatio": 0.75,
@@ -7320,7 +7326,7 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 5.1,
+      "peVsSectorPct": 2.5,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21
     },
@@ -7440,16 +7446,22 @@
       "chg6m": 48.8,
       "chg1y": 77.9,
       "volRatio": 0.44,
-      "peRatio": 61.1,
+      "peRatio": 62.9,
       "sector": "Technology",
       "industry": "Computer Hardware",
       "pegRatio": 1.45,
       "dividendYield": 0.0,
       "marketCap": 296318369792,
       "score": 7.3,
-      "newsSentiment": 0.22,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": 0.08,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Arista Networks (ANET) Just Gave Investors Something To Think About",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-just-gave-180643989.html",
+          "sentiment": 0.0
+        },
         {
           "title": "If You Invested $1000 in Arista Networks a Decade Ago, This is How Much It'd Be Worth Now",
           "publisher": "Zacks",
@@ -7461,16 +7473,10 @@
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/stocks/articles/brokers-suggest-investing-arista-networks-133003975.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "Arista Networks vs. IBM: Which Stock Is a Better Buy for 2027?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/23/arista-networks-vs-ibm-which-stock-is-a-better-buy-for-2027/",
-          "sentiment": 0.44
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 72.6,
+      "peVsSectorPct": 77.7,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21
     },
@@ -7497,8 +7503,8 @@
       "dividendYield": 0.08,
       "marketCap": 859512700928,
       "score": 5.9,
-      "newsSentiment": 0.25,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": 0.14,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
           "title": "Micron Now Holds a 9.6% Stake in Wolfspeed After Its $600 Million Deal. Memory Profits Are Buying Into Silicon Carbide",
@@ -7511,12 +7517,6 @@
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/cathie-wood-ai-faces-chip-shortages-that-could-persist-not-the-telecom-bubbles-glut-microns-bears-should-listen?ref=yahoofinance&tlnk=yf-261225-wj528wf5",
           "sentiment": -0.15
-        },
-        {
-          "title": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027.",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/nvidia-and-micron-can-t-make-ai-chips-without-these-2-growth-stocks-here-s-why-they-could-soar-in-2027/",
-          "sentiment": 0.46
         }
       ],
       "valuationLabel": "Cheap",
@@ -7540,7 +7540,7 @@
       "chg6m": 1.3,
       "chg1y": -3.6,
       "volRatio": 0.41,
-      "peRatio": 646.5,
+      "peRatio": 674.6,
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
       "pegRatio": null,
@@ -7570,7 +7570,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 1871.0,
+      "peVsSectorPct": 1956.7,
       "sectorMedianPE": 32.8,
       "sectorPeerCount": 5
     },
@@ -7590,7 +7590,7 @@
       "chg6m": 3.6,
       "chg1y": -17.2,
       "volRatio": 0.41,
-      "peRatio": 437.2,
+      "peRatio": 432.4,
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
       "pegRatio": 38.79,
@@ -7620,8 +7620,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 1830.2,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": 1800.7,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6
     },
     {
@@ -7647,9 +7647,15 @@
       "dividendYield": 0.3,
       "marketCap": 3601035427840,
       "score": 6.3,
-      "newsSentiment": 0.19,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": -0.03,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/25/forget-alphabet-berkshire-hathaway-s-biggest-ai-opportunity-might-be-hiding-in-plain-sight/",
+          "sentiment": -0.08
+        },
         {
           "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
           "publisher": "TIKR",
@@ -7661,12 +7667,6 @@
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
           "sentiment": 0.0
-        },
-        {
-          "title": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/",
-          "sentiment": 0.56
         }
       ],
       "valuationLabel": "Cheap",
@@ -7736,7 +7736,7 @@
       "chg6m": 7.3,
       "chg1y": 28.8,
       "volRatio": 0.43,
-      "peRatio": 41.3,
+      "peRatio": 40.2,
       "sector": "Consumer Cyclical",
       "industry": "Lodging",
       "pegRatio": 0.84,
@@ -7766,8 +7766,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 82.3,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": 76.7,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6
     },
     {
@@ -7816,8 +7816,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -56.3,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": -56.5,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6
     },
     {
@@ -8185,15 +8185,9 @@
       "dividendYield": 3.19,
       "marketCap": 274647138304,
       "score": 8.1,
-      "newsSentiment": 0.18,
+      "newsSentiment": 0.36,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
-        {
-          "title": "Shell (SHEL) Is Up 1.16% in One Week: What You Should Know",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/shell-shel-1-16-one-160001239.html",
-          "sentiment": 0.0
-        },
         {
           "title": "Shell Completes $1.6B Sprng Energy Exit, Refines Power Strategy",
           "publisher": "Zacks",
@@ -8205,6 +8199,12 @@
           "publisher": "Rigzone.com",
           "link": "https://finance.yahoo.com/energy/articles/shell-exit-silicon-ranch-completes-174923550.html",
           "sentiment": 0.27
+        },
+        {
+          "title": "European Equities Gain as Oil Prices Fall; Shell, Chevron, China Firms Sign Gas Deal With Kazakhstan",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/european-equities-gain-oil-prices-171842034.html",
+          "sentiment": 0.53
         }
       ],
       "valuationLabel": "Cheap",
@@ -8228,7 +8228,7 @@
       "chg6m": 28.2,
       "chg1y": 17.1,
       "volRatio": 0.26,
-      "peRatio": 25.9,
+      "peRatio": 25.4,
       "sector": "Financial Services",
       "industry": "Insurance Brokers",
       "pegRatio": 2.67,
@@ -8258,7 +8258,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 77.4,
+      "peVsSectorPct": 74.0,
       "sectorMedianPE": 14.6,
       "sectorPeerCount": 15
     },
@@ -8358,8 +8358,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -61.5,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": -61.8,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4
     },
     {
@@ -8378,7 +8378,7 @@
       "chg6m": -5.3,
       "chg1y": -2.9,
       "volRatio": 0.22,
-      "peRatio": 25.0,
+      "peRatio": 25.2,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
       "pegRatio": 0.56,
@@ -8408,8 +8408,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -3.8,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": -3.6,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4
     },
     {
@@ -8589,8 +8589,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 11.9,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": 11.3,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4
     },
     {
@@ -8835,7 +8835,7 @@
       "chg6m": 26.2,
       "chg1y": 18.0,
       "volRatio": 0.14,
-      "peRatio": 27.0,
+      "peRatio": 27.1,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
       "pegRatio": 0.02,
@@ -8865,8 +8865,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 3.8,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": 3.6,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4
     },
     {
@@ -9211,7 +9211,7 @@
       "chg6m": 11.9,
       "chg1y": 34.6,
       "volRatio": 0.33,
-      "peRatio": 8.5,
+      "peRatio": 8.4,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
       "pegRatio": 0.43,
@@ -9235,7 +9235,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": 0.0,
+      "peVsSectorPct": -1.2,
       "sectorMedianPE": 8.5,
       "sectorPeerCount": 5
     },
@@ -9305,7 +9305,7 @@
       "chg6m": -13.8,
       "chg1y": 17.2,
       "volRatio": 0.36,
-      "peRatio": 16.3,
+      "peRatio": 16.2,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
       "pegRatio": 8.74,
@@ -9335,7 +9335,7 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 11.6,
+      "peVsSectorPct": 11.0,
       "sectorMedianPE": 14.6,
       "sectorPeerCount": 15
     },
@@ -9485,8 +9485,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -55.4,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": -55.6,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6
     },
     {
@@ -9598,7 +9598,7 @@
     "costPerContract": 446.0
   },
   "market": {
-    "asOf": "2026-12-25T18:07:20.451973+00:00",
+    "asOf": "2026-12-25T19:07:38.546886+00:00",
     "gauges": [
       {
         "key": "qqq",
