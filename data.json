@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:07:35.638186+00:00",
+  "generated_at": "2026-12-25T22:07:08.694774+00:00",
   "source": "yfinance (unofficial, free, EOD)",
   "trades": [
     {
@@ -8,7 +8,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 345.67,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$325/335/360/370",
       "hedge": null,
       "exp": "Jan 15",
@@ -152,7 +152,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 466.63,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$515/525",
       "hedge": null,
       "exp": "Jan 29",
@@ -268,7 +268,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 141.83,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$140/130",
       "hedge": null,
       "exp": "Jan 15",
@@ -332,20 +332,20 @@
         "expiryOI": 4278565
       },
       "potIsProfitProb": true,
-      "newsSentiment": -0.06,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.29,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
-          "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/prediction-nvidia-stock-will-make-this-move-after-its-next-earnings-report-according-to-history/",
+          "title": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia\u2019s Tax Answers by Jan",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/singapore-will-charge-megaspeed-which-bought-4-8-billion-of-nvidia-chips-a-senator-wants-nvidias-tax-answers-by-jan?ref=yahoofinance&tlnk=yf-261225-hjmxx3vh",
           "sentiment": 0.0
         },
         {
-          "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html",
-          "sentiment": -0.13
+          "title": "Dell Is the Real Winner in SpaceX\u2019s Reported $250 Billion Nvidia Order",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?ref=yahoofinance&tlnk=yf-261225-wh23xgr5",
+          "sentiment": 0.59
         }
       ],
       "volRegime": "Cheap",
@@ -378,7 +378,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 736.89,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$685/695/785/795",
       "hedge": null,
       "exp": "Jan 15",
@@ -516,7 +516,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 289.2,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$265/275/310/320",
       "hedge": null,
       "exp": "Jan 15",
@@ -660,7 +660,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 311.5,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$330/340",
       "hedge": null,
       "exp": "Jan 15",
@@ -770,7 +770,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 120.04,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$100/110/135/145",
       "hedge": null,
       "exp": "Jan 15",
@@ -914,7 +914,7 @@
       "side": "bull",
       "isETF": false,
       "spot": 274.21,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$260/250",
       "hedge": null,
       "exp": "Jan 22",
@@ -978,15 +978,9 @@
         "expiryOI": 20289
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.48,
+      "newsSentiment": 0.3,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
-        {
-          "title": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/should-you-buy-amazon-stock-after-u-s-retailers-fastest-holiday-sales-growth-since-2022/",
-          "sentiment": 0.72
-        },
         {
           "title": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
           "publisher": "Motley Fool",
@@ -997,6 +991,12 @@
           "title": "Amazon now lists nearly 200,000 cars from 35 brands\u2014and it doesn\u2019t own any of them",
           "publisher": "Fortune",
           "link": "https://finance.yahoo.com/small-business/articles/amazon-now-lists-nearly-200-122800013.html",
+          "sentiment": 0.18
+        },
+        {
+          "title": "Amazon Is Seth Klarman\u2019s Biggest Position: $933 Million, 18% of His Stock Portfolio",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/amazon-is-seth-klarmans-biggest-position-933-million-18-of-his-stock-portfolio?ref=yahoofinance&tlnk=yf-261225-rv895f57",
           "sentiment": 0.18
         }
       ],
@@ -1019,8 +1019,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -2.0,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": -2.4,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6,
       "sector": "Consumer Cyclical"
     },
@@ -1030,7 +1030,7 @@
       "side": "bear",
       "isETF": true,
       "spot": 38.77,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$39/37",
       "hedge": null,
       "exp": "Jan 15",
@@ -1091,7 +1091,7 @@
             "oi": 1855
           }
         ],
-        "expiryOI": 720700
+        "expiryOI": 720698
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.0,
@@ -1129,7 +1129,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 65.59,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$60/62/70/72",
       "hedge": null,
       "exp": "Jan 15",
@@ -1206,7 +1206,7 @@
             "oi": 9870
           }
         ],
-        "expiryOI": 1915156
+        "expiryOI": 1913999
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.0,
@@ -1273,7 +1273,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 80.26,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$88/92",
       "hedge": null,
       "exp": "Jan 15",
@@ -1389,7 +1389,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 209.3,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$225/235",
       "hedge": null,
       "exp": "Jan 15",
@@ -1505,7 +1505,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 156.67,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$170/180",
       "hedge": null,
       "exp": "Jan 15",
@@ -1621,7 +1621,7 @@
       "side": "bull",
       "isETF": false,
       "spot": 259.64,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$265/275",
       "hedge": null,
       "exp": "Jan 8",
@@ -1737,7 +1737,7 @@
       "side": "bull",
       "isETF": false,
       "spot": 208.16,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$215/225",
       "hedge": null,
       "exp": "Jan 22",
@@ -1842,7 +1842,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 286.7,
+      "peVsSectorPct": 294.6,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21,
       "sector": "Technology"
@@ -1853,7 +1853,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 348.11,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$350/330",
       "hedge": null,
       "exp": "Jan 15",
@@ -1917,8 +1917,8 @@
         "expiryOI": 595827
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.0,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.27,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
           "title": "Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback",
@@ -1931,6 +1931,12 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/24/taiwan-semiconductor-manufacturing-tsmc-just-posted-another-monster-month-of-sales-here-s-what-it-says-about-2027/",
           "sentiment": 0.0
+        },
+        {
+          "title": "Strong Earnings Growth and Reasonable Valuation Strengthen Taiwan Semiconductor Manufacturing Co (TSM)",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/strong-earnings-growth-reasonable-valuation-142615205.html",
+          "sentiment": 0.8
         }
       ],
       "volRegime": "Cheap",
@@ -1963,7 +1969,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 369.71,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$310/330/420/440",
       "hedge": null,
       "exp": "Jan 15",
@@ -2096,7 +2102,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -55.9,
+      "peVsSectorPct": -56.5,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21,
       "sector": "Technology"
@@ -2107,7 +2113,7 @@
       "side": "bull",
       "isETF": false,
       "spot": 500.95,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$510/530",
       "hedge": null,
       "exp": "Jan 15",
@@ -2137,7 +2143,7 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 640.0,
-      "pcOI": 1.18,
+      "pcOI": 1.19,
       "pcVol": 0.88,
       "debitStrategy": true,
       "liquidity": {
@@ -2168,18 +2174,12 @@
             "oi": 897
           }
         ],
-        "expiryOI": 198286
+        "expiryOI": 198238
       },
       "potIsProfitProb": true,
-      "newsSentiment": -0.07,
+      "newsSentiment": 0.15,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
-        {
-          "title": "Warning for Palo Alto: Cyber\u2019s 74% Margins Mean a Fight \u201cInto the Stone Age,\u201d per Josh Brown",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/warning-for-palo-alto-cybers-74-margins-mean-a-fight-into-the-stone-age-per-josh-brown?ref=yahoofinance&tlnk=yf-261225-mfc32g2m",
-          "sentiment": -0.66
-        },
         {
           "title": "Satya Nadella: Cyber Defense Will Be \u201ca Permanent Tax on the World.\u201d Who Collects: Microsoft or Palo Alto?",
           "publisher": "TIKR",
@@ -2191,6 +2191,12 @@
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133002064.html",
           "sentiment": 0.32
+        },
+        {
+          "title": "Palo Alto Stock Closes Above $500 for the First Time, Up 172% in 2026. Buy or Sell?",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/palo-alto-stock-closes-above-500-for-the-first-time-up-172-in-2026-buy-or-sell/",
+          "sentiment": 0.0
         }
       ],
       "volRegime": "Cheap",
@@ -2223,7 +2229,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 107.11,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$105/98",
       "hedge": null,
       "exp": "Jan 15",
@@ -2284,7 +2290,7 @@
             "oi": 1227
           }
         ],
-        "expiryOI": 126627
+        "expiryOI": 126617
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.16,
@@ -2328,7 +2334,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 22.9,
+      "peVsSectorPct": 22.6,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21,
       "sector": "Technology"
@@ -2339,7 +2345,7 @@
       "side": "neutral",
       "isETF": true,
       "spot": 740.23,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$718/720/762/764",
       "hedge": null,
       "exp": "Jan 22",
@@ -2459,7 +2465,7 @@
       "side": "neutral",
       "isETF": true,
       "spot": 680.84,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$660/662/698/700",
       "hedge": null,
       "exp": "Jan 8",
@@ -2592,7 +2598,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 332.4,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$310/320/350/360",
       "hedge": null,
       "exp": "Jan 15",
@@ -2682,16 +2688,16 @@
           "sentiment": 0.49
         },
         {
-          "title": "Robinhood CEO Says a $1 Trillion IPO Would Need to Hit $1 Quadrillion to Match The Home Depot's 1,000x Return",
-          "publisher": "Benzinga",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/robinhood-ceo-says-1-trillion-163005255.html",
-          "sentiment": 0.0
-        },
-        {
           "title": "Home Depot vs. Lowe's: Which Dividend Stock Is the Better Buy for the Next Decade?",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/home-depot-vs-lowes-which-dividend-stock-better-buy-for-next-decade/",
           "sentiment": 0.44
+        },
+        {
+          "title": "Opinion: Mortgage Rates Will \u201cStay Above 7% in 2027.\u201d Home Depot\u2019s Housing Rebound Will Have to Wait",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/opinion-mortgage-rates-will-stay-above-7-in-2027-home-depots-housing-rebound-will-have-to-wait?ref=yahoofinance&tlnk=yf-261225-4x8qx5vv",
+          "sentiment": 0.0
         }
       ],
       "volRegime": "Rich",
@@ -2725,8 +2731,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 2.0,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": 2.4,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6,
       "sector": "Consumer Cyclical"
     },
@@ -2736,7 +2742,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 1051.81,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$1005/1015/1100/1110",
       "hedge": null,
       "exp": "Jan 15",
@@ -2869,7 +2875,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 207.2,
+      "peVsSectorPct": 213.7,
       "sectorMedianPE": 15.3,
       "sectorPeerCount": 5,
       "sector": "Consumer Defensive"
@@ -2880,7 +2886,7 @@
       "side": "bull",
       "isETF": false,
       "spot": 133.23,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$140/150",
       "hedge": null,
       "exp": "Mar 19",
@@ -2996,7 +3002,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 160.61,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$135/145/185/195",
       "hedge": null,
       "exp": "Jan 15",
@@ -3140,7 +3146,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 813.74,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$730/750/890/910",
       "hedge": null,
       "exp": "Jan 15",
@@ -3217,7 +3223,7 @@
             "oi": 148
           }
         ],
-        "expiryOI": 90460
+        "expiryOI": 90447
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.05,
@@ -3284,7 +3290,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 61.67,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$65/67",
       "hedge": null,
       "exp": "Jan 8",
@@ -3389,7 +3395,7 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 5.1,
+      "peVsSectorPct": 2.5,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21,
       "sector": "Technology"
@@ -3400,7 +3406,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 212.42,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$180/190/240/250",
       "hedge": null,
       "exp": "Jan 8",
@@ -3431,7 +3437,7 @@
       "breakevenMovePct": null,
       "maxLoss": 685.0,
       "pcOI": 0.71,
-      "pcVol": 0.47,
+      "pcVol": 0.46,
       "debitStrategy": false,
       "liquidity": {
         "minOI": 192,
@@ -3544,7 +3550,7 @@
       "side": "bull",
       "isETF": false,
       "spot": 398.38,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$405/415",
       "hedge": null,
       "exp": "Jan 8",
@@ -3660,7 +3666,7 @@
       "side": "bull",
       "isETF": false,
       "spot": 234.54,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$250/270",
       "hedge": null,
       "exp": "Mar 19",
@@ -3765,7 +3771,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 72.6,
+      "peVsSectorPct": 77.7,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21,
       "sector": "Technology"
@@ -3776,7 +3782,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 157.05,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$125/135/185/195",
       "hedge": null,
       "exp": "Jan 15",
@@ -3860,12 +3866,6 @@
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
-          "title": "Investor: Sandisk Is Now His \u201cTop Pick and Largest Position\u201d After Selling Anthropic. Its $88.9 Billion of Contracts Explain Why",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/investor-sandisk-is-now-his-top-pick-and-largest-position-after-selling-anthropic-its-88-9-billion-of-contracts-explain-why?ref=yahoofinance&tlnk=yf-261225-45pw395m",
-          "sentiment": 0.0
-        },
-        {
           "title": "Anthropic\u2019s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/anthropic-s-revenue-grew-1-200-in-nine-months-but-so-did-a-usd104-billion-loss-is-its-stock-worth-buying-for-2027/",
@@ -3875,6 +3875,12 @@
           "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
+          "sentiment": 0.0
+        },
+        {
+          "title": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/buy-alphabet-stock-and-you-get-364-billion-of-spacex-and-anthropic-thrown-in/",
           "sentiment": 0.0
         }
       ],
@@ -3915,7 +3921,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 760.19,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$670/690/850/870",
       "hedge": null,
       "exp": "Jan 15",
@@ -3992,10 +3998,10 @@
             "oi": 2819
           }
         ],
-        "expiryOI": 795110
+        "expiryOI": 795095
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.0,
+      "newsSentiment": 0.1,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
@@ -4003,6 +4009,18 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/micron-is-up-225-in-the-past-year-has-the-window-to-buy-the-stock-closed/",
           "sentiment": 0.0
+        },
+        {
+          "title": "Micron Now Holds a 9.6% Stake in Wolfspeed After Its $600 Million Deal. Memory Profits Are Buying Into Silicon Carbide",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/micron-now-holds-a-9-6-stake-in-wolfspeed-after-its-600-million-deal-memory-profits-are-buying-into-silicon-carbide?ref=yahoofinance&tlnk=yf-261225-j5v5vj23",
+          "sentiment": 0.44
+        },
+        {
+          "title": "Cathie Wood: AI Faces \u201cChip Shortages That Could Persist,\u201d Not the Telecom Bubble\u2019s Glut. Micron\u2019s Bears Should Listen",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/cathie-wood-ai-faces-chip-shortages-that-could-persist-not-the-telecom-bubbles-glut-microns-bears-should-listen?ref=yahoofinance&tlnk=yf-261225-wj528wf5",
+          "sentiment": -0.15
         }
       ],
       "volRegime": "Cheap",
@@ -4047,7 +4065,7 @@
       "side": "bull",
       "isETF": false,
       "spot": 155.15,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$145/135",
       "hedge": null,
       "exp": "Jan 22",
@@ -4152,7 +4170,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 1871.0,
+      "peVsSectorPct": 1956.7,
       "sectorMedianPE": 32.8,
       "sectorPeerCount": 5,
       "sector": "Industrials"
@@ -4163,7 +4181,7 @@
       "side": "bull",
       "isETF": false,
       "spot": 393.52,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$400/410",
       "hedge": null,
       "exp": "Jan 8",
@@ -4268,8 +4286,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 1830.2,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": 1800.7,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6,
       "sector": "Consumer Cyclical"
     },
@@ -4279,7 +4297,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 292.91,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$265/275/315/325",
       "hedge": null,
       "exp": "Jan 22",
@@ -4423,7 +4441,7 @@
       "side": "bull",
       "isETF": false,
       "spot": 266.81,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$240/220",
       "hedge": null,
       "exp": "May 21",
@@ -4534,7 +4552,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 403.45,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$370/390/430/450",
       "hedge": null,
       "exp": "Jan 15",
@@ -4611,7 +4629,7 @@
             "oi": 355
           }
         ],
-        "expiryOI": 12691
+        "expiryOI": 12676
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.12,
@@ -4667,8 +4685,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 82.3,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": 76.7,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6,
       "sector": "Consumer Cyclical"
     },
@@ -4678,7 +4696,7 @@
       "side": "bull",
       "isETF": false,
       "spot": 90.13,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$85/75",
       "hedge": null,
       "exp": "Jan 15",
@@ -4783,8 +4801,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -56.3,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": -56.5,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6,
       "sector": "Consumer Cyclical"
     },
@@ -4794,7 +4812,7 @@
       "side": "bull",
       "isETF": false,
       "spot": 77.42,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$72/68",
       "hedge": null,
       "exp": "Jan 15",
@@ -4910,7 +4928,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 362.98,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$340/350/380/390",
       "hedge": null,
       "exp": "Jan 15",
@@ -4987,7 +5005,7 @@
             "oi": 874
           }
         ],
-        "expiryOI": 20180
+        "expiryOI": 20123
       },
       "potIsProfitProb": false,
       "newsSentiment": -0.11,
@@ -5054,7 +5072,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 230.46,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$195/210/240/260",
       "hedge": null,
       "exp": "Jan 15",
@@ -5131,7 +5149,7 @@
             "oi": 304
           }
         ],
-        "expiryOI": 24648
+        "expiryOI": 24630
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.0,
@@ -5198,7 +5216,7 @@
       "side": "bull",
       "isETF": false,
       "spot": 181.88,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$175/165",
       "hedge": null,
       "exp": "Jan 15",
@@ -5314,7 +5332,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 129.14,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$115/125/135/145",
       "hedge": null,
       "exp": "Jan 15",
@@ -5391,18 +5409,12 @@
             "oi": 1749
           }
         ],
-        "expiryOI": 32355
+        "expiryOI": 32158
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.24,
+      "newsSentiment": 0.44,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
-        {
-          "title": "Duke Energy (DUK) Stock Could Be 22% Overvalued As FERC Complaint Looms",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-duk-stock-could-200922061.html",
-          "sentiment": -0.18
-        },
         {
           "title": "Duke Energy (DUK) Laps the Stock Market: Here's Why",
           "publisher": "Zacks",
@@ -5414,6 +5426,12 @@
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/how-many-shares-of-southern-company-wec-energy-or-duke-energy-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261224-v2pc7wq9",
           "sentiment": 0.61
+        },
+        {
+          "title": "How Many Shares of Ameren, Duke Energy or Public Service Enterprise Pay $1,000 a Month in Dividends?",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/how-many-shares-of-ameren-duke-energy-or-public-service-enterprise-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261224-7f476vh6",
+          "sentiment": 0.44
         }
       ],
       "volRegime": "Rich",
@@ -5453,7 +5471,7 @@
       "side": "bull",
       "isETF": false,
       "spot": 133.04,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$130/120",
       "hedge": null,
       "exp": "Jan 15",
@@ -5564,7 +5582,7 @@
       "side": "bull",
       "isETF": false,
       "spot": 98.05,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$100/110",
       "hedge": null,
       "exp": "Apr 16",
@@ -5628,15 +5646,9 @@
         "expiryOI": 6549
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.18,
+      "newsSentiment": 0.36,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
-        {
-          "title": "Shell (SHEL) Is Up 1.16% in One Week: What You Should Know",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/shell-shel-1-16-one-160001239.html",
-          "sentiment": 0.0
-        },
         {
           "title": "Shell Completes $1.6B Sprng Energy Exit, Refines Power Strategy",
           "publisher": "Zacks",
@@ -5648,6 +5660,12 @@
           "publisher": "Rigzone.com",
           "link": "https://finance.yahoo.com/energy/articles/shell-exit-silicon-ranch-completes-174923550.html",
           "sentiment": 0.27
+        },
+        {
+          "title": "European Equities Gain as Oil Prices Fall; Shell, Chevron, China Firms Sign Gas Deal With Kazakhstan",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/european-equities-gain-oil-prices-171842034.html",
+          "sentiment": 0.53
         }
       ],
       "volRegime": "Cheap",
@@ -5680,7 +5698,7 @@
       "side": "bull",
       "isETF": false,
       "spot": 381.32,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$370/350",
       "hedge": null,
       "exp": "Jan 15",
@@ -5796,7 +5814,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 39.61,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$32/38/42/48",
       "hedge": null,
       "exp": "Jan 15",
@@ -5929,8 +5947,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -61.5,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": -61.8,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4,
       "sector": "Healthcare"
     },
@@ -5940,7 +5958,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 178.47,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$160/170/190/200",
       "hedge": null,
       "exp": "Jan 15",
@@ -6073,8 +6091,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -3.8,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": -3.6,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4,
       "sector": "Healthcare"
     },
@@ -6084,7 +6102,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 205.03,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$220/240",
       "hedge": null,
       "exp": "Jan 15",
@@ -6114,7 +6132,7 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 1912.5,
-      "pcOI": 1.78,
+      "pcOI": 1.79,
       "pcVol": 0.87,
       "debitStrategy": false,
       "liquidity": {
@@ -6145,7 +6163,7 @@
             "oi": 891
           }
         ],
-        "expiryOI": 24898
+        "expiryOI": 24831
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.22,
@@ -6200,7 +6218,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 16.38,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$21/23",
       "hedge": null,
       "exp": "Jun 17",
@@ -6297,7 +6315,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 43.45,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$43/41",
       "hedge": null,
       "exp": "Feb 19",
@@ -6328,7 +6346,7 @@
       "breakevenMovePct": null,
       "maxLoss": 69.5,
       "pcOI": 0.45,
-      "pcVol": 0.73,
+      "pcVol": 0.75,
       "debitStrategy": true,
       "liquidity": {
         "minOI": 172,
@@ -6413,7 +6431,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 152.55,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$135/145/160/170",
       "hedge": null,
       "exp": "Jan 15",
@@ -6546,8 +6564,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 11.9,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": 11.3,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4,
       "sector": "Healthcare"
     },
@@ -6557,84 +6575,84 @@
       "side": "neutral",
       "isETF": false,
       "spot": 59.01,
-      "spotPriceStale": false,
-      "strike": "$40/50/80/90",
+      "spotPriceStale": true,
+      "strike": "$47/55/65/75",
       "hedge": null,
-      "exp": "Jan 21",
-      "dte": 392,
+      "exp": "Jan 15",
+      "dte": 21,
       "backExp": null,
       "backExpDate": null,
-      "pot": 41,
-      "ap": 17.9,
+      "pot": 20,
+      "ap": 35.6,
       "ivr": 4,
       "ivRankLimited": false,
-      "dailyReturn": 0.49,
-      "roc": 19.25,
-      "score": 4.0,
+      "dailyReturn": 0.98,
+      "roc": 2.05,
+      "score": 5.8,
       "buy": false,
       "momentum": "neutral",
       "ret3m": 7.8,
       "sell": true,
       "ema": true,
-      "earningsSoon": true,
+      "earningsSoon": false,
       "daysToEarnings": 48,
       "marginOfSafety": true,
-      "delta": -0.01,
-      "iv": 25.9,
-      "premium": 1.93,
-      "breakeven": 48.08,
-      "breakevenLow": 48.08,
-      "breakevenHigh": 81.92,
+      "delta": -0.08,
+      "iv": 24.1,
+      "premium": 0.21,
+      "breakeven": 54.8,
+      "breakevenLow": 54.8,
+      "breakevenHigh": 65.2,
       "breakevenMovePct": null,
-      "maxLoss": 807.5,
-      "pcOI": 0.36,
-      "pcVol": 0.23,
+      "maxLoss": 979.5,
+      "pcOI": 0.75,
+      "pcVol": 0.54,
       "debitStrategy": false,
       "liquidity": {
-        "minOI": 228,
-        "worstSpreadPct": 94.7,
-        "midPremium": 1.92,
-        "fillPremium": 1.54,
+        "minOI": 1253,
+        "worstSpreadPct": null,
+        "midPremium": null,
+        "fillPremium": null,
         "weakLeg": {
           "type": "put",
-          "strike": 50.0,
-          "action": "sell"
+          "strike": 47.0,
+          "action": "buy"
         },
         "legQuotes": [
           {
             "type": "put",
-            "strike": 50.0,
+            "strike": 55.0,
             "action": "sell",
-            "bid": 2.2,
-            "ask": 2.75,
-            "oi": 228
+            "bid": 0.2,
+            "ask": 0.25,
+            "oi": 1860
           },
           {
             "type": "put",
-            "strike": 40.0,
+            "strike": 47.0,
             "action": "buy",
-            "bid": 0.7,
-            "ask": 1.0,
-            "oi": 249
+            "bid": 0.0,
+            "ask": 0.05,
+            "oi": 1253
           },
           {
             "type": "call",
-            "strike": 80.0,
+            "strike": 65.0,
             "action": "sell",
-            "bid": 0.65,
-            "ask": 0.9,
-            "oi": 527
+            "bid": 0.0,
+            "ask": 0.05,
+            "oi": 3557
           },
           {
             "type": "call",
-            "strike": 90.0,
+            "strike": 75.0,
             "action": "buy",
-            "bid": 0.25,
-            "ask": 0.7,
-            "oi": 1662
+            "bid": 0.0,
+            "ask": 0.05,
+            "oi": 4385
           }
         ],
-        "expiryOI": 18032
+        "expiryOI": 34430
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.74,
@@ -6648,31 +6666,31 @@
         }
       ],
       "volRegime": "Rich",
-      "ivRvRatio": 1.38,
+      "ivRvRatio": 1.28,
       "realizedVol": 18.8,
-      "expDate": "2028-01-21",
+      "expDate": "2027-01-15",
       "legs": [
         {
           "type": "put",
-          "strike": 50.0,
+          "strike": 55.0,
           "action": "sell",
           "qty": 1
         },
         {
           "type": "put",
-          "strike": 40.0,
+          "strike": 47.0,
           "action": "buy",
           "qty": 1
         },
         {
           "type": "call",
-          "strike": 80.0,
+          "strike": 65.0,
           "action": "sell",
           "qty": 1
         },
         {
           "type": "call",
-          "strike": 90.0,
+          "strike": 75.0,
           "action": "buy",
           "qty": 1
         }
@@ -6689,7 +6707,7 @@
       "side": "bull",
       "isETF": false,
       "spot": 28.16,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$25/20",
       "hedge": null,
       "exp": "Jan 15",
@@ -6805,7 +6823,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 76.24,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$68/72/82/88",
       "hedge": null,
       "exp": "Jan 15",
@@ -6949,7 +6967,7 @@
       "side": "bull",
       "isETF": false,
       "spot": 54.19,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$52/48",
       "hedge": null,
       "exp": "Jan 15",
@@ -7054,8 +7072,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 3.8,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": 3.6,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4,
       "sector": "Healthcare"
     },
@@ -7065,7 +7083,7 @@
       "side": "bull",
       "isETF": false,
       "spot": 49.29,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$48/42",
       "hedge": null,
       "exp": "Jan 15",
@@ -7126,7 +7144,7 @@
             "oi": 1492
           }
         ],
-        "expiryOI": 31789
+        "expiryOI": 31782
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.15,
@@ -7175,7 +7193,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 183.25,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$185/175",
       "hedge": null,
       "exp": "Jan 15",
@@ -7285,7 +7303,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 78.29,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$82/88",
       "hedge": null,
       "exp": "Jan 15",
@@ -7401,7 +7419,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 142.69,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$155/165",
       "hedge": null,
       "exp": "Jan 15",
@@ -7517,7 +7535,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 109.85,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$115/125",
       "hedge": null,
       "exp": "Jan 15",
@@ -7547,7 +7565,7 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 987.5,
-      "pcOI": 1.44,
+      "pcOI": 1.45,
       "pcVol": 1.46,
       "debitStrategy": false,
       "liquidity": {
@@ -7578,7 +7596,7 @@
             "oi": 2413
           }
         ],
-        "expiryOI": 33887
+        "expiryOI": 33535
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.21,
@@ -7633,7 +7651,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 75.47,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$80/85",
       "hedge": null,
       "exp": "Jan 15",
@@ -7663,7 +7681,7 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 480.0,
-      "pcOI": 0.6,
+      "pcOI": 0.59,
       "pcVol": 0.39,
       "debitStrategy": false,
       "liquidity": {
@@ -7694,7 +7712,7 @@
             "oi": 1287
           }
         ],
-        "expiryOI": 30214
+        "expiryOI": 29965
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.0,
@@ -7737,7 +7755,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 78.41,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$90/100",
       "hedge": null,
       "exp": "Mar 19",
@@ -7853,7 +7871,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 84.92,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$85/80",
       "hedge": null,
       "exp": "Jan 15",
@@ -7952,7 +7970,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": 0.0,
+      "peVsSectorPct": -1.2,
       "sectorMedianPE": 8.5,
       "sectorPeerCount": 5,
       "sector": "Energy"
@@ -7963,7 +7981,7 @@
       "side": "neutral",
       "isETF": false,
       "spot": 26.56,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$18/22/30/35",
       "hedge": null,
       "exp": "Mar 19",
@@ -8107,7 +8125,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 148.85,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$155/165",
       "hedge": null,
       "exp": "Jan 15",
@@ -8138,7 +8156,7 @@
       "breakevenMovePct": null,
       "maxLoss": 980.0,
       "pcOI": 1.27,
-      "pcVol": 0.37,
+      "pcVol": 0.38,
       "debitStrategy": false,
       "liquidity": {
         "minOI": 694,
@@ -8212,7 +8230,7 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 11.6,
+      "peVsSectorPct": 11.0,
       "sectorMedianPE": 14.6,
       "sectorPeerCount": 15,
       "sector": "Financial Services"
@@ -8223,7 +8241,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 11.45,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$14/16",
       "hedge": null,
       "exp": "Mar 19",
@@ -8339,7 +8357,7 @@
       "side": "bear",
       "isETF": false,
       "spot": 44.16,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$48/52",
       "hedge": null,
       "exp": "Jan 15",
@@ -8455,7 +8473,7 @@
       "side": "bull",
       "isETF": false,
       "spot": 221.43,
-      "spotPriceStale": false,
+      "spotPriceStale": true,
       "strike": "$210/195",
       "hedge": null,
       "exp": "Jan 15",
@@ -8516,7 +8534,7 @@
             "oi": 154
           }
         ],
-        "expiryOI": 5848
+        "expiryOI": 5847
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.03,
@@ -8560,8 +8578,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -55.4,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": -55.6,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6,
       "sector": "Consumer Cyclical"
     }
@@ -8571,7 +8589,7 @@
       "sym": "AAPL",
       "isETF": false,
       "price": 345.67,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 360.83,
       "low52wk": 242.57,
       "pctFromHigh": -4.2,
@@ -8621,7 +8639,7 @@
       "sym": "MSFT",
       "isETF": false,
       "price": 466.63,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 558.07,
       "low52wk": 347.87,
       "pctFromHigh": -16.4,
@@ -8671,7 +8689,7 @@
       "sym": "NVDA",
       "isETF": false,
       "price": 141.83,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 242.98,
       "low52wk": 118.25,
       "pctFromHigh": -41.6,
@@ -8690,20 +8708,20 @@
       "dividendYield": 0.71,
       "marketCap": 3403919917056,
       "score": 3.4,
-      "newsSentiment": -0.06,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.29,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
-          "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/prediction-nvidia-stock-will-make-this-move-after-its-next-earnings-report-according-to-history/",
+          "title": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia\u2019s Tax Answers by Jan",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/singapore-will-charge-megaspeed-which-bought-4-8-billion-of-nvidia-chips-a-senator-wants-nvidias-tax-answers-by-jan?ref=yahoofinance&tlnk=yf-261225-hjmxx3vh",
           "sentiment": 0.0
         },
         {
-          "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html",
-          "sentiment": -0.13
+          "title": "Dell Is the Real Winner in SpaceX\u2019s Reported $250 Billion Nvidia Order",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?ref=yahoofinance&tlnk=yf-261225-wh23xgr5",
+          "sentiment": 0.59
         }
       ],
       "valuationLabel": "Cheap",
@@ -8715,7 +8733,7 @@
       "sym": "META",
       "isETF": false,
       "price": 736.89,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 779.22,
       "low52wk": 518.97,
       "pctFromHigh": -5.4,
@@ -8759,7 +8777,7 @@
       "sym": "GOOG",
       "isETF": false,
       "price": 289.2,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 403.65,
       "low52wk": 255.82,
       "pctFromHigh": -28.4,
@@ -8809,7 +8827,7 @@
       "sym": "JPM",
       "isETF": false,
       "price": 311.5,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 364.68,
       "low52wk": 275.06,
       "pctFromHigh": -14.6,
@@ -8853,7 +8871,7 @@
       "sym": "ORCL",
       "isETF": false,
       "price": 120.04,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 248.46,
       "low52wk": 92.27,
       "pctFromHigh": -51.7,
@@ -8903,7 +8921,7 @@
       "sym": "AMZN",
       "isETF": false,
       "price": 274.21,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 287.2,
       "low52wk": 196.0,
       "pctFromHigh": -4.5,
@@ -8922,15 +8940,9 @@
       "dividendYield": 0.0,
       "marketCap": 2965070413824,
       "score": 9.0,
-      "newsSentiment": 0.48,
+      "newsSentiment": 0.3,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
-        {
-          "title": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/should-you-buy-amazon-stock-after-u-s-retailers-fastest-holiday-sales-growth-since-2022/",
-          "sentiment": 0.72
-        },
         {
           "title": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
           "publisher": "Motley Fool",
@@ -8942,18 +8954,24 @@
           "publisher": "Fortune",
           "link": "https://finance.yahoo.com/small-business/articles/amazon-now-lists-nearly-200-122800013.html",
           "sentiment": 0.18
+        },
+        {
+          "title": "Amazon Is Seth Klarman\u2019s Biggest Position: $933 Million, 18% of His Stock Portfolio",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/amazon-is-seth-klarmans-biggest-position-933-million-18-of-his-stock-portfolio?ref=yahoofinance&tlnk=yf-261225-rv895f57",
+          "sentiment": 0.18
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -2.0,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": -2.4,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6
     },
     {
       "sym": "SOXL",
       "isETF": true,
       "price": 38.77,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 301.8,
       "low52wk": 24.61,
       "pctFromHigh": -87.2,
@@ -8987,7 +9005,7 @@
       "sym": "TQQQ",
       "isETF": true,
       "price": 54.49,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 87.39,
       "low52wk": 37.02,
       "pctFromHigh": -37.6,
@@ -9027,7 +9045,7 @@
       "sym": "NFLX",
       "isETF": false,
       "price": 65.59,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 108.95,
       "low52wk": 56.56,
       "pctFromHigh": -39.8,
@@ -9077,7 +9095,7 @@
       "sym": "NOW",
       "isETF": false,
       "price": 80.26,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 159.5,
       "low52wk": 74.24,
       "pctFromHigh": -49.7,
@@ -9127,7 +9145,7 @@
       "sym": "ADBE",
       "isETF": false,
       "price": 209.3,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 356.68,
       "low52wk": 190.12,
       "pctFromHigh": -41.3,
@@ -9177,7 +9195,7 @@
       "sym": "CRM",
       "isETF": false,
       "price": 156.67,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 267.05,
       "low52wk": 145.65,
       "pctFromHigh": -41.3,
@@ -9227,7 +9245,7 @@
       "sym": "CRWD",
       "isETF": false,
       "price": 259.64,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 286.99,
       "low52wk": 85.68,
       "pctFromHigh": -9.5,
@@ -9277,7 +9295,7 @@
       "sym": "PLTR",
       "isETF": false,
       "price": 208.16,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 212.94,
       "low52wk": 106.37,
       "pctFromHigh": -2.2,
@@ -9289,7 +9307,7 @@
       "chg6m": 84.3,
       "chg1y": 10.3,
       "volRatio": 0.39,
-      "peRatio": 136.9,
+      "peRatio": 139.7,
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "pegRatio": 1.41,
@@ -9319,7 +9337,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 286.7,
+      "peVsSectorPct": 294.6,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21
     },
@@ -9327,7 +9345,7 @@
       "sym": "TSM",
       "isETF": false,
       "price": 348.11,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 485.96,
       "low52wk": 295.27,
       "pctFromHigh": -28.4,
@@ -9346,8 +9364,8 @@
       "dividendYield": 1.16,
       "marketCap": 1805463060480,
       "score": 3.5,
-      "newsSentiment": 0.0,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.27,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
           "title": "Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback",
@@ -9360,6 +9378,12 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/24/taiwan-semiconductor-manufacturing-tsmc-just-posted-another-monster-month-of-sales-here-s-what-it-says-about-2027/",
           "sentiment": 0.0
+        },
+        {
+          "title": "Strong Earnings Growth and Reasonable Valuation Strengthen Taiwan Semiconductor Manufacturing Co (TSM)",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/strong-earnings-growth-reasonable-valuation-142615205.html",
+          "sentiment": 0.8
         }
       ],
       "valuationLabel": "Cheap",
@@ -9371,7 +9395,7 @@
       "sym": "DELL",
       "isETF": false,
       "price": 369.71,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 594.69,
       "low52wk": 109.55,
       "pctFromHigh": -37.8,
@@ -9383,7 +9407,7 @@
       "chg6m": -7.2,
       "chg1y": 189.1,
       "volRatio": 0.32,
-      "peRatio": 15.6,
+      "peRatio": 15.4,
       "sector": "Technology",
       "industry": "Computer Hardware",
       "pegRatio": 0.58,
@@ -9413,7 +9437,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -55.9,
+      "peVsSectorPct": -56.5,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21
     },
@@ -9421,7 +9445,7 @@
       "sym": "PANW",
       "isETF": false,
       "price": 500.95,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 506.91,
       "low52wk": 139.57,
       "pctFromHigh": -1.2,
@@ -9440,15 +9464,9 @@
       "dividendYield": 0.0,
       "marketCap": 411279949824,
       "score": 7.3,
-      "newsSentiment": -0.07,
+      "newsSentiment": 0.15,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
-        {
-          "title": "Warning for Palo Alto: Cyber\u2019s 74% Margins Mean a Fight \u201cInto the Stone Age,\u201d per Josh Brown",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/warning-for-palo-alto-cybers-74-margins-mean-a-fight-into-the-stone-age-per-josh-brown?ref=yahoofinance&tlnk=yf-261225-mfc32g2m",
-          "sentiment": -0.66
-        },
         {
           "title": "Satya Nadella: Cyber Defense Will Be \u201ca Permanent Tax on the World.\u201d Who Collects: Microsoft or Palo Alto?",
           "publisher": "TIKR",
@@ -9460,6 +9478,12 @@
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133002064.html",
           "sentiment": 0.32
+        },
+        {
+          "title": "Palo Alto Stock Closes Above $500 for the First Time, Up 172% in 2026. Buy or Sell?",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/palo-alto-stock-closes-above-500-for-the-first-time-up-172-in-2026-buy-or-sell/",
+          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Rich",
@@ -9471,7 +9495,7 @@
       "sym": "GLW",
       "isETF": false,
       "price": 107.11,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 270.63,
       "low52wk": 83.31,
       "pctFromHigh": -60.4,
@@ -9483,7 +9507,7 @@
       "chg6m": -51.3,
       "chg1y": 20.5,
       "volRatio": 0.29,
-      "peRatio": 43.5,
+      "peRatio": 43.4,
       "sector": "Technology",
       "industry": "Electronic Components",
       "pegRatio": 2.21,
@@ -9513,7 +9537,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 22.9,
+      "peVsSectorPct": 22.6,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21
     },
@@ -9521,7 +9545,7 @@
       "sym": "SPY",
       "isETF": true,
       "price": 740.23,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 779.08,
       "low52wk": 624.07,
       "pctFromHigh": -5.0,
@@ -9548,7 +9572,7 @@
       "sym": "QQQ",
       "isETF": true,
       "price": 680.84,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 761.53,
       "low52wk": 553.45,
       "pctFromHigh": -10.6,
@@ -9588,7 +9612,7 @@
       "sym": "HD",
       "isETF": false,
       "price": 332.4,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 386.64,
       "low52wk": 275.34,
       "pctFromHigh": -14.0,
@@ -9600,7 +9624,7 @@
       "chg6m": -3.4,
       "chg1y": -2.3,
       "volRatio": 0.23,
-      "peRatio": 23.1,
+      "peRatio": 23.3,
       "sector": "Consumer Cyclical",
       "industry": "Home Improvement Retail",
       "pegRatio": 234.83,
@@ -9617,28 +9641,28 @@
           "sentiment": 0.49
         },
         {
-          "title": "Robinhood CEO Says a $1 Trillion IPO Would Need to Hit $1 Quadrillion to Match The Home Depot's 1,000x Return",
-          "publisher": "Benzinga",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/robinhood-ceo-says-1-trillion-163005255.html",
-          "sentiment": 0.0
-        },
-        {
           "title": "Home Depot vs. Lowe's: Which Dividend Stock Is the Better Buy for the Next Decade?",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/home-depot-vs-lowes-which-dividend-stock-better-buy-for-next-decade/",
           "sentiment": 0.44
+        },
+        {
+          "title": "Opinion: Mortgage Rates Will \u201cStay Above 7% in 2027.\u201d Home Depot\u2019s Housing Rebound Will Have to Wait",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/opinion-mortgage-rates-will-stay-above-7-in-2027-home-depots-housing-rebound-will-have-to-wait?ref=yahoofinance&tlnk=yf-261225-4x8qx5vv",
+          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 2.0,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": 2.4,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6
     },
     {
       "sym": "COST",
       "isETF": false,
       "price": 1051.81,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 1118.45,
       "low52wk": 824.34,
       "pctFromHigh": -6.0,
@@ -9650,7 +9674,7 @@
       "chg6m": 13.9,
       "chg1y": 24.5,
       "volRatio": 0.31,
-      "peRatio": 47.0,
+      "peRatio": 48.0,
       "sector": "Consumer Defensive",
       "industry": "Discount Stores",
       "pegRatio": 3.55,
@@ -9680,7 +9704,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 207.2,
+      "peVsSectorPct": 213.7,
       "sectorMedianPE": 15.3,
       "sectorPeerCount": 5
     },
@@ -9688,7 +9712,7 @@
       "sym": "CSCO",
       "isETF": false,
       "price": 133.23,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 133.97,
       "low52wk": 71.86,
       "pctFromHigh": -0.6,
@@ -9738,7 +9762,7 @@
       "sym": "MRVL",
       "isETF": false,
       "price": 160.61,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 329.73,
       "low52wk": 70.62,
       "pctFromHigh": -51.3,
@@ -9788,7 +9812,7 @@
       "sym": "GEV",
       "isETF": false,
       "price": 813.74,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 1195.24,
       "low52wk": 616.06,
       "pctFromHigh": -31.9,
@@ -9838,7 +9862,7 @@
       "sym": "UBER",
       "isETF": false,
       "price": 61.67,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 88.24,
       "low52wk": 56.13,
       "pctFromHigh": -30.1,
@@ -9850,7 +9874,7 @@
       "chg6m": -19.1,
       "chg1y": -24.1,
       "volRatio": 0.32,
-      "peRatio": 37.2,
+      "peRatio": 36.3,
       "sector": "Technology",
       "industry": "Software - Application",
       "pegRatio": 0.75,
@@ -9880,7 +9904,7 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 5.1,
+      "peVsSectorPct": 2.5,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21
     },
@@ -9888,7 +9912,7 @@
       "sym": "BE",
       "isETF": false,
       "price": 212.42,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 351.28,
       "low52wk": 84.14,
       "pctFromHigh": -39.5,
@@ -9938,7 +9962,7 @@
       "sym": "AVGO",
       "isETF": false,
       "price": 398.38,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 492.41,
       "low52wk": 277.49,
       "pctFromHigh": -19.1,
@@ -9988,7 +10012,7 @@
       "sym": "ANET",
       "isETF": false,
       "price": 234.54,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 236.23,
       "low52wk": 115.42,
       "pctFromHigh": -0.7,
@@ -10000,7 +10024,7 @@
       "chg6m": 48.8,
       "chg1y": 77.9,
       "volRatio": 0.44,
-      "peRatio": 61.1,
+      "peRatio": 62.9,
       "sector": "Technology",
       "industry": "Computer Hardware",
       "pegRatio": 1.45,
@@ -10030,7 +10054,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 72.6,
+      "peVsSectorPct": 77.7,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21
     },
@@ -10038,7 +10062,7 @@
       "sym": "MU",
       "isETF": false,
       "price": 760.19,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 1254.61,
       "low52wk": 278.3,
       "pctFromHigh": -39.4,
@@ -10057,7 +10081,7 @@
       "dividendYield": 0.08,
       "marketCap": 859512700928,
       "score": 5.9,
-      "newsSentiment": 0.0,
+      "newsSentiment": 0.1,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
@@ -10065,6 +10089,18 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/micron-is-up-225-in-the-past-year-has-the-window-to-buy-the-stock-closed/",
           "sentiment": 0.0
+        },
+        {
+          "title": "Micron Now Holds a 9.6% Stake in Wolfspeed After Its $600 Million Deal. Memory Profits Are Buying Into Silicon Carbide",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/micron-now-holds-a-9-6-stake-in-wolfspeed-after-its-600-million-deal-memory-profits-are-buying-into-silicon-carbide?ref=yahoofinance&tlnk=yf-261225-j5v5vj23",
+          "sentiment": 0.44
+        },
+        {
+          "title": "Cathie Wood: AI Faces \u201cChip Shortages That Could Persist,\u201d Not the Telecom Bubble\u2019s Glut. Micron\u2019s Bears Should Listen",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/cathie-wood-ai-faces-chip-shortages-that-could-persist-not-the-telecom-bubbles-glut-microns-bears-should-listen?ref=yahoofinance&tlnk=yf-261225-wj528wf5",
+          "sentiment": -0.15
         }
       ],
       "valuationLabel": "Cheap",
@@ -10076,7 +10112,7 @@
       "sym": "SPCX",
       "isETF": false,
       "price": 155.15,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 225.64,
       "low52wk": 104.83,
       "pctFromHigh": -31.2,
@@ -10088,7 +10124,7 @@
       "chg6m": 1.3,
       "chg1y": -3.6,
       "volRatio": 0.41,
-      "peRatio": 646.5,
+      "peRatio": 674.6,
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
       "pegRatio": null,
@@ -10118,7 +10154,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 1871.0,
+      "peVsSectorPct": 1956.7,
       "sectorMedianPE": 32.8,
       "sectorPeerCount": 5
     },
@@ -10126,7 +10162,7 @@
       "sym": "TSLA",
       "isETF": false,
       "price": 393.52,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 489.09,
       "low52wk": 297.38,
       "pctFromHigh": -19.5,
@@ -10138,7 +10174,7 @@
       "chg6m": 3.6,
       "chg1y": -17.2,
       "volRatio": 0.41,
-      "peRatio": 437.2,
+      "peRatio": 432.4,
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
       "pegRatio": 38.79,
@@ -10168,15 +10204,15 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 1830.2,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": 1800.7,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6
     },
     {
       "sym": "GOOGL",
       "isETF": false,
       "price": 292.91,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 407.79,
       "low52wk": 259.0,
       "pctFromHigh": -28.2,
@@ -10226,7 +10262,7 @@
       "sym": "WELL",
       "isETF": false,
       "price": 266.81,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 266.83,
       "low52wk": 178.92,
       "pctFromHigh": -0.0,
@@ -10272,7 +10308,7 @@
       "sym": "MAR",
       "isETF": false,
       "price": 403.45,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 435.5,
       "low52wk": 305.96,
       "pctFromHigh": -7.4,
@@ -10284,7 +10320,7 @@
       "chg6m": 7.3,
       "chg1y": 28.8,
       "volRatio": 0.43,
-      "peRatio": 41.3,
+      "peRatio": 40.2,
       "sector": "Consumer Cyclical",
       "industry": "Lodging",
       "pegRatio": 0.84,
@@ -10314,15 +10350,15 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 82.3,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": 76.7,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6
     },
     {
       "sym": "PDD",
       "isETF": false,
       "price": 90.13,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 125.36,
       "low52wk": 71.94,
       "pctFromHigh": -28.1,
@@ -10364,15 +10400,15 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -56.3,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": -56.5,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6
     },
     {
       "sym": "MO",
       "isETF": false,
       "price": 77.42,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 80.31,
       "low52wk": 52.17,
       "pctFromHigh": -3.6,
@@ -10422,7 +10458,7 @@
       "sym": "CB",
       "isETF": false,
       "price": 362.98,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 383.19,
       "low52wk": 292.57,
       "pctFromHigh": -5.3,
@@ -10472,7 +10508,7 @@
       "sym": "PH",
       "isETF": false,
       "price": 955.7,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 1095.44,
       "low52wk": 811.67,
       "pctFromHigh": -12.8,
@@ -10522,7 +10558,7 @@
       "sym": "PGR",
       "isETF": false,
       "price": 230.46,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 241.02,
       "low52wk": 189.02,
       "pctFromHigh": -4.4,
@@ -10572,7 +10608,7 @@
       "sym": "ICE",
       "isETF": false,
       "price": 181.88,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 184.4,
       "low52wk": 121.03,
       "pctFromHigh": -1.4,
@@ -10622,7 +10658,7 @@
       "sym": "DUK",
       "isETF": false,
       "price": 129.14,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 133.12,
       "low52wk": 111.22,
       "pctFromHigh": -3.0,
@@ -10641,15 +10677,9 @@
       "dividendYield": 3.36,
       "marketCap": 100691525632,
       "score": 5.1,
-      "newsSentiment": 0.24,
+      "newsSentiment": 0.44,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
-        {
-          "title": "Duke Energy (DUK) Stock Could Be 22% Overvalued As FERC Complaint Looms",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-duk-stock-could-200922061.html",
-          "sentiment": -0.18
-        },
         {
           "title": "Duke Energy (DUK) Laps the Stock Market: Here's Why",
           "publisher": "Zacks",
@@ -10661,6 +10691,12 @@
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/how-many-shares-of-southern-company-wec-energy-or-duke-energy-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261224-v2pc7wq9",
           "sentiment": 0.61
+        },
+        {
+          "title": "How Many Shares of Ameren, Duke Energy or Public Service Enterprise Pay $1,000 a Month in Dividends?",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/how-many-shares-of-ameren-duke-energy-or-public-service-enterprise-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261224-7f476vh6",
+          "sentiment": 0.44
         }
       ]
     },
@@ -10668,7 +10704,7 @@
       "sym": "PLD",
       "isETF": false,
       "price": 133.04,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 150.86,
       "low52wk": 121.15,
       "pctFromHigh": -11.8,
@@ -10714,7 +10750,7 @@
       "sym": "SHEL",
       "isETF": false,
       "price": 98.05,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 108.5,
       "low52wk": 66.26,
       "pctFromHigh": -9.6,
@@ -10733,15 +10769,9 @@
       "dividendYield": 3.19,
       "marketCap": 274647138304,
       "score": 8.1,
-      "newsSentiment": 0.18,
+      "newsSentiment": 0.36,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
-        {
-          "title": "Shell (SHEL) Is Up 1.16% in One Week: What You Should Know",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/shell-shel-1-16-one-160001239.html",
-          "sentiment": 0.0
-        },
         {
           "title": "Shell Completes $1.6B Sprng Energy Exit, Refines Power Strategy",
           "publisher": "Zacks",
@@ -10753,6 +10783,12 @@
           "publisher": "Rigzone.com",
           "link": "https://finance.yahoo.com/energy/articles/shell-exit-silicon-ranch-completes-174923550.html",
           "sentiment": 0.27
+        },
+        {
+          "title": "European Equities Gain as Oil Prices Fall; Shell, Chevron, China Firms Sign Gas Deal With Kazakhstan",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/european-equities-gain-oil-prices-171842034.html",
+          "sentiment": 0.53
         }
       ],
       "valuationLabel": "Cheap",
@@ -10764,7 +10800,7 @@
       "sym": "MRSH",
       "isETF": false,
       "price": 214.29,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 219.9,
       "low52wk": 154.82,
       "pctFromHigh": -2.6,
@@ -10776,7 +10812,7 @@
       "chg6m": 28.2,
       "chg1y": 17.1,
       "volRatio": 0.26,
-      "peRatio": 25.9,
+      "peRatio": 25.4,
       "sector": "Financial Services",
       "industry": "Insurance Brokers",
       "pegRatio": 2.67,
@@ -10806,7 +10842,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 77.4,
+      "peVsSectorPct": 74.0,
       "sectorMedianPE": 14.6,
       "sectorPeerCount": 15
     },
@@ -10814,7 +10850,7 @@
       "sym": "GD",
       "isETF": false,
       "price": 381.32,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 398.07,
       "low52wk": 303.95,
       "pctFromHigh": -4.2,
@@ -10864,7 +10900,7 @@
       "sym": "NVO",
       "isETF": false,
       "price": 39.61,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 61.11,
       "low52wk": 34.15,
       "pctFromHigh": -35.2,
@@ -10906,15 +10942,15 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -61.5,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": -61.8,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4
     },
     {
       "sym": "AZN",
       "isETF": false,
       "price": 178.47,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 210.52,
       "low52wk": 153.41,
       "pctFromHigh": -15.2,
@@ -10926,7 +10962,7 @@
       "chg6m": -5.3,
       "chg1y": -2.9,
       "volRatio": 0.22,
-      "peRatio": 25.0,
+      "peRatio": 25.2,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
       "pegRatio": 0.56,
@@ -10956,15 +10992,15 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -3.8,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": -3.6,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4
     },
     {
       "sym": "SAP",
       "isETF": false,
       "price": 205.03,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 251.53,
       "low52wk": 144.97,
       "pctFromHigh": -18.5,
@@ -11014,7 +11050,7 @@
       "sym": "PBR",
       "isETF": false,
       "price": 16.38,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 25.08,
       "low52wk": 10.41,
       "pctFromHigh": -34.7,
@@ -11045,7 +11081,7 @@
       "sym": "BP",
       "isETF": false,
       "price": 43.45,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 50.91,
       "low52wk": 31.84,
       "pctFromHigh": -14.6,
@@ -11095,7 +11131,7 @@
       "sym": "NVS",
       "isETF": false,
       "price": 152.55,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 165.96,
       "low52wk": 131.55,
       "pctFromHigh": -8.1,
@@ -11137,15 +11173,15 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 11.9,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": 11.3,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4
     },
     {
       "sym": "BTI",
       "isETF": false,
       "price": 59.01,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 65.33,
       "low52wk": 50.98,
       "pctFromHigh": -9.7,
@@ -11183,7 +11219,7 @@
       "sym": "HDB",
       "isETF": false,
       "price": 28.16,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 36.73,
       "low52wk": 21.36,
       "pctFromHigh": -23.3,
@@ -11233,7 +11269,7 @@
       "sym": "BHP",
       "isETF": false,
       "price": 76.24,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 96.6,
       "low52wk": 57.84,
       "pctFromHigh": -21.1,
@@ -11283,7 +11319,7 @@
       "sym": "IBN",
       "isETF": false,
       "price": 37.1,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 38.14,
       "low52wk": 24.87,
       "pctFromHigh": -2.7,
@@ -11321,7 +11357,7 @@
       "sym": "UL",
       "isETF": false,
       "price": 65.86,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 72.51,
       "low52wk": 53.55,
       "pctFromHigh": -9.2,
@@ -11371,7 +11407,7 @@
       "sym": "SNY",
       "isETF": false,
       "price": 54.19,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 55.19,
       "low52wk": 39.07,
       "pctFromHigh": -1.8,
@@ -11383,7 +11419,7 @@
       "chg6m": 26.2,
       "chg1y": 18.0,
       "volRatio": 0.14,
-      "peRatio": 27.0,
+      "peRatio": 27.1,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
       "pegRatio": 0.02,
@@ -11413,15 +11449,15 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 3.8,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": 3.6,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4
     },
     {
       "sym": "ENB",
       "isETF": false,
       "price": 49.29,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 56.84,
       "low52wk": 42.67,
       "pctFromHigh": -13.3,
@@ -11465,7 +11501,7 @@
       "sym": "RY",
       "isETF": false,
       "price": 183.25,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 216.75,
       "low52wk": 153.95,
       "pctFromHigh": -15.5,
@@ -11509,7 +11545,7 @@
       "sym": "RIO",
       "isETF": false,
       "price": 78.29,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 110.16,
       "low52wk": 72.13,
       "pctFromHigh": -28.9,
@@ -11559,7 +11595,7 @@
       "sym": "SCCO",
       "isETF": false,
       "price": 142.69,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 218.59,
       "low52wk": 130.3,
       "pctFromHigh": -34.7,
@@ -11609,7 +11645,7 @@
       "sym": "TD",
       "isETF": false,
       "price": 109.85,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 128.79,
       "low52wk": 89.12,
       "pctFromHigh": -14.7,
@@ -11659,7 +11695,7 @@
       "sym": "BUD",
       "isETF": false,
       "price": 75.47,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 86.12,
       "low52wk": 61.18,
       "pctFromHigh": -12.4,
@@ -11697,7 +11733,7 @@
       "sym": "HSBC",
       "isETF": false,
       "price": 78.41,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 106.82,
       "low52wk": 73.32,
       "pctFromHigh": -26.6,
@@ -11747,7 +11783,7 @@
       "sym": "TTE",
       "isETF": false,
       "price": 84.92,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 95.78,
       "low52wk": 60.78,
       "pctFromHigh": -11.3,
@@ -11759,7 +11795,7 @@
       "chg6m": 11.9,
       "chg1y": 34.6,
       "volRatio": 0.33,
-      "peRatio": 8.5,
+      "peRatio": 8.4,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
       "pegRatio": 0.43,
@@ -11783,7 +11819,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": 0.0,
+      "peVsSectorPct": -1.2,
       "sectorMedianPE": 8.5,
       "sectorPeerCount": 5
     },
@@ -11791,7 +11827,7 @@
       "sym": "SONY",
       "isETF": false,
       "price": 26.56,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 28.65,
       "low52wk": 19.32,
       "pctFromHigh": -7.3,
@@ -11841,7 +11877,7 @@
       "sym": "BMO",
       "isETF": false,
       "price": 148.85,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 185.92,
       "low52wk": 125.76,
       "pctFromHigh": -19.9,
@@ -11853,7 +11889,7 @@
       "chg6m": -13.8,
       "chg1y": 17.2,
       "volRatio": 0.36,
-      "peRatio": 16.3,
+      "peRatio": 16.2,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
       "pegRatio": 8.74,
@@ -11883,7 +11919,7 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 11.6,
+      "peVsSectorPct": 11.0,
       "sectorMedianPE": 14.6,
       "sectorPeerCount": 15
     },
@@ -11891,7 +11927,7 @@
       "sym": "SAN",
       "isETF": false,
       "price": 11.45,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 14.87,
       "low52wk": 10.19,
       "pctFromHigh": -23.0,
@@ -11941,7 +11977,7 @@
       "sym": "UBS",
       "isETF": false,
       "price": 44.16,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 55.99,
       "low52wk": 35.38,
       "pctFromHigh": -21.1,
@@ -11991,7 +12027,7 @@
       "sym": "TM",
       "isETF": false,
       "price": 221.43,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 248.9,
       "low52wk": 166.1,
       "pctFromHigh": -11.0,
@@ -12033,15 +12069,15 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -55.4,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": -55.6,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6
     },
     {
       "sym": "MUFG",
       "isETF": false,
       "price": 19.04,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 24.26,
       "low52wk": 15.75,
       "pctFromHigh": -21.5,
@@ -12085,7 +12121,7 @@
       "sym": "MFG",
       "isETF": false,
       "price": 9.37,
-      "priceStale": false,
+      "priceStale": true,
       "high52wk": 11.49,
       "low52wk": 7.28,
       "pctFromHigh": -18.5,
@@ -12146,7 +12182,7 @@
     "costPerContract": 446.0
   },
   "market": {
-    "asOf": "2026-12-25T21:07:35.638175+00:00",
+    "asOf": "2026-12-25T22:07:08.694761+00:00",
     "gauges": [
       {
         "key": "qqq",
