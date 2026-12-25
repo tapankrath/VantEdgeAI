@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:07:08.067999+00:00",
+  "generated_at": "2026-12-25T16:07:27.462309+00:00",
   "source": "yfinance (unofficial, free, EOD)",
   "trades": [
     {
@@ -332,7 +332,7 @@
         "expiryOI": 4278565
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.13,
+      "newsSentiment": -0.09,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
@@ -346,12 +346,6 @@
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/25/nvidias-worst-quarter-since-2022-could-end-in-a-bull-market/",
           "sentiment": -0.62
-        },
-        {
-          "title": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/25/an-nvidia-director-sold-1-39-billion-of-stock-in-2026-and-his-timing-was-nearly-perfect/",
-          "sentiment": 0.57
         }
       ],
       "volRegime": "Cheap",
@@ -602,9 +596,15 @@
         "expiryOI": 473052
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.15,
+      "newsSentiment": 0.19,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
+          "sentiment": 0.0
+        },
         {
           "title": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
           "publisher": "Motley Fool",
@@ -616,12 +616,6 @@
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/25/buy-alphabet-stock-and-you-get-364-billion-of-spacex-and-anthropic-thrown-in/",
           "sentiment": 0.0
-        },
-        {
-          "title": "6% of Households Pay for AI, PNC Says. That\u2019s \u201cDoubling Every 11 Months.\u201d Alphabet and Microsoft Have Room to Sell",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/6-of-households-pay-for-ai-pnc-says-thats-doubling-every-11-months-alphabet-and-microsoft-have-room-to-sell?ref=yahoofinance&tlnk=yf-261225-3xpmfwhw",
-          "sentiment": -0.1
         }
       ],
       "volRegime": "Cheap",
@@ -730,7 +724,7 @@
         "expiryOI": 236041
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.13,
+      "newsSentiment": 0.1,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
@@ -743,12 +737,6 @@
           "title": "JPMorgan Calls Palantir a Top 2027 Pick While Michael Burry Shorts It. My Take on Whether You Should Buy PLTR Stock Now",
           "publisher": "Barchart",
           "link": "https://www.barchart.com/story/news/9427015/jpmorgan-calls-palantir-a-top-2027-pick-while-michael-burry-shorts-it-my-take-on-whether-you-should-buy-pltr-stock-now",
-          "sentiment": 0.2
-        },
-        {
-          "title": "JPMorgan Names Texas Instruments a Top Semiconductor Stock for 2027",
-          "publisher": "Barchart",
-          "link": "https://www.barchart.com/story/news/9426286/jpmorgan-names-texas-instruments-a-top-semiconductor-stock-for-2027",
           "sentiment": 0.2
         }
       ],
@@ -862,9 +850,15 @@
         "expiryOI": 12066
       },
       "potIsProfitProb": false,
-      "newsSentiment": -0.02,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": -0.18,
+      "newsSentimentLabel": "Negative",
       "newsHeadlines": [
+        {
+          "title": "Oracle employees who earned $1M+ in 2025 are leaving as OpenAI deal risks mount",
+          "publisher": "Moneywise",
+          "link": "https://finance.yahoo.com/technology/articles/oracle-employees-earned-1m-2025-150000040.html",
+          "sentiment": -0.27
+        },
         {
           "title": "Will AI Spending Risks Change Oracle (ORCL) Narrative",
           "publisher": "Simply Wall St.",
@@ -876,12 +870,6 @@
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-oracle-corporation-130003229.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "\u201cAn Urgent Moment for AI,\u201d Says Altman. Oracle\u2019s $638 Billion Backlog Is About Half OpenAI, S&P Estimates",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/an-urgent-moment-for-ai-says-altman-oracles-638-billion-backlog-is-about-half-openai-sp-estimates?ref=yahoofinance&tlnk=yf-261225-wj899fc8",
-          "sentiment": 0.2
         }
       ],
       "volRegime": "Cheap",
@@ -990,7 +978,7 @@
         "expiryOI": 20289
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.37,
+      "newsSentiment": 0.3,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
@@ -998,6 +986,12 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/",
           "sentiment": 0.56
+        },
+        {
+          "title": "Amazon now lists nearly 200,000 cars from 35 brands\u2014and it doesn\u2019t own any of them",
+          "publisher": "Fortune",
+          "link": "https://finance.yahoo.com/small-business/articles/amazon-now-lists-nearly-200-122800013.html",
+          "sentiment": 0.18
         },
         {
           "title": "Amazon Is Seth Klarman\u2019s Biggest Position: $933 Million, 18% of His Stock Portfolio",
@@ -1575,9 +1569,15 @@
         "expiryOI": 191428
       },
       "potIsProfitProb": false,
-      "newsSentiment": -0.23,
+      "newsSentiment": -0.52,
       "newsSentimentLabel": "Negative",
       "newsHeadlines": [
+        {
+          "title": "Salesforce Stock Is Having Its Worst December Ever, Weeks After Record Revenue",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/salesforce-stock-is-having-its-worst-december-ever-weeks-after-record-revenue/",
+          "sentiment": -0.62
+        },
         {
           "title": "Salesforce\u2019s 15% One Month Drop Caps a Volatile Year: Guggenheim Predicts 90% Returns in 12 Months",
           "publisher": "24/7 Wall St.",
@@ -1589,12 +1589,6 @@
           "publisher": " TheStreet",
           "link": "https://finance.yahoo.com/video/blancato-reverses-salesforce-pick-over-183814610.html",
           "sentiment": -0.65
-        },
-        {
-          "title": "Is Salesforce Stock Still Worth Holding?",
-          "publisher": "Trefis",
-          "link": "https://www.trefis.com/stock/crm/articles/638394/is-salesforce-stock-still-worth-holding/2026-12-24",
-          "sentiment": 0.23
         }
       ],
       "volRegime": "Rich",
@@ -3718,26 +3712,26 @@
         "expiryOI": 662010
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.3,
-      "newsSentimentLabel": "Positive",
+      "newsSentiment": -0.05,
+      "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Anthropic\u2019s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/25/anthropic-s-revenue-grew-1-200-in-nine-months-but-so-did-a-usd104-billion-loss-is-its-stock-worth-buying-for-2027/",
+          "sentiment": -0.15
+        },
+        {
+          "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
+          "sentiment": 0.0
+        },
         {
           "title": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/25/buy-alphabet-stock-and-you-get-364-billion-of-spacex-and-anthropic-thrown-in/",
           "sentiment": 0.0
-        },
-        {
-          "title": "Anthropic Just Gained 92% in a Month. Aschenbrenner\u2019s Fund Sees Run-Rate Revenue \u201cPlausibly Approaching $1T.\u201d Take Profits, or Buy More?",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/anthropic-just-gained-92-in-a-month-aschenbrenners-fund-sees-run-rate-revenue-plausibly-approaching-1t-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261225-4625g3gf",
-          "sentiment": 0.67
-        },
-        {
-          "title": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/25/anthropic-is-now-worth-more-than-meta-with-15-of-its-revenue/",
-          "sentiment": 0.23
         }
       ],
       "volRegime": "Unknown",
@@ -3857,9 +3851,15 @@
         "expiryOI": 795110
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.23,
+      "newsSentiment": 0.25,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Micron Now Holds a 9.6% Stake in Wolfspeed After Its $600 Million Deal. Memory Profits Are Buying Into Silicon Carbide",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/micron-now-holds-a-9-6-stake-in-wolfspeed-after-its-600-million-deal-memory-profits-are-buying-into-silicon-carbide?ref=yahoofinance&tlnk=yf-261225-j5v5vj23",
+          "sentiment": 0.44
+        },
         {
           "title": "Cathie Wood: AI Faces \u201cChip Shortages That Could Persist,\u201d Not the Telecom Bubble\u2019s Glut. Micron\u2019s Bears Should Listen",
           "publisher": "TIKR",
@@ -3871,12 +3871,6 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/nvidia-and-micron-can-t-make-ai-chips-without-these-2-growth-stocks-here-s-why-they-could-soar-in-2027/",
           "sentiment": 0.46
-        },
-        {
-          "title": "Opinion: 2027 Brings \u201ca Supply Chain Squeeze Unlike Anything We\u2019ve Seen Yet,\u201d per Beth Kindig. Micron\u2019s Pricing Power Gets Stronger",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/opinion-2027-brings-a-supply-chain-squeeze-unlike-anything-weve-seen-yet-per-beth-kindig-microns-pricing-power-gets-stronger?ref=yahoofinance&tlnk=yf-261225-x9mfrrvv",
-          "sentiment": 0.38
         }
       ],
       "volRegime": "Cheap",
@@ -3985,26 +3979,26 @@
         "expiryOI": 37017
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.22,
+      "newsSentiment": 0.44,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon\u2019s Satellite Pick Really That Good?",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/ast-spacemobile-is-up-18-in-a-month-is-att-t-mobile-and-verizons-satellite-pick-really-that-good?ref=yahoofinance&tlnk=yf-261225-w946r67m",
+          "sentiment": 0.49
+        },
+        {
+          "title": "Morgan Stanley drops strong verdict on SpaceX stock after milestone",
+          "publisher": "TheStreet",
+          "link": "https://www.thestreet.com/investing/stocks/morgan-stanley-keeps-target-after-spacex-stock-milestone",
+          "sentiment": 0.6
+        },
         {
           "title": "SpaceX Has Been Public for 6 Months. Here's What a $1,000 IPO Investment Is Worth Now -- and What Comes Next.",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/spacex-public-6-months-what-1000-ipo-investment-worth-now-what-comes-next/",
           "sentiment": 0.23
-        },
-        {
-          "title": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/25/buy-alphabet-stock-and-you-get-364-billion-of-spacex-and-anthropic-thrown-in/",
-          "sentiment": 0.0
-        },
-        {
-          "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/spacex-s-reported-usd250-billion-nvidia-chip-deal-has-a-hidden-risk-investors-shouldn-t-ignore/",
-          "sentiment": 0.44
         }
       ],
       "volRegime": "Fair",
@@ -4233,9 +4227,15 @@
         "expiryOI": 21551
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.15,
+      "newsSentiment": 0.19,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
+          "sentiment": 0.0
+        },
         {
           "title": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
           "publisher": "Motley Fool",
@@ -4247,12 +4247,6 @@
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/25/buy-alphabet-stock-and-you-get-364-billion-of-spacex-and-anthropic-thrown-in/",
           "sentiment": 0.0
-        },
-        {
-          "title": "6% of Households Pay for AI, PNC Says. That\u2019s \u201cDoubling Every 11 Months.\u201d Alphabet and Microsoft Have Room to Sell",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/6-of-households-pay-for-ai-pnc-says-thats-doubling-every-11-months-alphabet-and-microsoft-have-room-to-sell?ref=yahoofinance&tlnk=yf-261225-3xpmfwhw",
-          "sentiment": -0.1
         }
       ],
       "volRegime": "Cheap",
@@ -6142,7 +6136,7 @@
       "peRatio": 38.5,
       "sector": "Technology",
       "industry": "Consumer Electronics",
-      "pegRatio": 3.86,
+      "pegRatio": 3.9,
       "dividendYield": 0.31,
       "marketCap": 5023339642880,
       "score": 5.0,
@@ -6246,7 +6240,7 @@
       "dividendYield": 0.71,
       "marketCap": 3403919917056,
       "score": 3.4,
-      "newsSentiment": 0.13,
+      "newsSentiment": -0.09,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
@@ -6260,12 +6254,6 @@
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/25/nvidias-worst-quarter-since-2022-could-end-in-a-bull-market/",
           "sentiment": -0.62
-        },
-        {
-          "title": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/25/an-nvidia-director-sold-1-39-billion-of-stock-in-2026-and-his-timing-was-nearly-perfect/",
-          "sentiment": 0.57
         }
       ],
       "valuationLabel": "Cheap",
@@ -6292,7 +6280,7 @@
       "peRatio": 25.1,
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
-      "pegRatio": 1.54,
+      "pegRatio": 1.58,
       "dividendYield": 0.29,
       "marketCap": 1883668611072,
       "score": 7.3,
@@ -6340,9 +6328,15 @@
       "dividendYield": 0.3,
       "marketCap": 3555424731136,
       "score": 6.2,
-      "newsSentiment": 0.15,
+      "newsSentiment": 0.19,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
+          "sentiment": 0.0
+        },
         {
           "title": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
           "publisher": "Motley Fool",
@@ -6354,12 +6348,6 @@
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/25/buy-alphabet-stock-and-you-get-364-billion-of-spacex-and-anthropic-thrown-in/",
           "sentiment": 0.0
-        },
-        {
-          "title": "6% of Households Pay for AI, PNC Says. That\u2019s \u201cDoubling Every 11 Months.\u201d Alphabet and Microsoft Have Room to Sell",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/6-of-households-pay-for-ai-pnc-says-thats-doubling-every-11-months-alphabet-and-microsoft-have-room-to-sell?ref=yahoofinance&tlnk=yf-261225-3xpmfwhw",
-          "sentiment": -0.1
         }
       ],
       "valuationLabel": "Cheap",
@@ -6386,11 +6374,11 @@
       "peRatio": 13.1,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
-      "pegRatio": 1.5,
+      "pegRatio": 1.53,
       "dividendYield": 2.12,
       "marketCap": 827222392832,
       "score": 4.3,
-      "newsSentiment": 0.13,
+      "newsSentiment": 0.1,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
         {
@@ -6403,12 +6391,6 @@
           "title": "JPMorgan Calls Palantir a Top 2027 Pick While Michael Burry Shorts It. My Take on Whether You Should Buy PLTR Stock Now",
           "publisher": "Barchart",
           "link": "https://www.barchart.com/story/news/9427015/jpmorgan-calls-palantir-a-top-2027-pick-while-michael-burry-shorts-it-my-take-on-whether-you-should-buy-pltr-stock-now",
-          "sentiment": 0.2
-        },
-        {
-          "title": "JPMorgan Names Texas Instruments a Top Semiconductor Stock for 2027",
-          "publisher": "Barchart",
-          "link": "https://www.barchart.com/story/news/9426286/jpmorgan-names-texas-instruments-a-top-semiconductor-stock-for-2027",
           "sentiment": 0.2
         }
       ],
@@ -6440,9 +6422,15 @@
       "dividendYield": 1.67,
       "marketCap": 376859230208,
       "score": 6.0,
-      "newsSentiment": -0.02,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": -0.18,
+      "newsSentimentLabel": "Negative",
       "newsHeadlines": [
+        {
+          "title": "Oracle employees who earned $1M+ in 2025 are leaving as OpenAI deal risks mount",
+          "publisher": "Moneywise",
+          "link": "https://finance.yahoo.com/technology/articles/oracle-employees-earned-1m-2025-150000040.html",
+          "sentiment": -0.27
+        },
         {
           "title": "Will AI Spending Risks Change Oracle (ORCL) Narrative",
           "publisher": "Simply Wall St.",
@@ -6454,12 +6442,6 @@
           "publisher": "Zacks",
           "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-oracle-corporation-130003229.html",
           "sentiment": 0.0
-        },
-        {
-          "title": "\u201cAn Urgent Moment for AI,\u201d Says Altman. Oracle\u2019s $638 Billion Backlog Is About Half OpenAI, S&P Estimates",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/an-urgent-moment-for-ai-says-altman-oracles-638-billion-backlog-is-about-half-openai-sp-estimates?ref=yahoofinance&tlnk=yf-261225-wj899fc8",
-          "sentiment": 0.2
         }
       ],
       "valuationLabel": "Cheap",
@@ -6486,11 +6468,11 @@
       "peRatio": 22.2,
       "sector": "Consumer Cyclical",
       "industry": "Internet Retail",
-      "pegRatio": 0.59,
+      "pegRatio": 0.6,
       "dividendYield": 0.0,
       "marketCap": 2965070413824,
       "score": 9.0,
-      "newsSentiment": 0.37,
+      "newsSentiment": 0.3,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
@@ -6498,6 +6480,12 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/",
           "sentiment": 0.56
+        },
+        {
+          "title": "Amazon now lists nearly 200,000 cars from 35 brands\u2014and it doesn\u2019t own any of them",
+          "publisher": "Fortune",
+          "link": "https://finance.yahoo.com/small-business/articles/amazon-now-lists-nearly-200-122800013.html",
+          "sentiment": 0.18
         },
         {
           "title": "Amazon Is Seth Klarman\u2019s Biggest Position: $933 Million, 18% of His Stock Portfolio",
@@ -6604,7 +6592,7 @@
       "peRatio": 19.0,
       "sector": "Communication Services",
       "industry": "Entertainment",
-      "pegRatio": 0.71,
+      "pegRatio": 0.74,
       "dividendYield": 0.0,
       "marketCap": 269333905408,
       "score": 5.8,
@@ -6654,7 +6642,7 @@
       "peRatio": 57.7,
       "sector": "Technology",
       "industry": "Software - Application",
-      "pegRatio": 1.25,
+      "pegRatio": 1.28,
       "dividendYield": 0.0,
       "marketCap": 83303219200,
       "score": 1.6,
@@ -6704,7 +6692,7 @@
       "peRatio": 11.5,
       "sector": "Technology",
       "industry": "Software - Application",
-      "pegRatio": 0.87,
+      "pegRatio": 0.9,
       "dividendYield": 0.0,
       "marketCap": 81459560448,
       "score": 4.0,
@@ -6754,13 +6742,19 @@
       "peRatio": 14.0,
       "sector": "Technology",
       "industry": "Software - Application",
-      "pegRatio": 0.31,
+      "pegRatio": 0.32,
       "dividendYield": 1.12,
       "marketCap": 124709314560,
       "score": 3.8,
-      "newsSentiment": -0.23,
+      "newsSentiment": -0.52,
       "newsSentimentLabel": "Negative",
       "newsHeadlines": [
+        {
+          "title": "Salesforce Stock Is Having Its Worst December Ever, Weeks After Record Revenue",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/25/salesforce-stock-is-having-its-worst-december-ever-weeks-after-record-revenue/",
+          "sentiment": -0.62
+        },
         {
           "title": "Salesforce\u2019s 15% One Month Drop Caps a Volatile Year: Guggenheim Predicts 90% Returns in 12 Months",
           "publisher": "24/7 Wall St.",
@@ -6772,12 +6766,6 @@
           "publisher": " TheStreet",
           "link": "https://finance.yahoo.com/video/blancato-reverses-salesforce-pick-over-183814610.html",
           "sentiment": -0.65
-        },
-        {
-          "title": "Is Salesforce Stock Still Worth Holding?",
-          "publisher": "Trefis",
-          "link": "https://www.trefis.com/stock/crm/articles/638394/is-salesforce-stock-still-worth-holding/2026-12-24",
-          "sentiment": 0.23
         }
       ],
       "valuationLabel": "Cheap",
@@ -6998,7 +6986,7 @@
       "peRatio": 878.9,
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "pegRatio": 16.52,
+      "pegRatio": 16.78,
       "dividendYield": 0.0,
       "marketCap": 411279949824,
       "score": 7.3,
@@ -7048,7 +7036,7 @@
       "peRatio": 43.5,
       "sector": "Technology",
       "industry": "Electronic Components",
-      "pegRatio": 2.29,
+      "pegRatio": 2.21,
       "dividendYield": 1.05,
       "marketCap": 92264669184,
       "score": 2.2,
@@ -7165,7 +7153,7 @@
       "peRatio": 23.1,
       "sector": "Consumer Cyclical",
       "industry": "Home Improvement Retail",
-      "pegRatio": 231.41,
+      "pegRatio": 234.83,
       "dividendYield": 2.8,
       "marketCap": 331686084608,
       "score": 4.1,
@@ -7265,7 +7253,7 @@
       "peRatio": 35.4,
       "sector": "Technology",
       "industry": "Communication Equipment",
-      "pegRatio": 5.05,
+      "pegRatio": 5.12,
       "dividendYield": 1.26,
       "marketCap": 525252362240,
       "score": 7.7,
@@ -7619,9 +7607,15 @@
       "dividendYield": 0.08,
       "marketCap": 859512700928,
       "score": 5.9,
-      "newsSentiment": 0.23,
+      "newsSentiment": 0.25,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Micron Now Holds a 9.6% Stake in Wolfspeed After Its $600 Million Deal. Memory Profits Are Buying Into Silicon Carbide",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/micron-now-holds-a-9-6-stake-in-wolfspeed-after-its-600-million-deal-memory-profits-are-buying-into-silicon-carbide?ref=yahoofinance&tlnk=yf-261225-j5v5vj23",
+          "sentiment": 0.44
+        },
         {
           "title": "Cathie Wood: AI Faces \u201cChip Shortages That Could Persist,\u201d Not the Telecom Bubble\u2019s Glut. Micron\u2019s Bears Should Listen",
           "publisher": "TIKR",
@@ -7633,12 +7627,6 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/nvidia-and-micron-can-t-make-ai-chips-without-these-2-growth-stocks-here-s-why-they-could-soar-in-2027/",
           "sentiment": 0.46
-        },
-        {
-          "title": "Opinion: 2027 Brings \u201ca Supply Chain Squeeze Unlike Anything We\u2019ve Seen Yet,\u201d per Beth Kindig. Micron\u2019s Pricing Power Gets Stronger",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/opinion-2027-brings-a-supply-chain-squeeze-unlike-anything-weve-seen-yet-per-beth-kindig-microns-pricing-power-gets-stronger?ref=yahoofinance&tlnk=yf-261225-x9mfrrvv",
-          "sentiment": 0.38
         }
       ],
       "valuationLabel": "Cheap",
@@ -7669,26 +7657,26 @@
       "dividendYield": 0.0,
       "marketCap": 2107102068736,
       "score": 6.9,
-      "newsSentiment": 0.22,
+      "newsSentiment": 0.44,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon\u2019s Satellite Pick Really That Good?",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/ast-spacemobile-is-up-18-in-a-month-is-att-t-mobile-and-verizons-satellite-pick-really-that-good?ref=yahoofinance&tlnk=yf-261225-w946r67m",
+          "sentiment": 0.49
+        },
+        {
+          "title": "Morgan Stanley drops strong verdict on SpaceX stock after milestone",
+          "publisher": "TheStreet",
+          "link": "https://www.thestreet.com/investing/stocks/morgan-stanley-keeps-target-after-spacex-stock-milestone",
+          "sentiment": 0.6
+        },
         {
           "title": "SpaceX Has Been Public for 6 Months. Here's What a $1,000 IPO Investment Is Worth Now -- and What Comes Next.",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/spacex-public-6-months-what-1000-ipo-investment-worth-now-what-comes-next/",
           "sentiment": 0.23
-        },
-        {
-          "title": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
-          "publisher": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/25/buy-alphabet-stock-and-you-get-364-billion-of-spacex-and-anthropic-thrown-in/",
-          "sentiment": 0.0
-        },
-        {
-          "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/spacex-s-reported-usd250-billion-nvidia-chip-deal-has-a-hidden-risk-investors-shouldn-t-ignore/",
-          "sentiment": 0.44
         }
       ],
       "valuationLabel": "Rich",
@@ -7769,9 +7757,15 @@
       "dividendYield": 0.3,
       "marketCap": 3601035427840,
       "score": 6.3,
-      "newsSentiment": 0.15,
+      "newsSentiment": 0.19,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
+          "sentiment": 0.0
+        },
         {
           "title": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
           "publisher": "Motley Fool",
@@ -7783,12 +7777,6 @@
           "publisher": "24/7 Wall St.",
           "link": "https://247wallst.com/investing/2026/12/25/buy-alphabet-stock-and-you-get-364-billion-of-spacex-and-anthropic-thrown-in/",
           "sentiment": 0.0
-        },
-        {
-          "title": "6% of Households Pay for AI, PNC Says. That\u2019s \u201cDoubling Every 11 Months.\u201d Alphabet and Microsoft Have Room to Sell",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/6-of-households-pay-for-ai-pnc-says-thats-doubling-every-11-months-alphabet-and-microsoft-have-room-to-sell?ref=yahoofinance&tlnk=yf-261225-3xpmfwhw",
-          "sentiment": -0.1
         }
       ],
       "valuationLabel": "Cheap",
@@ -7815,7 +7803,7 @@
       "peRatio": 113.1,
       "sector": "Real Estate",
       "industry": "REIT - Healthcare Facilities",
-      "pegRatio": 6.57,
+      "pegRatio": 6.85,
       "dividendYield": 1.27,
       "marketCap": 195734437888,
       "score": 7.8,
@@ -8005,7 +7993,7 @@
       "peRatio": 32.8,
       "sector": "Industrials",
       "industry": "Specialty Industrial Machinery",
-      "pegRatio": 2.13,
+      "pegRatio": 2.15,
       "dividendYield": 0.84,
       "marketCap": 120510701568,
       "score": 6.3,
@@ -8055,7 +8043,7 @@
       "peRatio": 12.7,
       "sector": "Financial Services",
       "industry": "Insurance - Property & Casualty",
-      "pegRatio": 1.61,
+      "pegRatio": 1.65,
       "dividendYield": 1.12,
       "marketCap": 138687119360,
       "score": 6.0,
@@ -8155,7 +8143,7 @@
       "peRatio": 11.6,
       "sector": "Financial Services",
       "industry": "Insurance - Property & Casualty",
-      "pegRatio": 0.48,
+      "pegRatio": 0.49,
       "dividendYield": 6.03,
       "marketCap": 133044551680,
       "score": 5.7,
@@ -8205,7 +8193,7 @@
       "peRatio": 24.8,
       "sector": "Financial Services",
       "industry": "Financial Data & Stock Exchanges",
-      "pegRatio": 3.87,
+      "pegRatio": 3.96,
       "dividendYield": 1.14,
       "marketCap": 101645172736,
       "score": 7.9,
@@ -8255,7 +8243,7 @@
       "peRatio": 18.9,
       "sector": "Utilities",
       "industry": "Utilities - Regulated Electric",
-      "pegRatio": 1.28,
+      "pegRatio": 1.31,
       "dividendYield": 3.36,
       "marketCap": 100691525632,
       "score": 5.1,
@@ -8301,7 +8289,7 @@
       "peRatio": 29.3,
       "sector": "Real Estate",
       "industry": "REIT - Industrial",
-      "pegRatio": 2.49,
+      "pegRatio": 2.58,
       "dividendYield": 3.22,
       "marketCap": 129350926336,
       "score": 6.6,
@@ -8347,7 +8335,7 @@
       "peRatio": 8.5,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
-      "pegRatio": 0.14,
+      "pegRatio": 0.15,
       "dividendYield": 3.19,
       "marketCap": 274647138304,
       "score": 8.1,
@@ -8405,6 +8393,12 @@
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
+          "title": "Here\u2019s Why Did Parnassus Investments Exited Marsh & McLennan (MRSH) Despite Rebound",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-parnassus-investments-exited-150408955.html",
+          "sentiment": 0.0
+        },
+        {
           "title": "Marsh McLennan (MRSH) Stock May Be 28% Undervalued As AI Growth Outlook Improves",
           "publisher": "Simply Wall St.",
           "link": "https://finance.yahoo.com/markets/stocks/articles/marsh-mclennan-mrsh-stock-may-080904656.html",
@@ -8414,12 +8408,6 @@
           "title": "Is Marsh & McLennan Stock Outperforming the Nasdaq?",
           "publisher": "Barchart",
           "link": "https://www.barchart.com/story/news/9327003/is-marsh-mclennan-stock-outperforming-the-nasdaq",
-          "sentiment": 0.0
-        },
-        {
-          "title": "Here's Why Investors Should Stay Neutral on MRSH Stock for Now",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-investors-stay-neutral-140100383.html",
           "sentiment": 0.0
         }
       ],
@@ -8447,7 +8435,7 @@
       "peRatio": 22.0,
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "pegRatio": 2.81,
+      "pegRatio": 2.86,
       "dividendYield": 1.67,
       "marketCap": 103041703936,
       "score": 8.6,
@@ -8547,7 +8535,7 @@
       "peRatio": 25.0,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
-      "pegRatio": 0.55,
+      "pegRatio": 0.56,
       "dividendYield": 1.79,
       "marketCap": 276793524224,
       "score": 5.3,
@@ -8728,7 +8716,7 @@
       "peRatio": 29.1,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
-      "pegRatio": 7.21,
+      "pegRatio": 7.49,
       "dividendYield": 3.11,
       "marketCap": 288109527040,
       "score": 3.8,
@@ -9098,7 +9086,7 @@
       "peRatio": 16.0,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
-      "pegRatio": 1.95,
+      "pegRatio": 1.99,
       "dividendYield": 2.87,
       "marketCap": 252131246080,
       "score": 2.8,
@@ -9142,7 +9130,7 @@
       "peRatio": 10.6,
       "sector": "Basic Materials",
       "industry": "Other Industrial Metals & Mining",
-      "pegRatio": 37.12,
+      "pegRatio": 37.2,
       "dividendYield": 5.94,
       "marketCap": 127338504192,
       "score": 3.7,
@@ -9330,7 +9318,7 @@
       "peRatio": 3.5,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
-      "pegRatio": 2.52,
+      "pegRatio": 2.5,
       "dividendYield": 14.29,
       "marketCap": 99753705472,
       "score": 7.5,
@@ -9361,7 +9349,7 @@
       "peRatio": 10.2,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
-      "pegRatio": 0.45,
+      "pegRatio": 0.46,
       "dividendYield": 2.55,
       "marketCap": 267646615552,
       "score": 3.0,
@@ -9411,7 +9399,7 @@
       "peRatio": 8.5,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
-      "pegRatio": 0.42,
+      "pegRatio": 0.43,
       "dividendYield": 4.52,
       "marketCap": 185157861376,
       "score": 5.2,
@@ -9455,7 +9443,7 @@
       "peRatio": 19.8,
       "sector": "Technology",
       "industry": "Consumer Electronics",
-      "pegRatio": 1.86,
+      "pegRatio": 1.89,
       "dividendYield": 0.7,
       "marketCap": 154535428096,
       "score": 6.7,
@@ -9655,7 +9643,7 @@
       "peRatio": 10.1,
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
-      "pegRatio": 1.09,
+      "pegRatio": 1.11,
       "dividendYield": 2.82,
       "marketCap": 259801530368,
       "score": 9.1,
@@ -9701,7 +9689,7 @@
     "costPerContract": 446.0
   },
   "market": {
-    "asOf": "2026-12-25T15:07:08.067980+00:00",
+    "asOf": "2026-12-25T16:07:27.462297+00:00",
     "gauges": [
       {
         "key": "qqq",
