@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:24:41.001728+00:00",
+  "generated_at": "2026-12-26T02:58:21.494495+00:00",
   "source": "yfinance (unofficial, free, EOD)",
   "trades": [
     {
@@ -88,9 +88,15 @@
         "expiryOI": 23468
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.17,
+      "newsSentiment": 0.27,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Apple shoppers face a surprising deadline after Christmas",
+          "publisher": "TheStreet",
+          "link": "https://www.thestreet.com/technology/apple-shoppers-face-a-surprising-deadline-after-christmas",
+          "sentiment": 0.27
+        },
         {
           "title": "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry",
           "publisher": "TIKR",
@@ -102,12 +108,6 @@
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/apple-could-become-the-kings-of-local-ai-says-hugging-faces-ceo-thats-why-it-can-skip-the-capex-race?ref=yahoofinance&tlnk=yf-261225-mjhcp799",
           "sentiment": 0.42
-        },
-        {
-          "title": "Michael Burry Is Now Short Costco and Apple. Wall Street\u2019s Safest Stocks Have a Valuation Problem",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/michael-burry-is-now-short-costco-and-apple-wall-streets-safest-stocks-have-a-valuation-problem?ref=yahoofinance&tlnk=yf-261225-gr9m6j97",
-          "sentiment": 0.0
         }
       ],
       "volRegime": "Fair",
@@ -332,26 +332,20 @@
         "expiryOI": 4278565
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.16,
+      "newsSentiment": 0.59,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "If Wall Street\u2019s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/",
+          "sentiment": 0.58
+        },
         {
           "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/",
           "sentiment": 0.6
-        },
-        {
-          "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/prediction-nvidia-stock-will-make-this-move-after-its-next-earnings-report-according-to-history/",
-          "sentiment": 0.0
-        },
-        {
-          "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html",
-          "sentiment": -0.13
         }
       ],
       "volRegime": "Cheap",
@@ -602,9 +596,15 @@
         "expiryOI": 473052
       },
       "potIsProfitProb": false,
-      "newsSentiment": -0.03,
+      "newsSentiment": 0.04,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-draws-2-5-020539455.html",
+          "sentiment": 0.2
+        },
         {
           "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
           "publisher": "Motley Fool",
@@ -615,12 +615,6 @@
           "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h",
-          "sentiment": 0.0
-        },
-        {
-          "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
           "sentiment": 0.0
         }
       ],
@@ -984,7 +978,7 @@
         "expiryOI": 20289
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.35,
+      "newsSentiment": 0.17,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
@@ -994,16 +988,16 @@
           "sentiment": -0.23
         },
         {
-          "title": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/should-you-buy-amazon-stock-after-u-s-retailers-fastest-holiday-sales-growth-since-2022/",
-          "sentiment": 0.72
-        },
-        {
           "title": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/",
           "sentiment": 0.56
+        },
+        {
+          "title": "Amazon now lists nearly 200,000 cars from 35 brands\u2014and it doesn\u2019t own any of them",
+          "publisher": "Fortune",
+          "link": "https://finance.yahoo.com/small-business/articles/amazon-now-lists-nearly-200-122800013.html",
+          "sentiment": 0.18
         }
       ],
       "volRegime": "Fair",
@@ -1025,8 +1019,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -2.0,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": -2.4,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6,
       "sector": "Consumer Cyclical"
     },
@@ -1097,7 +1091,7 @@
             "oi": 1855
           }
         ],
-        "expiryOI": 720700
+        "expiryOI": 720698
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.0,
@@ -1212,7 +1206,7 @@
             "oi": 9870
           }
         ],
-        "expiryOI": 1915156
+        "expiryOI": 1913999
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.0,
@@ -1848,7 +1842,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 286.7,
+      "peVsSectorPct": 294.6,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21,
       "sector": "Technology"
@@ -1923,8 +1917,8 @@
         "expiryOI": 595827
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.0,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.27,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
           "title": "Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback",
@@ -1937,6 +1931,12 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/24/taiwan-semiconductor-manufacturing-tsmc-just-posted-another-monster-month-of-sales-here-s-what-it-says-about-2027/",
           "sentiment": 0.0
+        },
+        {
+          "title": "Strong Earnings Growth and Reasonable Valuation Strengthen Taiwan Semiconductor Manufacturing Co (TSM)",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/strong-earnings-growth-reasonable-valuation-142615205.html",
+          "sentiment": 0.8
         }
       ],
       "volRegime": "Cheap",
@@ -2102,7 +2102,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -55.9,
+      "peVsSectorPct": -56.5,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21,
       "sector": "Technology"
@@ -2143,7 +2143,7 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 640.0,
-      "pcOI": 1.18,
+      "pcOI": 1.19,
       "pcVol": 0.88,
       "debitStrategy": true,
       "liquidity": {
@@ -2174,18 +2174,12 @@
             "oi": 897
           }
         ],
-        "expiryOI": 198286
+        "expiryOI": 198238
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.01,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.33,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
-        {
-          "title": "Warning for Palo Alto: Cyber\u2019s 74% Margins Mean a Fight \u201cInto the Stone Age,\u201d per Josh Brown",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/warning-for-palo-alto-cybers-74-margins-mean-a-fight-into-the-stone-age-per-josh-brown?ref=yahoofinance&tlnk=yf-261225-mfc32g2m",
-          "sentiment": -0.66
-        },
         {
           "title": "Sales, Earnings Gains Push Palo Alto Shares Higher \u2013 Up 170% YTD",
           "publisher": "FX Empire",
@@ -2197,6 +2191,12 @@
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/satya-nadella-cyber-tax-microsoft-vs-palo-alto?ref=yahoofinance&tlnk=yf-261225-h9353r85",
           "sentiment": 0.13
+        },
+        {
+          "title": "Wall Street Bulls Look Optimistic About Palo Alto (PANW): Should You Buy?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133002064.html",
+          "sentiment": 0.32
         }
       ],
       "volRegime": "Cheap",
@@ -2290,7 +2290,7 @@
             "oi": 1227
           }
         ],
-        "expiryOI": 126627
+        "expiryOI": 126617
       },
       "potIsProfitProb": true,
       "newsSentiment": 0.16,
@@ -2334,7 +2334,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 22.9,
+      "peVsSectorPct": 22.6,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21,
       "sector": "Technology"
@@ -2688,16 +2688,16 @@
           "sentiment": 0.49
         },
         {
-          "title": "Robinhood CEO Says a $1 Trillion IPO Would Need to Hit $1 Quadrillion to Match The Home Depot's 1,000x Return",
-          "publisher": "Benzinga",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/robinhood-ceo-says-1-trillion-163005255.html",
-          "sentiment": 0.0
-        },
-        {
           "title": "Home Depot vs. Lowe's: Which Dividend Stock Is the Better Buy for the Next Decade?",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/home-depot-vs-lowes-which-dividend-stock-better-buy-for-next-decade/",
           "sentiment": 0.44
+        },
+        {
+          "title": "Opinion: Mortgage Rates Will \u201cStay Above 7% in 2027.\u201d Home Depot\u2019s Housing Rebound Will Have to Wait",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/opinion-mortgage-rates-will-stay-above-7-in-2027-home-depots-housing-rebound-will-have-to-wait?ref=yahoofinance&tlnk=yf-261225-4x8qx5vv",
+          "sentiment": 0.0
         }
       ],
       "volRegime": "Rich",
@@ -2731,8 +2731,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 2.0,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": 2.4,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6,
       "sector": "Consumer Cyclical"
     },
@@ -2875,7 +2875,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 207.2,
+      "peVsSectorPct": 213.7,
       "sectorMedianPE": 15.3,
       "sectorPeerCount": 5,
       "sector": "Consumer Defensive"
@@ -3223,7 +3223,7 @@
             "oi": 148
           }
         ],
-        "expiryOI": 90460
+        "expiryOI": 90447
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.05,
@@ -3395,7 +3395,7 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 5.1,
+      "peVsSectorPct": 2.5,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21,
       "sector": "Technology"
@@ -3437,7 +3437,7 @@
       "breakevenMovePct": null,
       "maxLoss": 685.0,
       "pcOI": 0.71,
-      "pcVol": 0.47,
+      "pcVol": 0.46,
       "debitStrategy": false,
       "liquidity": {
         "minOI": 192,
@@ -3771,7 +3771,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 72.6,
+      "peVsSectorPct": 77.7,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21,
       "sector": "Technology"
@@ -3862,15 +3862,9 @@
         "expiryOI": 662010
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.0,
+      "newsSentiment": -0.05,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
-        {
-          "title": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027.",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/anthropic-just-joined-the-nasdaq-100-while-coreweave-was-kicked-out-here-s-the-1-i-d-buy-for-2027/",
-          "sentiment": 0.0
-        },
         {
           "title": "Why 2027 Could Be a Game-Changing Year for Anthropic Stock",
           "publisher": "Barchart",
@@ -3878,9 +3872,15 @@
           "sentiment": 0.0
         },
         {
-          "title": "Investor: Sandisk Is Now His \u201cTop Pick and Largest Position\u201d After Selling Anthropic. Its $88.9 Billion of Contracts Explain Why",
+          "title": "Anthropic\u2019s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/25/anthropic-s-revenue-grew-1-200-in-nine-months-but-so-did-a-usd104-billion-loss-is-its-stock-worth-buying-for-2027/",
+          "sentiment": -0.15
+        },
+        {
+          "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
           "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/investor-sandisk-is-now-his-top-pick-and-largest-position-after-selling-anthropic-its-88-9-billion-of-contracts-explain-why?ref=yahoofinance&tlnk=yf-261225-45pw395m",
+          "link": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
           "sentiment": 0.0
         }
       ],
@@ -3998,12 +3998,18 @@
             "oi": 2819
           }
         ],
-        "expiryOI": 795110
+        "expiryOI": 795095
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.0,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.18,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Micron Technology (MU) Commits $3 Billion To Secure Rare Earth Supplies",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/technology/articles/micron-technology-mu-commits-3-020605029.html",
+          "sentiment": 0.36
+        },
         {
           "title": "Micron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed?",
           "publisher": "Motley Fool",
@@ -4117,14 +4123,14 @@
         "expiryOI": 37017
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.28,
+      "newsSentiment": 0.23,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
-          "title": "Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027",
-          "publisher": "BeInCrypto",
-          "link": "https://beincrypto.com/wall-street-spacex-stock-prediction-2027-starlink/?utm_source=yahoo&utm_medium=syndication",
-          "sentiment": 0.54
+          "title": "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/25/could-investing-usd300-a-month-in-spacex-help-you-retire-a-millionaire/",
+          "sentiment": 0.4
         },
         {
           "title": "Dell Is the Real Winner in SpaceX\u2019s Reported $250 Billion Nvidia Order",
@@ -4158,7 +4164,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 1871.0,
+      "peVsSectorPct": 1956.7,
       "sectorMedianPE": 32.8,
       "sectorPeerCount": 5,
       "sector": "Industrials"
@@ -4274,8 +4280,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 1830.2,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": 1800.7,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6,
       "sector": "Consumer Cyclical"
     },
@@ -4365,9 +4371,15 @@
         "expiryOI": 21551
       },
       "potIsProfitProb": false,
-      "newsSentiment": -0.03,
+      "newsSentiment": 0.04,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-draws-2-5-020539455.html",
+          "sentiment": 0.2
+        },
         {
           "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
           "publisher": "Motley Fool",
@@ -4378,12 +4390,6 @@
           "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h",
-          "sentiment": 0.0
-        },
-        {
-          "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
           "sentiment": 0.0
         }
       ],
@@ -4617,7 +4623,7 @@
             "oi": 383
           }
         ],
-        "expiryOI": 12691
+        "expiryOI": 12676
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.12,
@@ -4673,8 +4679,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 82.3,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": 76.7,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6,
       "sector": "Consumer Cyclical"
     },
@@ -4789,8 +4795,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -56.3,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": -56.5,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6,
       "sector": "Consumer Cyclical"
     },
@@ -4993,7 +4999,7 @@
             "oi": 304
           }
         ],
-        "expiryOI": 24648
+        "expiryOI": 24630
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.0,
@@ -5253,10 +5259,10 @@
             "oi": 1749
           }
         ],
-        "expiryOI": 32355
+        "expiryOI": 32158
       },
       "potIsProfitProb": false,
-      "newsSentiment": 0.24,
+      "newsSentiment": 0.51,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
@@ -5266,16 +5272,16 @@
           "sentiment": 0.64
         },
         {
-          "title": "Duke Energy (DUK) Plans Four New Florida Solar Sites",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/energy/articles/duke-energy-duk-plans-four-210714622.html",
+          "title": "Duke Energy (DUK) Laps the Stock Market: Here's Why",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-duk-laps-stock-215004178.html",
           "sentiment": 0.27
         },
         {
-          "title": "Duke Energy (DUK) Stock Could Be 22% Overvalued As FERC Complaint Looms",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-duk-stock-could-200922061.html",
-          "sentiment": -0.18
+          "title": "How Many Shares of Southern Company, WEC Energy or Duke Energy Pay $1,000 a Month in Dividends?",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/how-many-shares-of-southern-company-wec-energy-or-duke-energy-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261224-v2pc7wq9",
+          "sentiment": 0.61
         }
       ],
       "volRegime": "Rich",
@@ -5490,15 +5496,9 @@
         "expiryOI": 6549
       },
       "potIsProfitProb": true,
-      "newsSentiment": 0.18,
+      "newsSentiment": 0.36,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
-        {
-          "title": "Shell (SHEL) Is Up 1.16% in One Week: What You Should Know",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/shell-shel-1-16-one-160001239.html",
-          "sentiment": 0.0
-        },
         {
           "title": "Shell Completes $1.6B Sprng Energy Exit, Refines Power Strategy",
           "publisher": "Zacks",
@@ -5510,6 +5510,12 @@
           "publisher": "Rigzone.com",
           "link": "https://finance.yahoo.com/energy/articles/shell-exit-silicon-ranch-completes-174923550.html",
           "sentiment": 0.27
+        },
+        {
+          "title": "European Equities Gain as Oil Prices Fall; Shell, Chevron, China Firms Sign Gas Deal With Kazakhstan",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/european-equities-gain-oil-prices-171842034.html",
+          "sentiment": 0.53
         }
       ],
       "volRegime": "Cheap",
@@ -5791,8 +5797,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -61.5,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": -61.8,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4,
       "sector": "Healthcare"
     },
@@ -5935,8 +5941,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -3.8,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": -3.6,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4,
       "sector": "Healthcare"
     },
@@ -5976,7 +5982,7 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 1912.5,
-      "pcOI": 1.78,
+      "pcOI": 1.79,
       "pcVol": 0.87,
       "debitStrategy": false,
       "liquidity": {
@@ -6007,7 +6013,7 @@
             "oi": 891
           }
         ],
-        "expiryOI": 24898
+        "expiryOI": 24831
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.22,
@@ -6190,7 +6196,7 @@
       "breakevenMovePct": null,
       "maxLoss": 69.5,
       "pcOI": 0.45,
-      "pcVol": 0.73,
+      "pcVol": 0.75,
       "debitStrategy": true,
       "liquidity": {
         "minOI": 172,
@@ -6408,8 +6414,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 11.9,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": 11.3,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4,
       "sector": "Healthcare"
     },
@@ -6496,7 +6502,7 @@
             "oi": 1680
           }
         ],
-        "expiryOI": 34439
+        "expiryOI": 34430
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.74,
@@ -6841,7 +6847,7 @@
       "breakevenHigh": 70.18,
       "breakevenMovePct": null,
       "maxLoss": 482.0,
-      "pcOI": 0.7,
+      "pcOI": 0.71,
       "pcVol": 1.67,
       "debitStrategy": false,
       "liquidity": {
@@ -6888,7 +6894,7 @@
             "oi": 556
           }
         ],
-        "expiryOI": 19196
+        "expiryOI": 19112
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.39,
@@ -7060,8 +7066,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 3.8,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": 3.6,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4,
       "sector": "Healthcare"
     },
@@ -7132,7 +7138,7 @@
             "oi": 1492
           }
         ],
-        "expiryOI": 31789
+        "expiryOI": 31782
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.15,
@@ -7553,7 +7559,7 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 987.5,
-      "pcOI": 1.44,
+      "pcOI": 1.45,
       "pcVol": 1.46,
       "debitStrategy": false,
       "liquidity": {
@@ -7584,7 +7590,7 @@
             "oi": 2413
           }
         ],
-        "expiryOI": 33887
+        "expiryOI": 33535
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.21,
@@ -7669,7 +7675,7 @@
       "breakevenHigh": null,
       "breakevenMovePct": null,
       "maxLoss": 480.0,
-      "pcOI": 0.6,
+      "pcOI": 0.59,
       "pcVol": 0.39,
       "debitStrategy": false,
       "liquidity": {
@@ -7700,7 +7706,7 @@
             "oi": 1287
           }
         ],
-        "expiryOI": 30214
+        "expiryOI": 29965
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.0,
@@ -7958,7 +7964,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": 0.0,
+      "peVsSectorPct": -1.2,
       "sectorMedianPE": 8.5,
       "sectorPeerCount": 5,
       "sector": "Energy"
@@ -8144,7 +8150,7 @@
       "breakevenMovePct": null,
       "maxLoss": 980.0,
       "pcOI": 1.27,
-      "pcVol": 0.37,
+      "pcVol": 0.38,
       "debitStrategy": false,
       "liquidity": {
         "minOI": 694,
@@ -8218,7 +8224,7 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 11.6,
+      "peVsSectorPct": 11.0,
       "sectorMedianPE": 14.6,
       "sectorPeerCount": 15,
       "sector": "Financial Services"
@@ -8522,7 +8528,7 @@
             "oi": 154
           }
         ],
-        "expiryOI": 5848
+        "expiryOI": 5847
       },
       "potIsProfitProb": false,
       "newsSentiment": 0.03,
@@ -8566,8 +8572,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -55.4,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": -55.6,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6,
       "sector": "Consumer Cyclical"
     }
@@ -8596,9 +8602,15 @@
       "dividendYield": 0.31,
       "marketCap": 5023339642880,
       "score": 5.0,
-      "newsSentiment": 0.17,
+      "newsSentiment": 0.27,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Apple shoppers face a surprising deadline after Christmas",
+          "publisher": "TheStreet",
+          "link": "https://www.thestreet.com/technology/apple-shoppers-face-a-surprising-deadline-after-christmas",
+          "sentiment": 0.27
+        },
         {
           "title": "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry",
           "publisher": "TIKR",
@@ -8610,12 +8622,6 @@
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/apple-could-become-the-kings-of-local-ai-says-hugging-faces-ceo-thats-why-it-can-skip-the-capex-race?ref=yahoofinance&tlnk=yf-261225-mjhcp799",
           "sentiment": 0.42
-        },
-        {
-          "title": "Michael Burry Is Now Short Costco and Apple. Wall Street\u2019s Safest Stocks Have a Valuation Problem",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/michael-burry-is-now-short-costco-and-apple-wall-streets-safest-stocks-have-a-valuation-problem?ref=yahoofinance&tlnk=yf-261225-gr9m6j97",
-          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Fair",
@@ -8696,26 +8702,20 @@
       "dividendYield": 0.71,
       "marketCap": 3403919917056,
       "score": 3.4,
-      "newsSentiment": 0.16,
+      "newsSentiment": 0.59,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "If Wall Street\u2019s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/",
+          "sentiment": 0.58
+        },
         {
           "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/",
           "sentiment": 0.6
-        },
-        {
-          "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/prediction-nvidia-stock-will-make-this-move-after-its-next-earnings-report-according-to-history/",
-          "sentiment": 0.0
-        },
-        {
-          "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html",
-          "sentiment": -0.13
         }
       ],
       "valuationLabel": "Cheap",
@@ -8790,9 +8790,15 @@
       "dividendYield": 0.3,
       "marketCap": 3555424731136,
       "score": 6.2,
-      "newsSentiment": -0.03,
+      "newsSentiment": 0.04,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-draws-2-5-020539455.html",
+          "sentiment": 0.2
+        },
         {
           "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
           "publisher": "Motley Fool",
@@ -8803,12 +8809,6 @@
           "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h",
-          "sentiment": 0.0
-        },
-        {
-          "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
           "sentiment": 0.0
         }
       ],
@@ -8934,7 +8934,7 @@
       "dividendYield": 0.0,
       "marketCap": 2965070413824,
       "score": 9.0,
-      "newsSentiment": 0.35,
+      "newsSentiment": 0.17,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
@@ -8944,21 +8944,21 @@
           "sentiment": -0.23
         },
         {
-          "title": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?",
-          "publisher": "Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/25/should-you-buy-amazon-stock-after-u-s-retailers-fastest-holiday-sales-growth-since-2022/",
-          "sentiment": 0.72
-        },
-        {
           "title": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/",
           "sentiment": 0.56
+        },
+        {
+          "title": "Amazon now lists nearly 200,000 cars from 35 brands\u2014and it doesn\u2019t own any of them",
+          "publisher": "Fortune",
+          "link": "https://finance.yahoo.com/small-business/articles/amazon-now-lists-nearly-200-122800013.html",
+          "sentiment": 0.18
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -2.0,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": -2.4,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6
     },
     {
@@ -9301,7 +9301,7 @@
       "chg6m": 84.3,
       "chg1y": 10.3,
       "volRatio": 0.39,
-      "peRatio": 136.9,
+      "peRatio": 139.7,
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "pegRatio": 1.41,
@@ -9331,7 +9331,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 286.7,
+      "peVsSectorPct": 294.6,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21
     },
@@ -9358,8 +9358,8 @@
       "dividendYield": 1.16,
       "marketCap": 1805463060480,
       "score": 3.5,
-      "newsSentiment": 0.0,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.27,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
           "title": "Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback",
@@ -9372,6 +9372,12 @@
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/24/taiwan-semiconductor-manufacturing-tsmc-just-posted-another-monster-month-of-sales-here-s-what-it-says-about-2027/",
           "sentiment": 0.0
+        },
+        {
+          "title": "Strong Earnings Growth and Reasonable Valuation Strengthen Taiwan Semiconductor Manufacturing Co (TSM)",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/strong-earnings-growth-reasonable-valuation-142615205.html",
+          "sentiment": 0.8
         }
       ],
       "valuationLabel": "Cheap",
@@ -9395,7 +9401,7 @@
       "chg6m": -7.2,
       "chg1y": 189.1,
       "volRatio": 0.32,
-      "peRatio": 15.6,
+      "peRatio": 15.4,
       "sector": "Technology",
       "industry": "Computer Hardware",
       "pegRatio": 0.58,
@@ -9425,7 +9431,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -55.9,
+      "peVsSectorPct": -56.5,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21
     },
@@ -9452,15 +9458,9 @@
       "dividendYield": 0.0,
       "marketCap": 411279949824,
       "score": 7.3,
-      "newsSentiment": 0.01,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.33,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
-        {
-          "title": "Warning for Palo Alto: Cyber\u2019s 74% Margins Mean a Fight \u201cInto the Stone Age,\u201d per Josh Brown",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/warning-for-palo-alto-cybers-74-margins-mean-a-fight-into-the-stone-age-per-josh-brown?ref=yahoofinance&tlnk=yf-261225-mfc32g2m",
-          "sentiment": -0.66
-        },
         {
           "title": "Sales, Earnings Gains Push Palo Alto Shares Higher \u2013 Up 170% YTD",
           "publisher": "FX Empire",
@@ -9472,6 +9472,12 @@
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/satya-nadella-cyber-tax-microsoft-vs-palo-alto?ref=yahoofinance&tlnk=yf-261225-h9353r85",
           "sentiment": 0.13
+        },
+        {
+          "title": "Wall Street Bulls Look Optimistic About Palo Alto (PANW): Should You Buy?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133002064.html",
+          "sentiment": 0.32
         }
       ],
       "valuationLabel": "Rich",
@@ -9495,7 +9501,7 @@
       "chg6m": -51.3,
       "chg1y": 20.5,
       "volRatio": 0.29,
-      "peRatio": 43.5,
+      "peRatio": 43.4,
       "sector": "Technology",
       "industry": "Electronic Components",
       "pegRatio": 2.21,
@@ -9525,7 +9531,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 22.9,
+      "peVsSectorPct": 22.6,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21
     },
@@ -9612,7 +9618,7 @@
       "chg6m": -3.4,
       "chg1y": -2.3,
       "volRatio": 0.23,
-      "peRatio": 23.1,
+      "peRatio": 23.3,
       "sector": "Consumer Cyclical",
       "industry": "Home Improvement Retail",
       "pegRatio": 234.83,
@@ -9629,21 +9635,21 @@
           "sentiment": 0.49
         },
         {
-          "title": "Robinhood CEO Says a $1 Trillion IPO Would Need to Hit $1 Quadrillion to Match The Home Depot's 1,000x Return",
-          "publisher": "Benzinga",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/robinhood-ceo-says-1-trillion-163005255.html",
-          "sentiment": 0.0
-        },
-        {
           "title": "Home Depot vs. Lowe's: Which Dividend Stock Is the Better Buy for the Next Decade?",
           "publisher": "Motley Fool",
           "link": "https://www.fool.com/investing/2026/12/25/home-depot-vs-lowes-which-dividend-stock-better-buy-for-next-decade/",
           "sentiment": 0.44
+        },
+        {
+          "title": "Opinion: Mortgage Rates Will \u201cStay Above 7% in 2027.\u201d Home Depot\u2019s Housing Rebound Will Have to Wait",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/opinion-mortgage-rates-will-stay-above-7-in-2027-home-depots-housing-rebound-will-have-to-wait?ref=yahoofinance&tlnk=yf-261225-4x8qx5vv",
+          "sentiment": 0.0
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 2.0,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": 2.4,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6
     },
     {
@@ -9662,7 +9668,7 @@
       "chg6m": 13.9,
       "chg1y": 24.5,
       "volRatio": 0.31,
-      "peRatio": 47.0,
+      "peRatio": 48.0,
       "sector": "Consumer Defensive",
       "industry": "Discount Stores",
       "pegRatio": 3.55,
@@ -9692,7 +9698,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 207.2,
+      "peVsSectorPct": 213.7,
       "sectorMedianPE": 15.3,
       "sectorPeerCount": 5
     },
@@ -9862,7 +9868,7 @@
       "chg6m": -19.1,
       "chg1y": -24.1,
       "volRatio": 0.32,
-      "peRatio": 37.2,
+      "peRatio": 36.3,
       "sector": "Technology",
       "industry": "Software - Application",
       "pegRatio": 0.75,
@@ -9892,7 +9898,7 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 5.1,
+      "peVsSectorPct": 2.5,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21
     },
@@ -10012,7 +10018,7 @@
       "chg6m": 48.8,
       "chg1y": 77.9,
       "volRatio": 0.44,
-      "peRatio": 61.1,
+      "peRatio": 62.9,
       "sector": "Technology",
       "industry": "Computer Hardware",
       "pegRatio": 1.45,
@@ -10042,7 +10048,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 72.6,
+      "peVsSectorPct": 77.7,
       "sectorMedianPE": 35.4,
       "sectorPeerCount": 21
     },
@@ -10069,9 +10075,15 @@
       "dividendYield": 0.08,
       "marketCap": 859512700928,
       "score": 5.9,
-      "newsSentiment": 0.0,
-      "newsSentimentLabel": "Neutral",
+      "newsSentiment": 0.18,
+      "newsSentimentLabel": "Positive",
       "newsHeadlines": [
+        {
+          "title": "Micron Technology (MU) Commits $3 Billion To Secure Rare Earth Supplies",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/technology/articles/micron-technology-mu-commits-3-020605029.html",
+          "sentiment": 0.36
+        },
         {
           "title": "Micron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed?",
           "publisher": "Motley Fool",
@@ -10100,21 +10112,21 @@
       "chg6m": 1.3,
       "chg1y": -3.6,
       "volRatio": 0.41,
-      "peRatio": 646.5,
+      "peRatio": 674.6,
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
       "pegRatio": null,
       "dividendYield": 0.0,
       "marketCap": 2107102068736,
       "score": 6.9,
-      "newsSentiment": 0.28,
+      "newsSentiment": 0.23,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
-          "title": "Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027",
-          "publisher": "BeInCrypto",
-          "link": "https://beincrypto.com/wall-street-spacex-stock-prediction-2027-starlink/?utm_source=yahoo&utm_medium=syndication",
-          "sentiment": 0.54
+          "title": "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/25/could-investing-usd300-a-month-in-spacex-help-you-retire-a-millionaire/",
+          "sentiment": 0.4
         },
         {
           "title": "Dell Is the Real Winner in SpaceX\u2019s Reported $250 Billion Nvidia Order",
@@ -10130,7 +10142,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 1871.0,
+      "peVsSectorPct": 1956.7,
       "sectorMedianPE": 32.8,
       "sectorPeerCount": 5
     },
@@ -10150,7 +10162,7 @@
       "chg6m": 3.6,
       "chg1y": -17.2,
       "volRatio": 0.41,
-      "peRatio": 437.2,
+      "peRatio": 432.4,
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
       "pegRatio": 38.79,
@@ -10180,8 +10192,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 1830.2,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": 1800.7,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6
     },
     {
@@ -10207,9 +10219,15 @@
       "dividendYield": 0.3,
       "marketCap": 3601035427840,
       "score": 6.3,
-      "newsSentiment": -0.03,
+      "newsSentiment": 0.04,
       "newsSentimentLabel": "Neutral",
       "newsHeadlines": [
+        {
+          "title": "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-draws-2-5-020539455.html",
+          "sentiment": 0.2
+        },
         {
           "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
           "publisher": "Motley Fool",
@@ -10220,12 +10238,6 @@
           "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h",
-          "sentiment": 0.0
-        },
-        {
-          "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
           "sentiment": 0.0
         }
       ],
@@ -10296,7 +10308,7 @@
       "chg6m": 7.3,
       "chg1y": 28.8,
       "volRatio": 0.43,
-      "peRatio": 41.3,
+      "peRatio": 40.2,
       "sector": "Consumer Cyclical",
       "industry": "Lodging",
       "pegRatio": 0.84,
@@ -10326,8 +10338,8 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 82.3,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": 76.7,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6
     },
     {
@@ -10376,8 +10388,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -56.3,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": -56.5,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6
     },
     {
@@ -10653,7 +10665,7 @@
       "dividendYield": 3.36,
       "marketCap": 100691525632,
       "score": 5.1,
-      "newsSentiment": 0.24,
+      "newsSentiment": 0.51,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
         {
@@ -10663,16 +10675,16 @@
           "sentiment": 0.64
         },
         {
-          "title": "Duke Energy (DUK) Plans Four New Florida Solar Sites",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/energy/articles/duke-energy-duk-plans-four-210714622.html",
+          "title": "Duke Energy (DUK) Laps the Stock Market: Here's Why",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-duk-laps-stock-215004178.html",
           "sentiment": 0.27
         },
         {
-          "title": "Duke Energy (DUK) Stock Could Be 22% Overvalued As FERC Complaint Looms",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-duk-stock-could-200922061.html",
-          "sentiment": -0.18
+          "title": "How Many Shares of Southern Company, WEC Energy or Duke Energy Pay $1,000 a Month in Dividends?",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/how-many-shares-of-southern-company-wec-energy-or-duke-energy-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261224-v2pc7wq9",
+          "sentiment": 0.61
         }
       ]
     },
@@ -10745,15 +10757,9 @@
       "dividendYield": 3.19,
       "marketCap": 274647138304,
       "score": 8.1,
-      "newsSentiment": 0.18,
+      "newsSentiment": 0.36,
       "newsSentimentLabel": "Positive",
       "newsHeadlines": [
-        {
-          "title": "Shell (SHEL) Is Up 1.16% in One Week: What You Should Know",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/shell-shel-1-16-one-160001239.html",
-          "sentiment": 0.0
-        },
         {
           "title": "Shell Completes $1.6B Sprng Energy Exit, Refines Power Strategy",
           "publisher": "Zacks",
@@ -10765,6 +10771,12 @@
           "publisher": "Rigzone.com",
           "link": "https://finance.yahoo.com/energy/articles/shell-exit-silicon-ranch-completes-174923550.html",
           "sentiment": 0.27
+        },
+        {
+          "title": "European Equities Gain as Oil Prices Fall; Shell, Chevron, China Firms Sign Gas Deal With Kazakhstan",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/european-equities-gain-oil-prices-171842034.html",
+          "sentiment": 0.53
         }
       ],
       "valuationLabel": "Cheap",
@@ -10788,7 +10800,7 @@
       "chg6m": 28.2,
       "chg1y": 17.1,
       "volRatio": 0.26,
-      "peRatio": 25.9,
+      "peRatio": 25.4,
       "sector": "Financial Services",
       "industry": "Insurance Brokers",
       "pegRatio": 2.67,
@@ -10818,7 +10830,7 @@
         }
       ],
       "valuationLabel": "Rich",
-      "peVsSectorPct": 77.4,
+      "peVsSectorPct": 74.0,
       "sectorMedianPE": 14.6,
       "sectorPeerCount": 15
     },
@@ -10918,8 +10930,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -61.5,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": -61.8,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4
     },
     {
@@ -10938,7 +10950,7 @@
       "chg6m": -5.3,
       "chg1y": -2.9,
       "volRatio": 0.22,
-      "peRatio": 25.0,
+      "peRatio": 25.2,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
       "pegRatio": 0.56,
@@ -10968,8 +10980,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -3.8,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": -3.6,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4
     },
     {
@@ -11149,8 +11161,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 11.9,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": 11.3,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4
     },
     {
@@ -11395,7 +11407,7 @@
       "chg6m": 26.2,
       "chg1y": 18.0,
       "volRatio": 0.14,
-      "peRatio": 27.0,
+      "peRatio": 27.1,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
       "pegRatio": 0.02,
@@ -11425,8 +11437,8 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 3.8,
-      "sectorMedianPE": 26.0,
+      "peVsSectorPct": 3.6,
+      "sectorMedianPE": 26.1,
       "sectorPeerCount": 4
     },
     {
@@ -11771,7 +11783,7 @@
       "chg6m": 11.9,
       "chg1y": 34.6,
       "volRatio": 0.33,
-      "peRatio": 8.5,
+      "peRatio": 8.4,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
       "pegRatio": 0.43,
@@ -11795,7 +11807,7 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": 0.0,
+      "peVsSectorPct": -1.2,
       "sectorMedianPE": 8.5,
       "sectorPeerCount": 5
     },
@@ -11865,7 +11877,7 @@
       "chg6m": -13.8,
       "chg1y": 17.2,
       "volRatio": 0.36,
-      "peRatio": 16.3,
+      "peRatio": 16.2,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
       "pegRatio": 8.74,
@@ -11895,7 +11907,7 @@
         }
       ],
       "valuationLabel": "Fair",
-      "peVsSectorPct": 11.6,
+      "peVsSectorPct": 11.0,
       "sectorMedianPE": 14.6,
       "sectorPeerCount": 15
     },
@@ -12045,8 +12057,8 @@
         }
       ],
       "valuationLabel": "Cheap",
-      "peVsSectorPct": -55.4,
-      "sectorMedianPE": 22.6,
+      "peVsSectorPct": -55.6,
+      "sectorMedianPE": 22.8,
       "sectorPeerCount": 6
     },
     {
@@ -12158,7 +12170,7 @@
     "costPerContract": 622.5
   },
   "market": {
-    "asOf": "2026-12-26T00:24:41.001713+00:00",
+    "asOf": "2026-12-26T02:58:21.494480+00:00",
     "gauges": [
       {
         "key": "qqq",
